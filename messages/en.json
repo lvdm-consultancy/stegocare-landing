@@ -16,7 +16,9 @@
     "headline": "Care planning that finally keeps up with <em>care</em>.",
     "subheadline": "Stegocare brings scheduling, client files, timesheets, mileage and invoicing for family and home care organisations into one platform. With a mobile app that puts every caregiver's day in their pocket. Less administration, fewer errors, more time at the client's side.",
     "ctaPrimary": "Request a demo",
-    "ctaSecondary": "Log in"
+    "ctaSecondary": "Log in",
+    "hiring": "We're hiring",
+    "hiringCta": "View vacancy"
   },
   "socialProof": {
     "tagline": "Built for Flemish home and family care."
@@ -370,6 +372,27 @@
       "websiteLabel": "Website"
     }
   },
+  "careersPage": {
+    "metaTitle": "Careers | Stegocare",
+    "metaDescription": "Help build Stegocare, the software for family and home care. See our open positions in Antwerp.",
+    "heading": "Build Stegocare with us",
+    "intro": "Stegocare is built by a small team at LVDM Consultancy in Antwerp, side by side with Gezinszorg Villers. Want to make software that caregivers use every day? Take a look at our open positions.",
+    "openingsTitle": "Open positions",
+    "applyOnLinkedIn": "View and apply on LinkedIn",
+    "noOpenings": "There are no open positions right now.",
+    "jobs": {
+      "softwareEngineer": {
+        "title": "Software Engineer",
+        "location": "Antwerp",
+        "workplace": "On-site"
+      }
+    },
+    "openApplication": {
+      "title": "Open application",
+      "body": "Don't see your role but still want to help build? Send us an email."
+    },
+    "photoAlt": "The Stegocare team at work"
+  },
   "demoPage": {
     "metaTitle": "Request a demo | Stegocare",
     "metaDescription": "Book a 30-minute demo and see how Stegocare, software for family and home care, fits your organisation.",
@@ -428,6 +451,7 @@
     "copyright": "© {year} Stegocare by LVDM Consultancy and Gezinszorg Villers. All rights reserved.",
     "privacyPolicy": "Privacy Policy",
     "termsOfService": "Terms of Service",
-    "status": "Status"
+    "status": "Status",
+    "careers": "Careers"
   }
 }

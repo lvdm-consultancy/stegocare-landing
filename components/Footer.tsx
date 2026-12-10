@@ -1,6 +1,7 @@
 "use client";
 
 import { useTranslations, useLocale } from "next-intl";
+import { CAREERS_PATH } from "./careers";
 
 export default function Footer() {
   const t = useTranslations("footer");
@@ -11,6 +12,7 @@ export default function Footer() {
     { label: tNav("features"), href: `/${locale}#features` },
     { label: tNav("security"), href: `/${locale}#security` },
     { label: tNav("contact"), href: `/${locale}/contact` },
+    { label: t("careers"), href: `/${locale}${CAREERS_PATH}` },
   ];
 
   return (
