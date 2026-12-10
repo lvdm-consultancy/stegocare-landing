@@ -8,7 +8,7 @@ import {
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://www.stego.care";
   const locales: Locale[] = ["en", "nl", "fr"];
-  const routes = ["", "/demo", "/contact", "/terms", "/privacy"];
+  const routes = ["", "/demo", "/contact", "/careers", "/terms", "/privacy"];
 
   const sitemap: MetadataRoute.Sitemap = [];
 

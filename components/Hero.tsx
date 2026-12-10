@@ -3,6 +3,7 @@ import { useLocale, useTranslations } from "next-intl";
 import SkyBackdrop from "./SkyBackdrop";
 import { findHeroImage } from "./hero-image";
 import { DEMO_PATH } from "./links";
+import { CAREERS_PATH, JOB_OPENINGS } from "./careers";
 
 /** Hand-drawn ellipse around the accent word, like a planner's pen circle. */
 function CircledWord({ children }: { children: React.ReactNode }) {
@@ -56,6 +57,26 @@ export default function Hero() {
 
       {/* pb > pt biases the text block up into the clean sky */}
       <div className="mx-auto flex w-full max-w-4xl flex-1 flex-col items-center justify-center px-4 pb-28 pt-32 text-center sm:px-6 lg:pb-36">
+        {JOB_OPENINGS.length > 0 && (
+          <a
+            href={`/${locale}${CAREERS_PATH}`}
+            className={`rise group mb-7 inline-flex items-center gap-2.5 rounded-full py-1.5 pl-1.5 pr-4 text-sm font-medium backdrop-blur-md transition-colors ${
+              onImage
+                ? "bg-white/15 text-white ring-1 ring-white/40 hover:bg-white/25"
+                : "bg-brand-tint text-ink ring-1 ring-brand/20 hover:bg-brand-tint/70"
+            }`}
+          >
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-white px-2.5 py-0.5 text-xs font-semibold text-brand-deep">
+              <span aria-hidden className="relative flex h-1.5 w-1.5">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand opacity-60 motion-reduce:hidden" />
+                <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-brand" />
+              </span>
+              {t("hiring")}
+            </span>
+            {t("hiringCta")}
+            <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+          </a>
+        )}
         <h1
           className={`rise text-balance text-4xl font-semibold leading-[1.12] tracking-tight sm:text-5xl lg:text-6xl ${
             onImage

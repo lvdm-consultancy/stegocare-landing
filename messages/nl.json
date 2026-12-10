@@ -16,7 +16,9 @@
     "headline": "Zorgplanning die eindelijk het tempo van <em>de zorg</em> volgt.",
     "subheadline": "Stegocare brengt planning, cliëntdossiers, tijdsregistratie, kilometervergoeding en facturatie voor gezinszorg- en thuiszorgorganisaties samen in één platform. Met een mobiele app die de werkdag van elke zorgverlener in hun broekzak steekt. Minder administratie, minder fouten, meer tijd aan de zijde van de cliënt.",
     "ctaPrimary": "Vraag een demo aan",
-    "ctaSecondary": "Aanmelden"
+    "ctaSecondary": "Aanmelden",
+    "hiring": "We zoeken versterking",
+    "hiringCta": "Bekijk vacature"
   },
   "socialProof": {
     "tagline": "Gebouwd voor de Vlaamse gezins- en thuiszorg."
@@ -370,6 +372,27 @@
       "websiteLabel": "Website"
     }
   },
+  "careersPage": {
+    "metaTitle": "Vacatures | Stegocare",
+    "metaDescription": "Werk mee aan Stegocare, de software voor gezinszorg en thuiszorg. Bekijk onze openstaande vacatures in Antwerpen.",
+    "heading": "Bouw mee aan Stegocare",
+    "intro": "Stegocare wordt gebouwd door een klein team bij LVDM Consultancy in Antwerpen, zij aan zij met Gezinszorg Villers. Wil je software maken die zorgverleners elke dag gebruiken? Bekijk onze openstaande vacatures.",
+    "openingsTitle": "Openstaande vacatures",
+    "applyOnLinkedIn": "Bekijk en solliciteer op LinkedIn",
+    "noOpenings": "Er staan momenteel geen vacatures open.",
+    "jobs": {
+      "softwareEngineer": {
+        "title": "Software Engineer",
+        "location": "Antwerpen",
+        "workplace": "Op kantoor"
+      }
+    },
+    "openApplication": {
+      "title": "Spontaan solliciteren",
+      "body": "Zit je vacature er niet tussen maar wil je toch graag meebouwen? Stuur ons een mailtje."
+    },
+    "photoAlt": "Het Stegocare-team aan het werk"
+  },
   "demoPage": {
     "metaTitle": "Vraag een demo aan | Stegocare",
     "metaDescription": "Plan een demo van 30 minuten en ontdek hoe Stegocare, software voor gezinszorg en thuiszorg, bij jouw organisatie past.",
@@ -428,6 +451,7 @@
     "copyright": "© {year} Stegocare door LVDM Consultancy en Gezinszorg Villers. Alle rechten voorbehouden.",
     "privacyPolicy": "Privacybeleid",
     "termsOfService": "Gebruiksvoorwaarden",
-    "status": "Status"
+    "status": "Status",
+    "careers": "Vacatures"
   }
 }

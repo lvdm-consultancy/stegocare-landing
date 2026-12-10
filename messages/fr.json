@@ -16,7 +16,9 @@
     "headline": "La planification qui suit enfin le rythme <em>du soin</em>.",
     "subheadline": "Stegocare réunit la planification, les dossiers clients, l'enregistrement du temps, les déplacements et la facturation des services d'aide aux familles et de soins à domicile sur une seule plateforme. Avec une application mobile qui met la journée de chaque intervenant dans sa poche. Moins d'administration, moins d'erreurs, plus de temps auprès du client.",
     "ctaPrimary": "Demander une démo",
-    "ctaSecondary": "Se connecter"
+    "ctaSecondary": "Se connecter",
+    "hiring": "Nous recrutons",
+    "hiringCta": "Voir l'offre"
   },
   "socialProof": {
     "tagline": "Conçu pour l'aide familiale et les soins à domicile flamands."
@@ -370,6 +372,27 @@
       "websiteLabel": "Site web"
     }
   },
+  "careersPage": {
+    "metaTitle": "Emplois | Stegocare",
+    "metaDescription": "Contribuez à Stegocare, le logiciel pour l'aide familiale et l'aide à domicile. Découvrez nos postes ouverts à Anvers.",
+    "heading": "Construisez Stegocare avec nous",
+    "intro": "Stegocare est développé par une petite équipe de LVDM Consultancy à Anvers, aux côtés de Gezinszorg Villers. Vous voulez créer un logiciel que les intervenants utilisent chaque jour ? Découvrez nos postes ouverts.",
+    "openingsTitle": "Postes ouverts",
+    "applyOnLinkedIn": "Voir l'offre et postuler sur LinkedIn",
+    "noOpenings": "Aucun poste n'est ouvert pour le moment.",
+    "jobs": {
+      "softwareEngineer": {
+        "title": "Software Engineer",
+        "location": "Anvers",
+        "workplace": "Sur site"
+      }
+    },
+    "openApplication": {
+      "title": "Candidature spontanée",
+      "body": "Vous ne trouvez pas votre poste mais souhaitez nous rejoindre ? Envoyez-nous un e-mail."
+    },
+    "photoAlt": "L'équipe Stegocare au travail"
+  },
   "demoPage": {
     "metaTitle": "Demander une démo | Stegocare",
     "metaDescription": "Réservez une démo de 30 minutes et découvrez comment Stegocare, logiciel pour l'aide aux familles et les soins à domicile, s'adapte à votre organisation.",
@@ -428,6 +451,7 @@
     "copyright": "© {year} Stegocare par LVDM Consultancy et Gezinszorg Villers. Tous droits réservés.",
     "privacyPolicy": "Politique de Confidentialité",
     "termsOfService": "Conditions d'Utilisation",
-    "status": "Statut"
+    "status": "Statut",
+    "careers": "Emplois"
   }
 }

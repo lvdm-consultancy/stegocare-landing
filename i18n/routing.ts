@@ -7,6 +7,7 @@ export const routing = defineRouting({
     "/": "/",
     "/demo": "/demo",
     "/contact": "/contact",
+    "/careers": "/careers",
     "/privacy": "/privacy",
     "/terms": "/terms",
     // Localized base segment for the feature detail pages; slug values are
