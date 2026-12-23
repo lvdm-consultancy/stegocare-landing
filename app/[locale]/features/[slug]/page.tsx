@@ -150,6 +150,7 @@ export default async function FeatureDetailPage({
             <Reveal>
               <Image
                 src={desktopShots[0].image}
+                quality={90}
                 alt={tFeatures(`${key}.tagline`)}
                 className="w-full drop-shadow-2xl"
                 sizes="(min-width: 1024px) 1024px, 100vw"
@@ -168,6 +169,7 @@ export default async function FeatureDetailPage({
                   >
                     <Image
                       src={shot.image}
+                      quality={90}
                       alt={tFeatures(`${key}.tagline`)}
                       className="w-full"
                       sizes="240px"
@@ -201,6 +203,7 @@ export default async function FeatureDetailPage({
             <Reveal key={i} className="mt-14">
               <Image
                 src={shot.image}
+                quality={90}
                 alt={tFeatures(`${key}.tagline`)}
                 className="w-full drop-shadow-xl"
                 sizes="(min-width: 768px) 768px, 100vw"

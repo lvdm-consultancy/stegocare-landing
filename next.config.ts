@@ -4,6 +4,10 @@ import createNextIntlPlugin from "next-intl/plugin";
 const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
 
 const nextConfig: NextConfig = {
+  images: {
+    // Screenshots hold small text, which the default 75 smears.
+    qualities: [75, 90],
+  },
   async redirects() {
     // stegocare.com serves the same deployment; force it to the canonical domain.
     return [

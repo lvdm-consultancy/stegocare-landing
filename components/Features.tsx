@@ -90,6 +90,7 @@ export function FlagshipFeatures() {
           <Reveal delay={0.15} className="lg:-mr-16 xl:-mr-24">
             <Image
               src={planningShot}
+              quality={90}
               alt={t("planning.tagline")}
               className="w-full drop-shadow-2xl"
               sizes="(min-width: 1024px) 50vw, 100vw"
@@ -106,6 +107,7 @@ export function FlagshipFeatures() {
               <div className="mx-auto w-60 overflow-hidden rounded-[2.6rem] border-[9px] border-navy bg-navy shadow-2xl sm:w-72">
                 <Image
                   src={mobileShot}
+                  quality={90}
                   alt={t("mobile.tagline")}
                   className="w-full"
                   sizes="288px"
@@ -156,6 +158,7 @@ export function MoreFeatures() {
               </div>
               <Image
                 src={clientFileShot}
+                quality={90}
                 alt={t("clients.tagline")}
                 className="w-full rounded-xl shadow-lg"
                 sizes="(min-width: 1024px) 50vw, 100vw"
@@ -207,6 +210,7 @@ export function MoreFeatures() {
             <div className="grid items-center gap-10 lg:grid-cols-2">
               <Image
                 src={invoiceShot}
+                quality={90}
                 alt={t("invoicing.tagline")}
                 className="order-last w-full rounded-xl shadow-lg lg:order-first"
                 sizes="(min-width: 1024px) 50vw, 100vw"
@@ -279,6 +283,7 @@ export function MoreFeatures() {
               </div>
               <Image
                 src={atlasShot}
+                quality={90}
                 alt={t("atlas.tagline")}
                 className="w-full rounded-xl shadow-lg"
                 sizes="(min-width: 1024px) 50vw, 100vw"

@@ -54,6 +54,7 @@ export default async function AboutPage({ params }: PageProps) {
           <Reveal>
             <Image
               src={planningShot}
+              quality={90}
               alt={t("screenshotAlt")}
               className="w-full drop-shadow-2xl"
               sizes="(min-width: 1152px) 1088px, 100vw"
