@@ -79,35 +79,6 @@ export default async function IntegrationsPage({ params }: PageProps) {
       <main>
         <PageHeader heading={t("heading")} intro={t("intro")} />
 
-        <section className="mx-auto max-w-6xl px-4 pt-16 sm:px-6 lg:px-8 lg:pt-20">
-          <div className="grid items-center gap-14 lg:grid-cols-2 lg:gap-16">
-            <Reveal>
-              <h2 className="text-balance text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
-                {t("custom.heading")}
-              </h2>
-              <p className="mt-5 leading-relaxed text-ink-soft">
-                {t("custom.body")}
-              </p>
-              <ul className="mt-8 space-y-6">
-                {CUSTOM_CONNECTIONS.map(({ key, icon: Icon }) => (
-                  <li key={key} className="flex gap-4">
-                    <Icon className="mt-0.5 h-5 w-5 shrink-0 text-brand-deep" />
-                    <div>
-                      <h3 className="font-semibold text-ink">
-                        {t(`custom.items.${key}.name`)}
-                      </h3>
-                      <p className="mt-1 text-[15px] leading-relaxed text-ink-soft">
-                        {t(`custom.items.${key}.body`)}
-                      </p>
-                    </div>
-                  </li>
-                ))}
-              </ul>
-            </Reveal>
-            <IntegrationsHub />
-          </div>
-        </section>
-
         <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
           <h2 className="mb-10 text-balance text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
             {t("existingHeading")}
@@ -144,6 +115,35 @@ export default async function IntegrationsPage({ params }: PageProps) {
             ))}
           </ul>
         </div>
+
+        <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6 lg:px-8 lg:pb-24">
+          <div className="grid items-center gap-14 lg:grid-cols-2 lg:gap-16">
+            <Reveal>
+              <h2 className="text-balance text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
+                {t("custom.heading")}
+              </h2>
+              <p className="mt-5 leading-relaxed text-ink-soft">
+                {t("custom.body")}
+              </p>
+              <ul className="mt-8 space-y-6">
+                {CUSTOM_CONNECTIONS.map(({ key, icon: Icon }) => (
+                  <li key={key} className="flex gap-4">
+                    <Icon className="mt-0.5 h-5 w-5 shrink-0 text-brand-deep" />
+                    <div>
+                      <h3 className="font-semibold text-ink">
+                        {t(`custom.items.${key}.name`)}
+                      </h3>
+                      <p className="mt-1 text-[15px] leading-relaxed text-ink-soft">
+                        {t(`custom.items.${key}.body`)}
+                      </p>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </Reveal>
+            <IntegrationsHub />
+          </div>
+        </section>
 
         <ClosingCta />
       </main>
