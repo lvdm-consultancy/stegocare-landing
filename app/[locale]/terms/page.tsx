@@ -1,19 +1,25 @@
-import { Metadata } from "next";
-import { setRequestLocale } from "next-intl/server";
+import type { Metadata } from "next";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-
-export const metadata: Metadata = {
-  title: "Terms & Conditions | Stegocare",
-  description: "Terms and conditions for using the Stegocare healthcare management platform.",
-  robots: {
-    index: true,
-    follow: true,
-  },
-};
+import { pageMetadata } from "@/components/page-metadata";
 
 interface TermsPageProps {
   params: Promise<{ locale: string }>;
+}
+
+export async function generateMetadata({
+  params,
+}: TermsPageProps): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "legalPages.terms" });
+  return pageMetadata({
+    locale,
+    path: "/terms",
+    title: t("metaTitle"),
+    description: t("metaDescription"),
+    onlyIn: "en",
+  });
 }
 
 export default async function TermsPage({ params }: TermsPageProps) {

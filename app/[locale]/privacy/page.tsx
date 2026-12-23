@@ -1,19 +1,25 @@
-import { Metadata } from "next";
-import { setRequestLocale } from "next-intl/server";
+import type { Metadata } from "next";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-
-export const metadata: Metadata = {
-  title: "Privacy Policy | Stegocare",
-  description: "Privacy policy and data protection information for Stegocare, compliant with GDPR and Belgian data protection laws.",
-  robots: {
-    index: true,
-    follow: true,
-  },
-};
+import { pageMetadata } from "@/components/page-metadata";
 
 interface PrivacyPageProps {
   params: Promise<{ locale: string }>;
+}
+
+export async function generateMetadata({
+  params,
+}: PrivacyPageProps): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "legalPages.privacy" });
+  return pageMetadata({
+    locale,
+    path: "/privacy",
+    title: t("metaTitle"),
+    description: t("metaDescription"),
+    onlyIn: "en",
+  });
 }
 
 export default async function PrivacyPage({ params }: PrivacyPageProps) {

@@ -12,9 +12,4 @@ export interface JobOpening {
  * Open positions. The hero "we're hiring" pill only shows while this list is
  * non-empty; the careers page falls back to an open-application note.
  */
-export const JOB_OPENINGS: JobOpening[] = [
-  {
-    id: "softwareEngineer",
-    applyUrl: "https://www.linkedin.com/jobs/view/4500683415/",
-  },
-];
+export const JOB_OPENINGS: JobOpening[] = [];

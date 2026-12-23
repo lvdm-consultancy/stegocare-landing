@@ -1,9 +1,17 @@
 import { ArrowUpRight } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
+import ProductVideo from "./ProductVideo";
 import SkyBackdrop from "./SkyBackdrop";
 import { findHeroImage } from "./hero-image";
 import { DEMO_PATH } from "./links";
 import { CAREERS_PATH, JOB_OPENINGS } from "./careers";
+import { featurePath, type Locale } from "./feature-pages";
+
+interface Announcement {
+  href: string;
+  label: string;
+  text: string;
+}
 
 /** Hand-drawn ellipse around the accent word, like a planner's pen circle. */
 function CircledWord({ children }: { children: React.ReactNode }) {
@@ -33,9 +41,22 @@ function CircledWord({ children }: { children: React.ReactNode }) {
 export default function Hero() {
   const t = useTranslations("hero");
   const tProof = useTranslations("socialProof");
-  const locale = useLocale();
+  const locale = useLocale() as Locale;
   const heroImage = findHeroImage();
   const onImage = Boolean(heroImage);
+  // An open vacancy takes the spot; otherwise it points to our newest feature.
+  const announcement: Announcement =
+    JOB_OPENINGS.length > 0
+      ? {
+          href: `/${locale}${CAREERS_PATH}`,
+          label: t("hiring"),
+          text: t("hiringCta"),
+        }
+      : {
+          href: featurePath(locale, "atlas"),
+          label: t("newFeature"),
+          text: t("newFeatureCta"),
+        };
 
   return (
     <header className="relative flex min-h-[100svh] flex-col overflow-hidden">
@@ -55,28 +76,25 @@ export default function Hero() {
         />
       )}
 
-      {/* pb > pt biases the text block up into the clean sky */}
-      <div className="mx-auto flex w-full max-w-4xl flex-1 flex-col items-center justify-center px-4 pb-28 pt-32 text-center sm:px-6 lg:pb-36">
-        {JOB_OPENINGS.length > 0 && (
-          <a
-            href={`/${locale}${CAREERS_PATH}`}
-            className={`rise group mb-7 inline-flex items-center gap-2.5 rounded-full py-1.5 pl-1.5 pr-4 text-sm font-medium backdrop-blur-md transition-colors ${
-              onImage
-                ? "bg-white/15 text-white ring-1 ring-white/40 hover:bg-white/25"
-                : "bg-brand-tint text-ink ring-1 ring-brand/20 hover:bg-brand-tint/70"
-            }`}
-          >
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-white px-2.5 py-0.5 text-xs font-semibold text-brand-deep">
-              <span aria-hidden className="relative flex h-1.5 w-1.5">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand opacity-60 motion-reduce:hidden" />
-                <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-brand" />
-              </span>
-              {t("hiring")}
+      <div className="mx-auto flex w-full max-w-4xl flex-col items-center px-4 pt-32 text-center sm:px-6 sm:pt-40">
+        <a
+          href={announcement.href}
+          className={`rise group mb-8 inline-flex items-center gap-2.5 rounded-full py-1.5 pl-1.5 pr-4 text-sm font-medium backdrop-blur-md transition-colors ${
+            onImage
+              ? "bg-white/15 text-white ring-1 ring-white/40 hover:bg-white/25"
+              : "bg-brand-tint text-ink ring-1 ring-brand/20 hover:bg-brand-tint/70"
+          }`}
+        >
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-white px-2.5 py-0.5 text-xs font-semibold text-brand-deep">
+            <span aria-hidden className="relative flex h-1.5 w-1.5">
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand opacity-60 motion-reduce:hidden" />
+              <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-brand" />
             </span>
-            {t("hiringCta")}
-            <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-          </a>
-        )}
+            {announcement.label}
+          </span>
+          {announcement.text}
+          <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+        </a>
         <h1
           className={`rise text-balance text-4xl font-semibold leading-[1.12] tracking-tight sm:text-5xl lg:text-6xl ${
             onImage
@@ -91,7 +109,7 @@ export default function Hero() {
         </h1>
 
         <p
-          className={`rise mx-auto mt-6 max-w-2xl text-pretty text-base leading-relaxed sm:text-lg ${
+          className={`rise mx-auto mt-7 max-w-2xl text-balance text-base leading-relaxed sm:mt-8 sm:text-lg ${
             onImage
               ? "font-medium text-white [text-shadow:0_1px_4px_rgba(10,40,80,0.6),0_2px_20px_rgba(10,40,80,0.5)]"
               : "text-ink-soft"
@@ -102,7 +120,7 @@ export default function Hero() {
         </p>
 
         <div
-          className="rise mt-9 flex flex-wrap items-center justify-center gap-3"
+          className="rise mt-9 flex sm:mt-10 flex-wrap items-center justify-center gap-3"
           style={{ animationDelay: "0.3s" }}
         >
           <a
@@ -119,9 +137,14 @@ export default function Hero() {
         </div>
       </div>
 
+      {/* No "rise" here: the poster should paint right away */}
+      <div className="mx-auto mt-16 w-full max-w-6xl px-4 pb-16 sm:mt-20 sm:px-6 sm:pb-20">
+        <ProductVideo />
+      </div>
+
       {/* Social proof anchored at the base of the hero */}
       <div
-        className="rise mx-auto w-full max-w-5xl px-4 pb-10 sm:px-6"
+        className="rise mx-auto mt-auto w-full max-w-5xl px-4 pb-10 sm:px-6"
         style={{ animationDelay: "0.45s" }}
       >
         <p

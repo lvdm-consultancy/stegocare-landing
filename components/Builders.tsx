@@ -10,7 +10,7 @@ export default function Builders() {
   const t = useTranslations("builders");
 
   return (
-    <section className="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
+    <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
       <div className="grid items-center gap-14 lg:grid-cols-2 lg:gap-20">
         <Reveal>
           <h2 className="text-balance text-3xl font-semibold tracking-tight text-ink sm:text-4xl">

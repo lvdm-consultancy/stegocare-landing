@@ -9,6 +9,7 @@ import Footer from "@/components/Footer";
 import Reveal from "@/components/Reveal";
 import { CONTACT_URL } from "@/components/links";
 import { CAREERS_PATH, JOB_OPENINGS } from "@/components/careers";
+import { pageMetadata } from "@/components/page-metadata";
 import { routing } from "@/i18n/routing";
 import teamShot from "@/public/lvdm-collegues-pictures/working.jpg";
 
@@ -22,19 +23,12 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "careersPage" });
 
-  return {
+  return pageMetadata({
+    locale,
+    path: CAREERS_PATH,
     title: t("metaTitle"),
     description: t("metaDescription"),
-    alternates: {
-      canonical: `/${locale}${CAREERS_PATH}`,
-      languages: {
-        "nl-BE": `/nl${CAREERS_PATH}`,
-        "fr-BE": `/fr${CAREERS_PATH}`,
-        "en-BE": `/en${CAREERS_PATH}`,
-        "x-default": `/nl${CAREERS_PATH}`,
-      },
-    },
-  };
+  });
 }
 
 export default async function CareersPage({ params }: CareersPageProps) {

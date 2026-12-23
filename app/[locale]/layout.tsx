@@ -2,13 +2,8 @@ import type { Metadata } from "next";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
+import { SITE_URL } from "@/components/page-metadata";
 import { routing } from "@/i18n/routing";
-
-const OG_LOCALE: Record<string, string> = {
-  nl: "nl_BE",
-  fr: "fr_BE",
-  en: "en_BE",
-};
 
 export async function generateMetadata({
   params,
@@ -29,20 +24,7 @@ export async function generateMetadata({
       address: false,
       telephone: false,
     },
-    metadataBase: new URL("https://www.stego.care"),
-    openGraph: {
-      title: t("title"),
-      description: t("description"),
-      type: "website",
-      locale: OG_LOCALE[locale] ?? "nl_BE",
-      siteName: "Stegocare",
-      url: `https://www.stego.care/${locale}`,
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: t("title"),
-      description: t("description"),
-    },
+    metadataBase: new URL(SITE_URL),
     robots: {
       index: true,
       follow: true,

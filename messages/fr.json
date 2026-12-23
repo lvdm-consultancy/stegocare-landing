@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Stegocare | Logiciel pour l'aide aux familles et les soins à domicile",
-    "description": "Logiciel pour les services d'aide aux familles et de soins à domicile : Stegocare réunit planification, dossiers clients, enregistrement du temps, rapports Vesta et facturation dans une seule plateforme, avec une app mobile pour les intervenants."
+    "title": "Stegocare | Logiciel d'aide aux familles et soins à domicile",
+    "description": "Logiciel pour l'aide aux familles et les soins à domicile : planning, dossiers clients, heures, Vesta et facturation réunis, avec une app mobile."
   },
   "navbar": {
     "features": "Fonctionnalités",
@@ -10,15 +10,34 @@
     "login": "Se connecter",
     "requestDemo": "Demander une démo",
     "openMenu": "Ouvrir le menu",
-    "closeMenu": "Fermer le menu"
+    "closeMenu": "Fermer le menu",
+    "label": "Menu principal",
+    "integrations": "Intégrations",
+    "about": "À propos",
+    "groups": {
+      "care": "Organiser les soins",
+      "staff": "Pour vos collaborateurs",
+      "admin": "Administration et suivi"
+    }
   },
   "hero": {
     "headline": "La planification qui suit enfin le rythme <em>du soin</em>.",
-    "subheadline": "Stegocare réunit la planification, les dossiers clients, l'enregistrement du temps, les déplacements et la facturation des services d'aide aux familles et de soins à domicile sur une seule plateforme. Avec une application mobile qui met la journée de chaque intervenant dans sa poche. Moins d'administration, moins d'erreurs, plus de temps auprès du client.",
+    "subheadline": "Planification, dossiers clients, heures et facturation pour l'aide aux familles et les soins à domicile sur une seule plateforme, avec une application mobile pour vos intervenants.",
     "ctaPrimary": "Demander une démo",
     "ctaSecondary": "Se connecter",
-    "hiring": "Nous recrutons",
-    "hiringCta": "Voir l'offre"
+    "hiring": "Nous grandissons",
+    "hiringCta": "Voir l'offre",
+    "newFeature": "Nouveau",
+    "newFeatureCta": "Découvrez Atlas",
+    "video": {
+      "play": "Voir la vidéo",
+      "duration": "2 min",
+      "label": "Vidéo de présentation de Stegocare (en néerlandais, sous-titrée)",
+      "demoLink": "Demander une démo",
+      "sound": "Regarder avec le son",
+      "pausePreview": "Mettre la vidéo en pause",
+      "resumePreview": "Reprendre la vidéo"
+    }
   },
   "socialProof": {
     "tagline": "Conçu pour l'aide familiale et les soins à domicile flamands."
@@ -97,13 +116,58 @@
       "title": "Facturation",
       "tagline": "Du soin presté à la facture envoyée",
       "description": "Les soins délivrés deviennent une facture correcte, générée automatiquement à partir des prestations enregistrées et de la situation tarifaire du client. Génération PDF incluse."
+    },
+    "employees": {
+      "title": "Collaborateurs",
+      "tagline": "Chaque collaborateur, chaque contrat, une vue claire",
+      "description": "Contrats, horaires et caractéristiques personnelles sont réunis dans un seul dossier collaborateur. Vous voyez qui travaille quand, ce qui a changé et ce dont vos planificateurs doivent tenir compte, y compris lors d'une reprise progressive du travail.",
+      "bullets": [
+        "Les contrats sur une ligne du temps, du premier à l'actuel",
+        "Horaire par jour, avec horaires temporaires et reprise progressive",
+        "Caractéristiques et restrictions affichées comme avertissements dans le planning",
+        "Notes, documents et suspensions conservés dans le dossier du collaborateur"
+      ]
+    },
+    "reporting": {
+      "title": "Rapports",
+      "tagline": "Savoir où vous en êtes, sans attendre la fin de l'année",
+      "description": "Suivez vos heures, dossiers et objectifs par quartier sur un seul tableau de bord. Vous voyez immédiatement qui est sur la bonne voie et où il faut ajuster. Une autre question ? Posez-la à Atlas en langage courant.",
+      "bullets": [
+        "Heures prestées par rapport à votre contingent, avec prévision de fin d'année",
+        "Objectifs et résultats par quartier",
+        "Rapports à télécharger pour votre direction ou votre équipe"
+      ]
+    },
+    "academy": {
+      "title": "Academy",
+      "tagline": "Des formations qui trouvent leur place dans la journée",
+      "description": "Des premiers secours à la vulnérabilité psychique : avec Academy, vous préparez des formations pour vos intervenants. Ils les suivent dans l'application mobile, au moment qui leur convient.",
+      "bullets": [
+        "Gérer et publier les formations depuis le back-office",
+        "Les suivre dans l'application mobile que les intervenants utilisent déjà",
+        "Durée et validité par formation",
+        "Recherche rapide par titre ou mot-clé"
+      ]
+    },
+    "atlas": {
+      "title": "Atlas",
+      "tagline": "Posez votre question, obtenez vos chiffres",
+      "description": "Atlas est l'assistant IA de Stegocare. Vous écrivez votre question comme vous la poseriez à un collègue et recevez une réponse basée sur vos propres données, tableau à l'appui.",
+      "bullets": [
+        "Questions sur les clients, dossiers, collaborateurs, heures et factures",
+        "Réponse en langage courant, avec un tableau à trier et à télécharger",
+        "Chaque réponse indique les données utilisées",
+        "Uniquement pour les personnes à qui vous donnez accès"
+      ]
     }
   },
   "integrations": {
     "title": "Intégrations de confiance",
     "heading": "Connecté en toute transparence aux plateformes auxquelles vous vous fiez",
     "description": "Des soumissions Vesta à la paie et à la comptabilité : Stegocare échange les données directement avec les services que vous utilisez déjà, pour que rien ne soit retapé deux fois.",
-    "addMore": "Et plus"
+    "addMore": "Votre logiciel",
+    "otherSoftware": "Vous utilisez un autre logiciel comptable, un autre secrétariat social comme SD Worx, ou votre propre système de connexion ? Stegocare est conçu selon une approche API-first : nous développons la connexion avec le logiciel que vous utilisez.",
+    "link": "Voir toutes les intégrations"
   },
   "featurePages": {
     "common": {
@@ -114,7 +178,7 @@
       "cta": "Demander une démo"
     },
     "planning": {
-      "metaTitle": "Logiciel de planification pour l'aide et les soins à domicile | Stegocare",
+      "metaTitle": "Logiciel de planification pour l'aide à domicile | Stegocare",
       "metaDescription": "Plannings de soins récurrents avec exceptions, détection automatique des conflits et modifications visibles immédiatement dans l'app de chaque intervenant.",
       "intro": "Le planning est le cœur battant de toute organisation d'aide et de soins à domicile. Stegocare offre à vos planificateurs un seul plan de travail où rendez-vous récurrents, remplacements et changements de dernière minute restent maîtrisables, sans tableurs à côté.",
       "sections": [
@@ -343,13 +407,141 @@
           "a": "Oui, les rapports de réconciliation montrent exactement ce qui a été soumis et facturé, les deux concordent donc toujours."
         }
       ]
+    },
+    "employees": {
+      "metaTitle": "Gestion des collaborateurs pour l'aide à domicile | Stegocare",
+      "metaDescription": "Contrats, horaires, restrictions et documents de vos collaborateurs dans un seul dossier, directement relié au planning.",
+      "intro": "Un bon planning commence par des données correctes sur vos collaborateurs. Stegocare conserve contrats, horaires et restrictions au même endroit, et le planning en tient compte.",
+      "sections": [
+        {
+          "title": "Tout le parcours sur une ligne du temps",
+          "body": "Chaque contrat figure sur une ligne du temps, avec la fonction, le quartier, les heures par semaine et l'horaire. En cas de changement, vous révisez le contrat et l'historique est conservé."
+        },
+        {
+          "title": "Travailler autrement, temporairement",
+          "body": "Enregistrez un horaire temporaire ou suivez une reprise progressive du travail. L'horaire montre immédiatement les moments où la personne ne travaille pas."
+        },
+        {
+          "title": "Des restrictions visibles pour le planificateur",
+          "body": "Quelqu'un ne peut pas soulever de charges, ou un collaborateur et un client ne doivent pas être planifiés ensemble ? Enregistrez-le une fois et le planning affiche un avertissement."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Puis-je consulter l'historique des contrats ?",
+          "a": "Oui. Tous les contrats passés et actuels figurent sur une ligne du temps dans le dossier du collaborateur."
+        },
+        {
+          "q": "Stegocare prend-il en charge la reprise progressive du travail ?",
+          "a": "Oui. Les heures temporairement non prestées sont visibles dans l'horaire du collaborateur."
+        },
+        {
+          "q": "Le planning tient-il compte des restrictions ?",
+          "a": "Oui. Les restrictions et les relations à ne pas planifier ensemble apparaissent comme avertissements dans le planning."
+        }
+      ]
+    },
+    "reporting": {
+      "metaTitle": "Rapports et tableaux de bord pour l'aide aux familles | Stegocare",
+      "metaDescription": "Suivez heures, contingent et objectifs par quartier sur un seul tableau de bord, avec une prévision de fin d'année.",
+      "intro": "Les chiffres ne sont utiles que si vous les voyez à temps. Stegocare montre où en est votre organisation, par période et par quartier, à partir des données que votre équipe enregistre chaque jour.",
+      "sections": [
+        {
+          "title": "Votre contingent sous contrôle",
+          "body": "Le tableau de bord compare les heures prestées à votre objectif et donne une prévision de fin d'année. Vous voyez à temps quels quartiers sont en retard ou dépassent l'objectif."
+        },
+        {
+          "title": "De la vue d'ensemble au détail",
+          "body": "Choisissez une période et un quartier, puis ouvrez les détails derrière un chiffre. Les rapports se téléchargent directement depuis le tableau de bord."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Puis-je suivre des objectifs par quartier ?",
+          "a": "Oui. Le tableau de bord indique par quartier si vous êtes en retard, sur la bonne voie ou au-dessus de l'objectif."
+        },
+        {
+          "q": "Puis-je télécharger des rapports ?",
+          "a": "Oui. Vous les téléchargez directement depuis le tableau de bord."
+        }
+      ]
+    },
+    "academy": {
+      "metaTitle": "E-learning pour intervenants à domicile | Stegocare Academy",
+      "metaDescription": "Préparez des formations dans le back-office et laissez vos intervenants les suivre dans l'application mobile qu'ils utilisent chaque jour.",
+      "intro": "Se former fait partie de soins de qualité, une plateforme de plus n'est pas nécessaire. Avec Academy, les formations se trouvent dans la même application que le planning.",
+      "sections": [
+        {
+          "title": "Préparées depuis le back-office",
+          "body": "Ajoutez une formation, attribuez-lui des mots-clés et décidez quand elle devient visible dans l'application. Une seule liste montre le statut, la version et la durée de toutes vos formations."
+        },
+        {
+          "title": "Apprendre dans l'application",
+          "body": "Les intervenants trouvent leurs formations dans l'application mobile et voient lesquelles sont nouvelles et lesquelles ils ont déjà commencées."
+        },
+        {
+          "title": "Une validité par formation",
+          "body": "Une formation doit être suivie à nouveau après un certain temps ? Définissez une validité par formation, ou laissez-la sans date d'expiration."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Où les intervenants suivent-ils les formations ?",
+          "a": "Dans l'application mobile de Stegocare, à côté de leur planning et de leurs enregistrements."
+        },
+        {
+          "q": "Puis-je ajouter mes propres formations ?",
+          "a": "Oui. Vous ajoutez les formations dans le back-office et choisissez quand elles deviennent visibles dans l'application."
+        },
+        {
+          "q": "Une formation peut-elle expirer ?",
+          "a": "Oui. Vous pouvez définir une validité par formation."
+        }
+      ]
+    },
+    "atlas": {
+      "metaTitle": "Atlas : interrogez vos données de soins | Stegocare",
+      "metaDescription": "Demandez vos chiffres en langage courant. Atlas, l'assistant IA de Stegocare, répond à partir de vos propres données et montre d'où vient la réponse.",
+      "intro": "Combien de dossiers compte chaque quartier ? Qui se déplace à vélo ? Avec Atlas, plus besoin de faire préparer un rapport pour le savoir.",
+      "sections": [
+        {
+          "title": "Des questions en langage courant",
+          "body": "Combien de dossiers actifs compte chaque quartier ? Combien de jours de maladie y a-t-il eu le mois dernier ? Vous posez la question et Atlas cherche la réponse. Si votre question n'est pas assez claire, Atlas vous demande de préciser."
+        },
+        {
+          "title": "Vous voyez d'où vient la réponse",
+          "body": "Atlas indique les données utilisées et la méthode de comptage. Si une information ne figure pas dans les données, Atlas le dit. Atlas utilise l'IA et peut se tromper : vérifiez un chiffre avant de l'utiliser officiellement."
+        },
+        {
+          "title": "Prudent avec les données personnelles",
+          "body": "Si vous demandez une liste de noms, elle s'affiche directement à l'écran. Le modèle d'IA ne voit pas les lignes, seulement les noms des colonnes et le nombre de lignes. Atlas peut consulter des données, mais ne peut rien modifier."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Qui peut utiliser Atlas ?",
+          "a": "Uniquement les collaborateurs dont le rôle donne accès à Atlas. Atlas répond sur l'ensemble de l'organisation : accordez donc cet accès avec soin."
+        },
+        {
+          "q": "Atlas peut-il modifier mes données ?",
+          "a": "Non. Atlas peut uniquement lire."
+        },
+        {
+          "q": "Puis-je télécharger une réponse ?",
+          "a": "Oui. Vous pouvez trier et télécharger le tableau qui accompagne une réponse."
+        },
+        {
+          "q": "Dans quelle langue Atlas répond-il ?",
+          "a": "Atlas répond actuellement en néerlandais."
+        }
+      ]
     }
   },
   "contactPage": {
     "metaTitle": "Contact | Stegocare",
-    "metaDescription": "Contactez l'équipe Stegocare : écrivez-nous, passez nous voir au Brain Embassy à Anvers ou demandez directement une démo.",
+    "metaDescription": "Contactez l'équipe Stegocare : envoyez un message via le formulaire, passez chez Brain Embassy à Anvers ou demandez directement une démo.",
     "heading": "Contact",
-    "intro": "Des questions sur Stegocare ? Écrivez-nous, passez au bureau ou demandez directement une démo.",
+    "intro": "Des questions sur Stegocare ? Envoyez-nous un message, passez à notre bureau ou demandez directement une démo.",
     "photoAlt": "L'équipe derrière Stegocare au travail",
     "visit": {
       "title": "Passez nous voir",
@@ -370,13 +562,28 @@
       "seat": "Lange Dijkstraat 38/101, 2060 Anvers",
       "note": "Le siège social n'est pas une adresse de visite : vous nous trouverez au Brain Embassy.",
       "websiteLabel": "Site web"
+    },
+    "form": {
+      "title": "Envoyez-nous un message",
+      "name": "Nom",
+      "email": "Adresse e-mail",
+      "organisation": "Organisation (facultatif)",
+      "subject": "Objet",
+      "message": "Message",
+      "messagePlaceholder": "Comment pouvons-nous vous aider ?",
+      "submit": "Envoyer le message",
+      "sending": "Envoi en cours...",
+      "successTitle": "Merci pour votre message !",
+      "successBody": "Nous vous répondons dans un délai d'un jour ouvrable.",
+      "error": "Une erreur s'est produite lors de l'envoi. Réessayez ou envoyez-nous un e-mail directement.",
+      "privacy": "Nous utilisons vos données uniquement pour répondre à votre question. Elles ne sont jamais partagées avec des tiers."
     }
   },
   "careersPage": {
     "metaTitle": "Emplois | Stegocare",
     "metaDescription": "Contribuez à Stegocare, le logiciel pour l'aide familiale et l'aide à domicile. Découvrez nos postes ouverts à Anvers.",
     "heading": "Construisez Stegocare avec nous",
-    "intro": "Stegocare est développé par une petite équipe de LVDM Consultancy à Anvers, aux côtés de Gezinszorg Villers. Vous voulez créer un logiciel que les intervenants utilisent chaque jour ? Découvrez nos postes ouverts.",
+    "intro": "Stegocare est développé par l'équipe de LVDM Consultancy à Anvers, aux côtés de Gezinszorg Villers. Vous voulez créer un logiciel que les intervenants utilisent chaque jour ? Découvrez nos postes ouverts.",
     "openingsTitle": "Postes ouverts",
     "applyOnLinkedIn": "Voir l'offre et postuler sur LinkedIn",
     "noOpenings": "Aucun poste n'est ouvert pour le moment.",
@@ -452,6 +659,155 @@
     "privacyPolicy": "Politique de Confidentialité",
     "termsOfService": "Conditions d'Utilisation",
     "status": "Statut",
-    "careers": "Emplois"
+    "careers": "Emplois",
+    "company": "Entreprise"
+  },
+  "integrationsPage": {
+    "metaTitle": "Intégrations | Stegocare",
+    "metaDescription": "Stegocare fonctionne avec Vesta, Liantis, Yuki et BelRAI. Vous utilisez un autre logiciel ? Nous développons la connexion via notre API.",
+    "heading": "Saisi une fois, correct partout",
+    "intro": "Vous travaillez déjà avec les systèmes des autorités, de votre secrétariat social et de votre comptabilité. Stegocare transmet les données, sans ressaisie pour votre équipe.",
+    "custom": {
+      "heading": "Vous utilisez un autre logiciel ? Nous le connectons.",
+      "body": "Stegocare est conçu selon une approche API-first : les données entrent et sortent de la plateforme de manière standardisée et sécurisée. Vous ne devez donc pas changer de logiciel pour travailler avec Stegocare. Nous examinons ensemble ce que vous utilisez et développons la connexion pour vous.",
+      "items": {
+        "accounting": {
+          "name": "Comptabilité",
+          "body": "Nous échangeons les factures et les paiements avec le logiciel comptable que vous ou votre comptable utilisez déjà."
+        },
+        "payroll": {
+          "name": "Secrétariat social",
+          "body": "Les heures et les absences partent vers votre propre secrétariat social, par exemple SD Worx."
+        },
+        "signIn": {
+          "name": "Connexion",
+          "body": "Votre équipe se connecte via le fournisseur d'identité de votre organisation, comme Microsoft Entra ID ou un autre fournisseur compatible avec SAML ou OpenID Connect."
+        }
+      }
+    },
+    "existingHeading": "Ce avec quoi Stegocare travaille déjà",
+    "items": {
+      "vesta": {
+        "name": "Vesta",
+        "purpose": "Enregistrement auprès des autorités flamandes",
+        "body": "Les dossiers et les heures prestées passent de Stegocare à Vesta. Dans le dossier client, vous voyez ce qui a été soumis et ce qui doit encore être corrigé."
+      },
+      "liantis": {
+        "name": "Liantis",
+        "purpose": "Traitement des salaires",
+        "body": "Vous liez vos collaborateurs à leurs données chez Liantis. Après contrôle des prestations, vous transmettez les heures et les absences pour le calcul des salaires."
+      },
+      "yuki": {
+        "name": "Yuki",
+        "purpose": "Comptabilité",
+        "body": "Les factures partent directement vers votre comptabilité. Les paiements reviennent, et Stegocare montre quelles factures restent ouvertes."
+      },
+      "belrai": {
+        "name": "BelRAI",
+        "purpose": "Évaluation des besoins en soins",
+        "body": "Les scores du BelRAI Screener figurent dans le dossier client et comptent lors de l'admission et de la révision. Une connexion directe avec BelRAI est en préparation."
+      },
+      "ehealth": {
+        "name": "eHealth",
+        "purpose": "Accès sécurisé aux services publics",
+        "body": "Stegocare utilise le certificat eHealth de votre organisation pour échanger des données en toute sécurité avec des services publics comme Vesta."
+      },
+      "signIn": {
+        "name": "Microsoft et Google",
+        "purpose": "Connexion",
+        "body": "Vos collaborateurs peuvent se connecter avec le compte qu'ils ont déjà. Vous préférez une adresse e-mail et un mot de passe distincts pour Stegocare ? C'est possible aussi."
+      },
+      "aws": {
+        "name": "Amazon Web Services",
+        "purpose": "Hébergement",
+        "body": "Stegocare fonctionne chez AWS dans l'Union européenne, et les sauvegardes y restent également. Vous ne devez gérer aucun serveur vous-même."
+      }
+    }
+  },
+  "securityPage": {
+    "metaTitle": "Sécurité | Stegocare",
+    "metaDescription": "Comment Stegocare protège les données de vos clients et collaborateurs : hébergement dans l'UE, accès par rôle, journaux d'audit et sauvegardes quotidiennes.",
+    "heading": "Les données de soins méritent une bonne protection",
+    "intro": "Vous nous confiez les données de personnes qui ont besoin de soins. Voici comment nous les protégeons.",
+    "topics": {
+      "hosting": {
+        "title": "Hébergé dans l'UE",
+        "body": "Stegocare fonctionne chez Amazon Web Services dans l'Union européenne. Les sauvegardes restent également dans l'UE."
+      },
+      "signIn": {
+        "title": "Connexion sécurisée",
+        "body": "Les collaborateurs se connectent avec le compte de votre organisation, chez Microsoft ou Google. Les comptes que nous gérons nous-mêmes demandent toujours un code supplémentaire."
+      },
+      "access": {
+        "title": "Accès par rôle",
+        "body": "Vous décidez par rôle qui peut consulter et modifier quoi. Un intervenant n'a pas les mêmes droits qu'un planificateur ou un comptable."
+      },
+      "audit": {
+        "title": "Tout est traçable",
+        "body": "Les journaux d'audit indiquent qui consulte ou modifie des données. Les données personnelles sont masquées dans les journaux techniques."
+      },
+      "encryption": {
+        "title": "Chiffré",
+        "body": "Les données sont chiffrées pendant l'envoi et dans le stockage."
+      },
+      "backups": {
+        "title": "Sauvegardes quotidiennes",
+        "body": "Chaque jour, nous faisons une sauvegarde et en conservons une copie dans un environnement séparé et protégé. Nous testons aussi la restauration."
+      }
+    },
+    "questions": {
+      "title": "Des questions de votre DPO ou partenaire informatique ?",
+      "body": "Nous parcourons volontiers avec vous la manière dont Stegocare traite les données et vous fournissons les informations nécessaires.",
+      "contact": "Contactez-nous",
+      "status": "Voir l'état du système"
+    }
+  },
+  "aboutPage": {
+    "metaTitle": "À propos | Stegocare",
+    "metaDescription": "Une organisation anversoise d'aide à domicile travaille chaque jour avec Stegocare, du planning à la facturation, avec des engagements clairs sur le support.",
+    "heading": "Une seule plateforme pour toute votre organisation",
+    "intro": "Planning, dossiers, enregistrement et facturation doivent fonctionner chaque jour, pour tout le monde. Stegocare est conçu pour cela.",
+    "photoAlt": "L'équipe de Stegocare au travail",
+    "sections": [
+      {
+        "title": "Utilisé chaque jour",
+        "body": "Gezinszorg Villers planifie, enregistre et facture chaque jour avec Stegocare. Du responsable de quartier au bureau à l'intervenant sur la route."
+      },
+      {
+        "title": "Prêt pour plusieurs quartiers",
+        "body": "Chaque quartier travaille avec ses propres clients, collaborateurs et objectifs. Vous gardez la vue d'ensemble et décidez par rôle qui voit quoi."
+      },
+      {
+        "title": "Conçu pour rester disponible",
+        "body": "Stegocare tourne sur plusieurs serveurs chez AWS dans l'UE. Si la base de données tombe en panne, un second centre de données prend le relais. Une copie de la sauvegarde quotidienne est conservée dans un environnement séparé."
+      },
+      {
+        "title": "Un support avec des engagements fixes",
+        "body": "Un SLA fixe, par priorité, nos délais de réaction et de résolution. Vous savez d'avance sur quoi compter."
+      },
+      {
+        "title": "Une transition planifiée",
+        "body": "Nous examinons ensemble quelles données reprendre de votre système actuel, comment organiser vos rôles et quelles intégrations il vous faut. Ce n'est qu'ensuite que vous démarrez."
+      },
+      {
+        "title": "Les règles flamandes intégrées",
+        "body": "L'admission et la révision, le F51, Vesta et le contingent font partie de la plateforme. Plus besoin de tenir des listes séparées."
+      }
+    ],
+    "screenshotAlt": "Le planning hebdomadaire d'un quartier dans Stegocare",
+    "partners": {
+      "title": "La technologie et les soins à la même table",
+      "body": "LVDM Consultancy développe et gère Stegocare. Gezinszorg Villers apporte la pratique de tous les jours. Les nouvelles fonctionnalités sont ainsi d'abord confrontées au vrai travail de soins."
+    }
+  },
+  "legalPages": {
+    "privacy": {
+      "metaTitle": "Politique de confidentialité | Stegocare",
+      "metaDescription": "Découvrez comment Stegocare traite et protège les données personnelles selon le RGPD et le droit belge. Ce texte est en anglais."
+    },
+    "terms": {
+      "metaTitle": "Conditions d'utilisation | Stegocare",
+      "metaDescription": "Les conditions d'utilisation de Stegocare, le logiciel pour l'aide aux familles et les soins à domicile. Ce texte est en anglais."
+    }
   }
 }

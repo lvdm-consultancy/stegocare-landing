@@ -4,22 +4,27 @@ import Image from "next/image";
 import {
   ArrowRight,
   CalendarRange,
+  ChartColumn,
   Check,
+  Compass,
   FileText,
   FolderOpen,
+  GraduationCap,
   Landmark,
   Receipt,
   Route,
   Smartphone,
+  Users,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import Reveal from "./Reveal";
 import { featurePath, type Locale } from "./feature-pages";
-import planningShot from "@/public/screenshots/planning.png";
-import mobileShot from "@/public/screenshots/mobilescreen.png";
-import clientListShot from "@/public/screenshots/clientlist.png";
-import invoiceShot from "@/public/screenshots/invoice.png";
+import planningShot from "@/public/screenshots/planning-week.webp";
+import mobileShot from "@/public/screenshots/phone-home.webp";
+import atlasShot from "@/public/screenshots/atlas-chat.webp";
+import clientFileShot from "@/public/screenshots/client-file.webp";
+import invoiceShot from "@/public/screenshots/invoicing-run.webp";
 
 function Bullets({ items, columns = false }: { items: string[]; columns?: boolean }) {
   return (
@@ -61,7 +66,8 @@ function Chip({ icon: Icon, children }: { icon: LucideIcon; children: React.Reac
   );
 }
 
-export default function Features() {
+/** The two features that lead the homepage: planning and the mobile app. */
+export function FlagshipFeatures() {
   const t = useTranslations("features");
   const locale = useLocale() as Locale;
 
@@ -84,6 +90,7 @@ export default function Features() {
           <Reveal delay={0.15} className="lg:-mr-16 xl:-mr-24">
             <Image
               src={planningShot}
+              quality={90}
               alt={t("planning.tagline")}
               className="w-full drop-shadow-2xl"
               sizes="(min-width: 1024px) 50vw, 100vw"
@@ -100,6 +107,7 @@ export default function Features() {
               <div className="mx-auto w-60 overflow-hidden rounded-[2.6rem] border-[9px] border-navy bg-navy shadow-2xl sm:w-72">
                 <Image
                   src={mobileShot}
+                  quality={90}
                   alt={t("mobile.tagline")}
                   className="w-full"
                   sizes="288px"
@@ -121,8 +129,18 @@ export default function Features() {
         </div>
       </div>
 
-      {/* The rest of the platform — card grid */}
-      <div className="mx-auto w-full max-w-[1800px] px-4 py-20 sm:px-6 lg:px-12 lg:py-28 2xl:px-20">
+    </section>
+  );
+}
+
+/** The rest of the platform as a card grid. */
+export function MoreFeatures() {
+  const t = useTranslations("features");
+  const locale = useLocale() as Locale;
+
+  return (
+    <section>
+      <div className="mx-auto w-full max-w-[1800px] px-4 sm:px-6 lg:px-12 2xl:px-20">
         <div className="space-y-6">
           {/* Clients — full-width, complete screenshot beside the story */}
           <Reveal className="rounded-3xl bg-mist p-8 ring-1 ring-ink/5 sm:p-10">
@@ -139,7 +157,8 @@ export default function Features() {
                 <LearnMore href={featurePath(locale, "clients")} label={t("viewMore")} />
               </div>
               <Image
-                src={clientListShot}
+                src={clientFileShot}
+                quality={90}
                 alt={t("clients.tagline")}
                 className="w-full rounded-xl shadow-lg"
                 sizes="(min-width: 1024px) 50vw, 100vw"
@@ -191,6 +210,7 @@ export default function Features() {
             <div className="grid items-center gap-10 lg:grid-cols-2">
               <Image
                 src={invoiceShot}
+                quality={90}
                 alt={t("invoicing.tagline")}
                 className="order-last w-full rounded-xl shadow-lg lg:order-first"
                 sizes="(min-width: 1024px) 50vw, 100vw"
@@ -205,6 +225,69 @@ export default function Features() {
                 </p>
                 <LearnMore href={featurePath(locale, "invoicing")} label={t("viewMore")} />
               </div>
+            </div>
+          </Reveal>
+
+          {/* People, insight and training */}
+          <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+            <Reveal className="flex flex-col rounded-3xl bg-mist p-8 ring-1 ring-ink/5 sm:p-10">
+              <Chip icon={Users}>{t("employees.title")}</Chip>
+              <h3 className="mt-5 text-2xl font-semibold tracking-tight text-ink">
+                {t("employees.tagline")}
+              </h3>
+              <p className="mt-4 text-[15px] leading-relaxed text-ink-soft">
+                {t("employees.description")}
+              </p>
+              <Bullets items={t.raw("employees.bullets") as string[]} />
+              <LearnMore href={featurePath(locale, "employees")} label={t("viewMore")} />
+            </Reveal>
+
+            <Reveal delay={0.08} className="flex flex-col rounded-3xl bg-mist p-8 ring-1 ring-ink/5 sm:p-10">
+              <Chip icon={ChartColumn}>{t("reporting.title")}</Chip>
+              <h3 className="mt-5 text-2xl font-semibold tracking-tight text-ink">
+                {t("reporting.tagline")}
+              </h3>
+              <p className="mt-4 text-[15px] leading-relaxed text-ink-soft">
+                {t("reporting.description")}
+              </p>
+              <Bullets items={t.raw("reporting.bullets") as string[]} />
+              <LearnMore href={featurePath(locale, "reporting")} label={t("viewMore")} />
+            </Reveal>
+
+            <Reveal delay={0.16} className="flex flex-col rounded-3xl bg-mist p-8 ring-1 ring-ink/5 sm:p-10 md:col-span-2 xl:col-span-1">
+              <Chip icon={GraduationCap}>{t("academy.title")}</Chip>
+              <h3 className="mt-5 text-2xl font-semibold tracking-tight text-ink">
+                {t("academy.tagline")}
+              </h3>
+              <p className="mt-4 text-[15px] leading-relaxed text-ink-soft">
+                {t("academy.description")}
+              </p>
+              <Bullets items={t.raw("academy.bullets") as string[]} />
+              <LearnMore href={featurePath(locale, "academy")} label={t("viewMore")} />
+            </Reveal>
+          </div>
+
+          {/* Atlas — full-width, conversation beside the story */}
+          <Reveal className="rounded-3xl bg-mist p-8 ring-1 ring-ink/5 sm:p-10">
+            <div className="grid items-center gap-10 lg:grid-cols-2">
+              <div className="max-w-2xl">
+                <Chip icon={Compass}>{t("atlas.title")}</Chip>
+                <h3 className="mt-5 text-2xl font-semibold tracking-tight text-ink">
+                  {t("atlas.tagline")}
+                </h3>
+                <p className="mt-4 text-[15px] leading-relaxed text-ink-soft">
+                  {t("atlas.description")}
+                </p>
+                <Bullets items={t.raw("atlas.bullets") as string[]} />
+                <LearnMore href={featurePath(locale, "atlas")} label={t("viewMore")} />
+              </div>
+              <Image
+                src={atlasShot}
+                quality={90}
+                alt={t("atlas.tagline")}
+                className="w-full rounded-xl shadow-lg"
+                sizes="(min-width: 1024px) 50vw, 100vw"
+              />
             </div>
           </Reveal>
         </div>

@@ -14,6 +14,7 @@ import {
   findFeatureBySlug,
   type Locale,
 } from "@/components/feature-pages";
+import { pageMetadata } from "@/components/page-metadata";
 import { routing } from "@/i18n/routing";
 
 interface FeaturePageParams {
@@ -52,28 +53,17 @@ export async function generateMetadata({
   if (!feature) return {};
 
   const t = await getTranslations({ locale, namespace: "featurePages" });
-  const title = t(`${feature.key}.metaTitle`);
-  const description = t(`${feature.key}.metaDescription`);
 
-  return {
-    title,
-    description,
-    alternates: {
-      canonical: featurePath(locale, feature.key),
-      languages: {
-        "nl-BE": featurePath("nl", feature.key),
-        "fr-BE": featurePath("fr", feature.key),
-        "en-BE": featurePath("en", feature.key),
-      },
+  return pageMetadata({
+    locale,
+    path: {
+      nl: featurePath("nl", feature.key),
+      fr: featurePath("fr", feature.key),
+      en: featurePath("en", feature.key),
     },
-    openGraph: {
-      title,
-      description,
-      type: "website",
-      siteName: "Stegocare",
-      url: featurePath(locale, feature.key),
-    },
-  };
+    title: t(`${feature.key}.metaTitle`),
+    description: t(`${feature.key}.metaDescription`),
+  });
 }
 
 export default async function FeatureDetailPage({
@@ -150,6 +140,7 @@ export default async function FeatureDetailPage({
             <Reveal>
               <Image
                 src={desktopShots[0].image}
+                quality={90}
                 alt={tFeatures(`${key}.tagline`)}
                 className="w-full drop-shadow-2xl"
                 sizes="(min-width: 1024px) 1024px, 100vw"
@@ -168,6 +159,7 @@ export default async function FeatureDetailPage({
                   >
                     <Image
                       src={shot.image}
+                      quality={90}
                       alt={tFeatures(`${key}.tagline`)}
                       className="w-full"
                       sizes="240px"
@@ -201,6 +193,7 @@ export default async function FeatureDetailPage({
             <Reveal key={i} className="mt-14">
               <Image
                 src={shot.image}
+                quality={90}
                 alt={tFeatures(`${key}.tagline`)}
                 className="w-full drop-shadow-xl"
                 sizes="(min-width: 768px) 768px, 100vw"

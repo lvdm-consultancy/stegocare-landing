@@ -6,11 +6,12 @@ import { notFound } from "next/navigation";
 import { ArrowRight, Building2, ExternalLink, Mail, MapPin } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import ContactForm from "@/components/ContactForm";
 import Reveal from "@/components/Reveal";
-import { CONTACT_URL, DEMO_PATH } from "@/components/links";
+import { CONTACT_PATH, CONTACT_URL, DEMO_PATH } from "@/components/links";
+import { pageMetadata } from "@/components/page-metadata";
 import { routing } from "@/i18n/routing";
 import teamShot from "@/public/lvdm-collegues-pictures/siemen-and-simon.jpg";
-import workingShot from "@/public/lvdm-collegues-pictures/working.jpg";
 
 const OFFICE_ADDRESS = ["Brain Embassy", "Kipdorpbrug 10", "2000 Antwerpen"];
 const OFFICE_MAPS_URL =
@@ -26,19 +27,12 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "contactPage" });
 
-  return {
+  return pageMetadata({
+    locale,
+    path: CONTACT_PATH,
     title: t("metaTitle"),
     description: t("metaDescription"),
-    alternates: {
-      canonical: `/${locale}/contact`,
-      languages: {
-        "nl-BE": "/nl/contact",
-        "fr-BE": "/fr/contact",
-        "en-BE": "/en/contact",
-        "x-default": "/nl/contact",
-      },
-    },
-  };
+  });
 }
 
 export default async function ContactPage({
@@ -68,9 +62,9 @@ export default async function ContactPage({
           </div>
         </div>
 
-        {/* People + ways to reach us */}
+        {/* Ways to reach us + form */}
         <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-          <div className="grid items-center gap-14 lg:grid-cols-[6fr_5fr] lg:gap-20">
+          <div className="grid gap-14 lg:grid-cols-[5fr_7fr] lg:gap-16">
             <Reveal>
               {/* Mail */}
               <div className="flex items-start gap-4">
@@ -135,30 +129,21 @@ export default async function ContactPage({
               </div>
             </Reveal>
 
-            {/* The people you'll talk to */}
-            <Reveal delay={0.15} className="relative pb-14 pr-8">
-              <Image
-                src={teamShot}
-                alt={t("photoAlt")}
-                className="w-full rounded-3xl object-cover shadow-xl ring-1 ring-ink/10"
-                sizes="(min-width: 1024px) 40vw, 100vw"
-                placeholder="blur"
-              />
-              <div className="absolute -bottom-0 right-0 w-2/5 rotate-[3deg]">
-                <Image
-                  src={workingShot}
-                  alt=""
-                  className="w-full rounded-2xl object-cover shadow-2xl ring-4 ring-white"
-                  sizes="20vw"
-                  placeholder="blur"
-                />
-              </div>
+            <Reveal delay={0.1}>
+              <ContactForm />
             </Reveal>
           </div>
 
-          {/* Company details band */}
-          <Reveal className="mt-16 lg:mt-24">
-            <div className="grid gap-8 rounded-3xl bg-mist p-8 ring-1 ring-ink/5 sm:p-10 md:grid-cols-3">
+          {/* The people you'll talk to + company details */}
+          <Reveal className="mt-16 grid gap-8 lg:mt-20 lg:grid-cols-[5fr_7fr] lg:gap-16">
+            <Image
+              src={teamShot}
+              alt={t("photoAlt")}
+              className="h-full w-full rounded-3xl object-cover ring-1 ring-ink/10"
+              sizes="(min-width: 1024px) 40vw, 100vw"
+              placeholder="blur"
+            />
+            <div className="grid content-center gap-8 rounded-3xl bg-mist p-8 ring-1 ring-ink/5 sm:grid-cols-2 sm:p-10">
               <div className="flex items-start gap-4">
                 <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand-tint">
                   <Building2 className="h-4.5 w-4.5 text-brand-deep" />

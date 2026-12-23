@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Stegocare | Home and family care software",
-    "description": "Software for family and home care organisations: Stegocare bundles scheduling, client files, time registration, Vesta reporting and invoicing in one platform, with a mobile app for caregivers."
+    "description": "Software for family and home care: scheduling, client files, hours, Vesta reporting and invoicing in one platform, with a mobile app for caregivers."
   },
   "navbar": {
     "features": "Features",
@@ -10,15 +10,34 @@
     "login": "Log in",
     "requestDemo": "Request a demo",
     "openMenu": "Open menu",
-    "closeMenu": "Close menu"
+    "closeMenu": "Close menu",
+    "label": "Main menu",
+    "integrations": "Integrations",
+    "about": "About us",
+    "groups": {
+      "care": "Organising care",
+      "staff": "For your staff",
+      "admin": "Administration and insight"
+    }
   },
   "hero": {
     "headline": "Care planning that finally keeps up with <em>care</em>.",
-    "subheadline": "Stegocare brings scheduling, client files, timesheets, mileage and invoicing for family and home care organisations into one platform. With a mobile app that puts every caregiver's day in their pocket. Less administration, fewer errors, more time at the client's side.",
+    "subheadline": "Planning, client files, hours and invoicing for family and home care in one platform, with a mobile app for your caregivers.",
     "ctaPrimary": "Request a demo",
     "ctaSecondary": "Log in",
-    "hiring": "We're hiring",
-    "hiringCta": "View vacancy"
+    "hiring": "We're growing",
+    "hiringCta": "View vacancy",
+    "newFeature": "New",
+    "newFeatureCta": "Discover Atlas",
+    "video": {
+      "play": "Watch the video",
+      "duration": "2 min",
+      "label": "Stegocare product video (in Dutch, with subtitles)",
+      "demoLink": "Request a demo",
+      "sound": "Watch with sound",
+      "pausePreview": "Pause the video",
+      "resumePreview": "Resume the video"
+    }
   },
   "socialProof": {
     "tagline": "Built for Flemish home and family care."
@@ -97,13 +116,58 @@
       "title": "Invoicing",
       "tagline": "From performed care to sent invoice",
       "description": "Delivered care becomes a correct invoice, automatically built from the registered performances and the client's tariff situation. PDF generation included."
+    },
+    "employees": {
+      "title": "Employees",
+      "tagline": "Every employee, every contract, one clear overview",
+      "description": "Employment records, schedules and personal traits sit together in one employee file. You see who works when, what changed and what your planners need to take into account, including during a gradual return to work.",
+      "bullets": [
+        "Employment records on a timeline, from the first to the current one",
+        "Schedule per day, with temporary schedules and gradual return to work",
+        "Traits and restrictions that show up as warnings in the planning",
+        "Notes, documents and suspensions kept with the employee"
+      ]
+    },
+    "reporting": {
+      "title": "Reporting",
+      "tagline": "Know where you stand, before the year is over",
+      "description": "Follow your hours, files and targets per district on one dashboard. You see straight away who is on track and where to adjust. Have another question? Ask Atlas in plain language.",
+      "bullets": [
+        "Hours worked against your quota, with a year-end forecast",
+        "Targets and results per district",
+        "Reports to download for your board or team"
+      ]
+    },
+    "academy": {
+      "title": "Academy",
+      "tagline": "Training that fits into the workday",
+      "description": "From first aid to mental health: with Academy you prepare courses for your caregivers. They follow them in the mobile app, whenever it suits them.",
+      "bullets": [
+        "Manage and publish courses from the back office",
+        "Followed in the mobile app caregivers already use",
+        "Duration and validity per course",
+        "Quick search by title or keyword"
+      ]
+    },
+    "atlas": {
+      "title": "Atlas",
+      "tagline": "Ask your question, get your numbers",
+      "description": "Atlas is the AI assistant in Stegocare. You type your question the way you would ask a colleague and get an answer based on your own data, with the table to go with it.",
+      "bullets": [
+        "Questions about clients, files, employees, hours and invoices",
+        "Answers in plain language, with a table you can sort and download",
+        "Every answer states which data was used",
+        "Only for the people you give access"
+      ]
     }
   },
   "integrations": {
     "title": "Trusted integrations",
     "heading": "Seamlessly connected to the platforms you rely on",
     "description": "From Vesta submissions to your payroll and accounting: Stegocare exchanges data directly with the services you already work with, so nothing gets retyped twice.",
-    "addMore": "And more"
+    "addMore": "Your software",
+    "otherSoftware": "Using a different accounting package, another payroll provider such as SD Worx, or your own sign-in system? Stegocare is built API-first, so we build the connection to the software you use.",
+    "link": "See all integrations"
   },
   "featurePages": {
     "common": {
@@ -343,13 +407,141 @@
           "a": "Yes, reconciliation reports show exactly what was submitted and billed, so the two always match."
         }
       ]
+    },
+    "employees": {
+      "metaTitle": "Employee management for home care | Stegocare",
+      "metaDescription": "Employment records, schedules, restrictions and documents for your staff in one file that works directly with the planning.",
+      "intro": "Good planning starts with correct information about your staff. Stegocare keeps contracts, schedules and restrictions in one place, and the planning takes them into account.",
+      "sections": [
+        {
+          "title": "The full history on one timeline",
+          "body": "Every employment record sits on a timeline, with role, district, weekly hours and schedule. When something changes, you revise the record and the history is kept."
+        },
+        {
+          "title": "Working differently for a while",
+          "body": "Record a temporary schedule or follow a gradual return to work. The schedule shows straight away when someone is not working."
+        },
+        {
+          "title": "Restrictions your planner can see",
+          "body": "Is someone not allowed to lift, or should an employee and a client not be planned together? Record it once and the planning shows a warning."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I see the history of an employment record?",
+          "a": "Yes. All past and current records are on a timeline in the employee file."
+        },
+        {
+          "q": "Does Stegocare support a gradual return to work?",
+          "a": "Yes. The hours someone temporarily does not work are visible in the employee's schedule."
+        },
+        {
+          "q": "Does the planning take restrictions into account?",
+          "a": "Yes. Restrictions and relations marked as not to be planned together show up as warnings in the planning."
+        }
+      ]
+    },
+    "reporting": {
+      "metaTitle": "Reporting and dashboards for home care | Stegocare",
+      "metaDescription": "Follow hours, quota and targets per district on one dashboard, with a year-end forecast.",
+      "intro": "Numbers only help when you see them in time. Stegocare shows how your organisation is doing, per period and per district, based on what your team registers every day.",
+      "sections": [
+        {
+          "title": "Your quota under control",
+          "body": "The dashboard compares hours worked with your target and gives a year-end forecast. You see in time which districts are behind or above target."
+        },
+        {
+          "title": "From overview to detail",
+          "body": "Choose a period and a district, and click through to the details behind a number. Reports can be downloaded straight from the dashboard."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I follow targets per district?",
+          "a": "Yes. The dashboard shows per district whether you are behind, on track or above target."
+        },
+        {
+          "q": "Can I download reports?",
+          "a": "Yes. You download them straight from the dashboard."
+        }
+      ]
+    },
+    "academy": {
+      "metaTitle": "E-learning for caregivers | Stegocare Academy",
+      "metaDescription": "Prepare courses in the back office and let caregivers follow them in the mobile app they use every day.",
+      "intro": "Learning is part of good care, but yet another platform is not. With Academy, courses live in the same app as the planning.",
+      "sections": [
+        {
+          "title": "Prepared in the back office",
+          "body": "Add a course, give it keywords and decide when it becomes visible in the app. One list shows the status, version and duration of all your courses."
+        },
+        {
+          "title": "Learning in the app",
+          "body": "Caregivers find their courses in the mobile app and see which are new and which they have already started."
+        },
+        {
+          "title": "Validity per course",
+          "body": "Does a course need to be repeated after a while? Set a validity per course, or let it never expire."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where do caregivers follow the courses?",
+          "a": "In the Stegocare mobile app, next to their planning and registrations."
+        },
+        {
+          "q": "Can I add my own courses?",
+          "a": "Yes. You add courses in the back office and choose when they become visible in the app."
+        },
+        {
+          "q": "Can a course expire?",
+          "a": "Yes. You can set a validity per course."
+        }
+      ]
+    },
+    "atlas": {
+      "metaTitle": "Atlas: ask questions about your care data | Stegocare",
+      "metaDescription": "Ask for your numbers in plain language. Atlas, the AI assistant in Stegocare, answers from your own data and shows where the answer comes from.",
+      "intro": "Want to know how many files each district has, or who travels by bike? With Atlas you don't need to have a report made for that.",
+      "sections": [
+        {
+          "title": "Questions in plain language",
+          "body": "How many active files does each district have? How many sick days were there last month? You ask, Atlas looks it up. If your question isn't clear enough, Atlas asks what you mean."
+        },
+        {
+          "title": "You see where the answer comes from",
+          "body": "Atlas states which data was used and how it was counted. If something isn't in the data, Atlas says so. Atlas uses AI and can make mistakes, so check a number before you use it formally."
+        },
+        {
+          "title": "Careful with personal data",
+          "body": "Ask for a list of names and it appears straight on your screen. The AI model doesn't see the rows, only the column names and the number of rows. Atlas can look data up, but can't change anything."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who can use Atlas?",
+          "a": "Only employees with a role you have given access to Atlas. Atlas answers for the whole organisation, so grant that access with care."
+        },
+        {
+          "q": "Can Atlas change my data?",
+          "a": "No. Atlas can only read."
+        },
+        {
+          "q": "Can I download an answer?",
+          "a": "Yes. You can sort and download the table that comes with an answer."
+        },
+        {
+          "q": "Which language does Atlas answer in?",
+          "a": "Atlas currently answers in Dutch."
+        }
+      ]
     }
   },
   "contactPage": {
     "metaTitle": "Contact | Stegocare",
-    "metaDescription": "Get in touch with the Stegocare team: email us, visit us at Brain Embassy in Antwerp or request a demo right away.",
+    "metaDescription": "Contact the Stegocare team: send a message through the form, visit us at Brain Embassy in Antwerp or request a demo right away.",
     "heading": "Contact",
-    "intro": "Questions about Stegocare? Email us, drop by the office or request a demo right away.",
+    "intro": "Questions about Stegocare? Send us a message, drop by the office or request a demo right away.",
     "photoAlt": "The team behind Stegocare at work",
     "visit": {
       "title": "Visit us",
@@ -370,13 +562,28 @@
       "seat": "Lange Dijkstraat 38/101, 2060 Antwerp",
       "note": "The registered office is not a visiting address: you'll find us at Brain Embassy.",
       "websiteLabel": "Website"
+    },
+    "form": {
+      "title": "Send us a message",
+      "name": "Name",
+      "email": "Email address",
+      "organisation": "Organisation (optional)",
+      "subject": "Subject",
+      "message": "Message",
+      "messagePlaceholder": "How can we help?",
+      "submit": "Send message",
+      "sending": "Sending...",
+      "successTitle": "Thanks for your message!",
+      "successBody": "We reply within one working day.",
+      "error": "Something went wrong while sending. Try again or email us directly.",
+      "privacy": "We only use your details to answer your question. They are never shared with third parties."
     }
   },
   "careersPage": {
     "metaTitle": "Careers | Stegocare",
     "metaDescription": "Help build Stegocare, the software for family and home care. See our open positions in Antwerp.",
     "heading": "Build Stegocare with us",
-    "intro": "Stegocare is built by a small team at LVDM Consultancy in Antwerp, side by side with Gezinszorg Villers. Want to make software that caregivers use every day? Take a look at our open positions.",
+    "intro": "Stegocare is built by the team at LVDM Consultancy in Antwerp, side by side with Gezinszorg Villers. Want to make software that caregivers use every day? Take a look at our open positions.",
     "openingsTitle": "Open positions",
     "applyOnLinkedIn": "View and apply on LinkedIn",
     "noOpenings": "There are no open positions right now.",
@@ -452,6 +659,155 @@
     "privacyPolicy": "Privacy Policy",
     "termsOfService": "Terms of Service",
     "status": "Status",
-    "careers": "Careers"
+    "careers": "Careers",
+    "company": "Company"
+  },
+  "integrationsPage": {
+    "metaTitle": "Integrations | Stegocare",
+    "metaDescription": "Stegocare works with Vesta, Liantis, Yuki and BelRAI. Using other software? We build the connection through our API.",
+    "heading": "Enter it once, right everywhere",
+    "intro": "You already work with government systems, your payroll provider and your accounting. Stegocare passes the data on, so your team doesn't have to retype it.",
+    "custom": {
+      "heading": "Using other software? We connect it.",
+      "body": "Stegocare is built API-first: data moves in and out of the platform in a standard, secure way. You don't have to switch packages to work with Stegocare. We look at what you use together and build the connection for you.",
+      "items": {
+        "accounting": {
+          "name": "Accounting",
+          "body": "We exchange invoices and payments with the accounting package you or your accountant already use."
+        },
+        "payroll": {
+          "name": "Payroll provider",
+          "body": "Hours and absences go to your own payroll provider (sociaal secretariaat), for example SD Worx."
+        },
+        "signIn": {
+          "name": "Sign-in",
+          "body": "Your team signs in through your organisation's identity provider, such as Microsoft Entra ID or any other provider that supports SAML or OpenID Connect."
+        }
+      }
+    },
+    "existingHeading": "What Stegocare already works with",
+    "items": {
+      "vesta": {
+        "name": "Vesta",
+        "purpose": "Registration with the Flemish government",
+        "body": "Files and hours worked go from Stegocare to Vesta. In the client file you see what was submitted and what still needs fixing."
+      },
+      "liantis": {
+        "name": "Liantis",
+        "purpose": "Payroll",
+        "body": "You link employees to their records at Liantis. Once timesheets are checked, you send hours and absences on for payroll."
+      },
+      "yuki": {
+        "name": "Yuki",
+        "purpose": "Accounting",
+        "body": "Invoices go straight to your accounting. Payments come back, so Stegocare shows which invoices are still open."
+      },
+      "belrai": {
+        "name": "BelRAI",
+        "purpose": "Assessing care needs",
+        "body": "BelRAI Screener scores sit in the client file and count towards intake and revision. A direct connection with BelRAI is in preparation."
+      },
+      "ehealth": {
+        "name": "eHealth",
+        "purpose": "Secure access to government services",
+        "body": "Stegocare uses your organisation's eHealth certificate to exchange data securely with government services such as Vesta."
+      },
+      "signIn": {
+        "name": "Microsoft and Google",
+        "purpose": "Sign-in",
+        "body": "Your staff can sign in with the account they already have. Prefer a separate email address and password for Stegocare? That works too."
+      },
+      "aws": {
+        "name": "Amazon Web Services",
+        "purpose": "Hosting",
+        "body": "Stegocare runs on AWS in the European Union, and backups stay there too. You don't have to manage any servers yourself."
+      }
+    }
+  },
+  "securityPage": {
+    "metaTitle": "Security | Stegocare",
+    "metaDescription": "How Stegocare protects your clients' and employees' data: hosting in the EU, access per role, audit logs and daily backups.",
+    "heading": "Care data deserves good protection",
+    "intro": "You trust us with data about people who need care. Here is how we protect it.",
+    "topics": {
+      "hosting": {
+        "title": "Hosted in the EU",
+        "body": "Stegocare runs on Amazon Web Services in the European Union. Backups stay in the EU too."
+      },
+      "signIn": {
+        "title": "Secure sign-in",
+        "body": "Staff sign in with your organisation's account, at Microsoft or Google. Accounts we manage ourselves always ask for an extra code."
+      },
+      "access": {
+        "title": "Access per role",
+        "body": "You decide per role who can see and change what. A caregiver has different rights from a planner or an accountant."
+      },
+      "audit": {
+        "title": "Everything can be traced",
+        "body": "Audit logs record who views or changes data. Personal data is masked in technical logs."
+      },
+      "encryption": {
+        "title": "Encrypted",
+        "body": "Data is encrypted in transit and in storage."
+      },
+      "backups": {
+        "title": "Daily backups",
+        "body": "We make a backup every day and keep a copy in a separate, protected environment. We also test that we can restore it."
+      }
+    },
+    "questions": {
+      "title": "Questions from your DPO or IT partner?",
+      "body": "We're happy to go through how Stegocare handles data and to send you the information you need.",
+      "contact": "Get in touch",
+      "status": "View system status"
+    }
+  },
+  "aboutPage": {
+    "metaTitle": "About us | Stegocare",
+    "metaDescription": "Stegocare is the platform an Antwerp home care organisation runs on every day, from scheduling to invoicing, with clear agreements on availability and support.",
+    "heading": "One platform for your whole care organisation",
+    "intro": "Scheduling, client files, registration and invoicing have to work every day, for everyone. That is what Stegocare is built for.",
+    "photoAlt": "The team behind Stegocare at work",
+    "sections": [
+      {
+        "title": "In use every day",
+        "body": "Gezinszorg Villers schedules, registers and invoices with Stegocare every day. From the district manager in the office to the caregiver on the road."
+      },
+      {
+        "title": "Ready for multiple districts",
+        "body": "Each district works with its own clients, employees and targets. You keep the overview of the whole organisation and decide per role who sees what."
+      },
+      {
+        "title": "Built to stay available",
+        "body": "Stegocare runs on multiple servers at AWS in the EU. If the database fails, a second data centre takes over. A copy of the daily backup is kept in a separate environment."
+      },
+      {
+        "title": "Support with fixed agreements",
+        "body": "An SLA sets out, per priority, how fast we respond and resolve. You know up front what you can count on."
+      },
+      {
+        "title": "A planned switch",
+        "body": "Together we look at which data comes along from your current system, what your roles look like and which integrations you need. Only then do you go live."
+      },
+      {
+        "title": "Flemish rules built in",
+        "body": "Intake and revision, the F51, Vesta and the care hours quota are part of the platform. No separate lists to keep."
+      }
+    ],
+    "screenshotAlt": "The weekly schedule of a district in Stegocare",
+    "partners": {
+      "title": "Technology and care at the same table",
+      "body": "LVDM Consultancy develops and runs Stegocare. Gezinszorg Villers brings in everyday practice. That way new features are first tested against real care work."
+    }
+  },
+  "legalPages": {
+    "privacy": {
+      "metaTitle": "Privacy Policy | Stegocare",
+      "metaDescription": "Privacy policy and data protection information for Stegocare, compliant with GDPR and Belgian data protection laws."
+    },
+    "terms": {
+      "metaTitle": "Terms & Conditions | Stegocare",
+      "metaDescription": "Terms and conditions for using Stegocare, the software platform for family care and home care organisations."
+    }
   }
 }
