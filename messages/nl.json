@@ -147,6 +147,17 @@
         "Duur en geldigheid per opleiding",
         "Snel terugvinden op titel of trefwoord"
       ]
+    },
+    "atlas": {
+      "title": "Atlas",
+      "tagline": "Stel je vraag, krijg je cijfers",
+      "description": "Atlas is de AI-assistent van Stegocare. Je typt je vraag zoals je ze aan een collega zou stellen en krijgt een antwoord op basis van je eigen gegevens, met de tabel erbij.",
+      "bullets": [
+        "Vragen over cliënten, dossiers, medewerkers, uren en facturen",
+        "Antwoord in gewone taal, met een tabel die je kan sorteren en downloaden",
+        "Bij elk antwoord staat welke gegevens gebruikt zijn",
+        "Alleen voor wie jij toegang geeft"
+      ]
     }
   },
   "integrations": {
@@ -490,6 +501,39 @@
         {
           "q": "Kan een opleiding vervallen?",
           "a": "Ja. Je kan per opleiding een geldigheid instellen."
+        }
+      ]
+    },
+    "atlas": {
+      "metaTitle": "Atlas: stel vragen over je zorggegevens | Stegocare",
+      "metaDescription": "Vraag je cijfers op in gewone taal. Atlas, de AI-assistent van Stegocare, antwoordt op basis van je eigen gegevens en toont waar het antwoord vandaan komt.",
+      "intro": "Even weten hoeveel dossiers elke wijk heeft of wie er met de fiets rijdt? Met Atlas hoef je daarvoor geen rapport te laten maken.",
+      "sections": [
+        {
+          "title": "Vragen in gewone taal",
+          "body": "Hoeveel actieve dossiers heeft elke wijk? Hoeveel ziektedagen waren er vorige maand? Je stelt de vraag en Atlas zoekt het op. Is je vraag niet duidelijk genoeg, dan vraagt Atlas wat je precies bedoelt."
+        },
+        {
+          "title": "Je ziet waar het antwoord vandaan komt",
+          "body": "Atlas vermeldt welke gegevens gebruikt zijn en hoe er geteld werd. Staat iets niet in de gegevens, dan zegt Atlas dat. Atlas werkt met AI en kan fouten maken, dus controleer een cijfer voor je het formeel gebruikt."
+        },
+        {
+          "title": "Voorzichtig met persoonsgegevens",
+          "body": "Vraag je een lijst met namen, dan verschijnt die rechtstreeks op je scherm. Het AI-model krijgt de rijen niet te zien, alleen de kolomnamen en het aantal. Atlas kan gegevens opvragen, maar niets wijzigen."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Wie kan Atlas gebruiken?",
+          "a": "Alleen medewerkers met een rol waaraan jij Atlas toekent. Atlas antwoordt over de hele organisatie, dus geef de toegang bewust."
+        },
+        {
+          "q": "Kan Atlas iets aanpassen in mijn gegevens?",
+          "a": "Nee. Atlas kan alleen lezen."
+        },
+        {
+          "q": "Kan ik een antwoord downloaden?",
+          "a": "Ja. De tabel bij een antwoord kan je sorteren en downloaden."
         }
       ]
     }

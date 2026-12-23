@@ -6,6 +6,7 @@ import {
   CalendarRange,
   ChartColumn,
   Check,
+  Compass,
   FileText,
   FolderOpen,
   GraduationCap,
@@ -20,7 +21,8 @@ import { useLocale, useTranslations } from "next-intl";
 import Reveal from "./Reveal";
 import { featurePath, type Locale } from "./feature-pages";
 import planningShot from "@/public/screenshots/planning-week.webp";
-import mobileShot from "@/public/screenshots/mobilescreen.png";
+import mobileShot from "@/public/screenshots/phone-calendar.webp";
+import atlasShot from "@/public/screenshots/atlas-chat.webp";
 import clientFileShot from "@/public/screenshots/client-file.webp";
 import invoiceShot from "@/public/screenshots/invoicing-run.webp";
 
@@ -249,6 +251,29 @@ export default function Features() {
               <LearnMore href={featurePath(locale, "academy")} label={t("viewMore")} />
             </Reveal>
           </div>
+
+          {/* Atlas — full-width, conversation beside the story */}
+          <Reveal className="rounded-3xl bg-mist p-8 ring-1 ring-ink/5 sm:p-10">
+            <div className="grid items-center gap-10 lg:grid-cols-2">
+              <div className="max-w-2xl">
+                <Chip icon={Compass}>{t("atlas.title")}</Chip>
+                <h3 className="mt-5 text-2xl font-semibold tracking-tight text-ink">
+                  {t("atlas.tagline")}
+                </h3>
+                <p className="mt-4 text-[15px] leading-relaxed text-ink-soft">
+                  {t("atlas.description")}
+                </p>
+                <Bullets items={t.raw("atlas.bullets") as string[]} />
+                <LearnMore href={featurePath(locale, "atlas")} label={t("viewMore")} />
+              </div>
+              <Image
+                src={atlasShot}
+                alt={t("atlas.tagline")}
+                className="w-full rounded-xl shadow-lg"
+                sizes="(min-width: 1024px) 50vw, 100vw"
+              />
+            </div>
+          </Reveal>
         </div>
       </div>
     </section>

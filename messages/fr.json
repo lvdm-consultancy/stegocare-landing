@@ -147,6 +147,17 @@
         "Durée et validité par formation",
         "Recherche rapide par titre ou mot-clé"
       ]
+    },
+    "atlas": {
+      "title": "Atlas",
+      "tagline": "Posez votre question, obtenez vos chiffres",
+      "description": "Atlas est l'assistant IA de Stegocare. Vous écrivez votre question comme vous la poseriez à un collègue et recevez une réponse basée sur vos propres données, tableau à l'appui.",
+      "bullets": [
+        "Questions sur les clients, dossiers, collaborateurs, heures et factures",
+        "Réponse en langage courant, avec un tableau à trier et à télécharger",
+        "Chaque réponse indique les données utilisées",
+        "Uniquement pour les personnes à qui vous donnez accès"
+      ]
     }
   },
   "integrations": {
@@ -490,6 +501,43 @@
         {
           "q": "Une formation peut-elle expirer ?",
           "a": "Oui. Vous pouvez définir une validité par formation."
+        }
+      ]
+    },
+    "atlas": {
+      "metaTitle": "Atlas : interrogez vos données de soins | Stegocare",
+      "metaDescription": "Demandez vos chiffres en langage courant. Atlas, l'assistant IA de Stegocare, répond à partir de vos propres données et montre d'où vient la réponse.",
+      "intro": "Combien de dossiers compte chaque quartier ? Qui se déplace à vélo ? Avec Atlas, plus besoin de faire préparer un rapport pour le savoir.",
+      "sections": [
+        {
+          "title": "Des questions en langage courant",
+          "body": "Combien de dossiers actifs compte chaque quartier ? Combien de jours de maladie y a-t-il eu le mois dernier ? Vous posez la question et Atlas cherche la réponse. Si votre question n'est pas assez claire, Atlas vous demande de préciser."
+        },
+        {
+          "title": "Vous voyez d'où vient la réponse",
+          "body": "Atlas indique les données utilisées et la méthode de comptage. Si une information ne figure pas dans les données, Atlas le dit. Atlas utilise l'IA et peut se tromper : vérifiez un chiffre avant de l'utiliser officiellement."
+        },
+        {
+          "title": "Prudent avec les données personnelles",
+          "body": "Si vous demandez une liste de noms, elle s'affiche directement à l'écran. Le modèle d'IA ne voit pas les lignes, seulement les noms des colonnes et le nombre de lignes. Atlas peut consulter des données, mais ne peut rien modifier."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Qui peut utiliser Atlas ?",
+          "a": "Uniquement les collaborateurs dont le rôle donne accès à Atlas. Atlas répond sur l'ensemble de l'organisation : accordez donc cet accès avec soin."
+        },
+        {
+          "q": "Atlas peut-il modifier mes données ?",
+          "a": "Non. Atlas peut uniquement lire."
+        },
+        {
+          "q": "Puis-je télécharger une réponse ?",
+          "a": "Oui. Vous pouvez trier et télécharger le tableau qui accompagne une réponse."
+        },
+        {
+          "q": "Dans quelle langue Atlas répond-il ?",
+          "a": "Atlas répond actuellement en néerlandais."
         }
       ]
     }

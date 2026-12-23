@@ -2,6 +2,7 @@ import type { LucideIcon } from "lucide-react";
 import {
   CalendarRange,
   ChartColumn,
+  Compass,
   FileText,
   FolderOpen,
   GraduationCap,
@@ -22,10 +23,9 @@ import employeeContractShot from "@/public/screenshots/employee-contract.webp";
 import employeeTraitsShot from "@/public/screenshots/employee-traits.webp";
 import invoicingListShot from "@/public/screenshots/invoicing-list.webp";
 import invoicingRunShot from "@/public/screenshots/invoicing-run.webp";
-import phoneAfrondenShot from "@/public/screenshots/phone-afronden.png";
 import phoneCalendarShot from "@/public/screenshots/phone-calendar.webp";
-import phoneHomeShot from "@/public/screenshots/phone-home.png";
 import phoneLeaveShot from "@/public/screenshots/phone-leave.webp";
+import phoneMenuShot from "@/public/screenshots/phone-menu.webp";
 import planningVisitShot from "@/public/screenshots/planning-visit.webp";
 import reportingDashboardShot from "@/public/screenshots/reporting-dashboard.webp";
 
@@ -67,9 +67,9 @@ export const FEATURE_PAGES: FeaturePage[] = [
     key: "mobile",
     icon: Smartphone,
     shots: [
-      { image: phoneHomeShot, phone: true },
       { image: phoneCalendarShot, phone: true },
       { image: phoneLeaveShot, phone: true },
+      { image: phoneMenuShot, phone: true },
     ],
     slugs: {
       nl: "mobiele-app",
@@ -100,7 +100,7 @@ export const FEATURE_PAGES: FeaturePage[] = [
   {
     key: "timeAndTravel",
     icon: Route,
-    shots: [{ image: phoneAfrondenShot, phone: true }],
+    shots: [{ image: phoneCalendarShot, phone: true }],
     slugs: {
       nl: "tijdsregistratie-en-verplaatsingen",
       en: "time-and-travel-registration",
@@ -140,11 +140,21 @@ export const FEATURE_PAGES: FeaturePage[] = [
   {
     key: "reporting",
     icon: ChartColumn,
-    shots: [{ image: reportingDashboardShot }, { image: atlasChatShot }],
+    shots: [{ image: reportingDashboardShot }],
     slugs: {
       nl: "rapportering",
       en: "reporting",
       fr: "rapports",
+    },
+  },
+  {
+    key: "atlas",
+    icon: Compass,
+    shots: [{ image: atlasChatShot }],
+    slugs: {
+      nl: "atlas",
+      en: "atlas",
+      fr: "atlas",
     },
   },
   {
@@ -172,7 +182,10 @@ export const FEATURE_GROUPS: FeatureGroup[] = [
     labelKey: "staff",
     features: ["mobile", "timeAndTravel", "employees", "academy"],
   },
-  { labelKey: "admin", features: ["invoicing", "vesta", "reporting"] },
+  {
+    labelKey: "admin",
+    features: ["invoicing", "vesta", "reporting", "atlas"],
+  },
 ];
 
 export function findFeatureByKey(key: string): FeaturePage | undefined {

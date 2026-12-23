@@ -147,6 +147,17 @@
         "Duration and validity per course",
         "Quick search by title or keyword"
       ]
+    },
+    "atlas": {
+      "title": "Atlas",
+      "tagline": "Ask your question, get your numbers",
+      "description": "Atlas is the AI assistant in Stegocare. You type your question the way you would ask a colleague and get an answer based on your own data, with the table to go with it.",
+      "bullets": [
+        "Questions about clients, files, employees, hours and invoices",
+        "Answers in plain language, with a table you can sort and download",
+        "Every answer states which data was used",
+        "Only for the people you give access"
+      ]
     }
   },
   "integrations": {
@@ -490,6 +501,43 @@
         {
           "q": "Can a course expire?",
           "a": "Yes. You can set a validity per course."
+        }
+      ]
+    },
+    "atlas": {
+      "metaTitle": "Atlas: ask questions about your care data | Stegocare",
+      "metaDescription": "Ask for your numbers in plain language. Atlas, the AI assistant in Stegocare, answers from your own data and shows where the answer comes from.",
+      "intro": "Want to know how many files each district has, or who travels by bike? With Atlas you don't need to have a report made for that.",
+      "sections": [
+        {
+          "title": "Questions in plain language",
+          "body": "How many active files does each district have? How many sick days were there last month? You ask, Atlas looks it up. If your question isn't clear enough, Atlas asks what you mean."
+        },
+        {
+          "title": "You see where the answer comes from",
+          "body": "Atlas states which data was used and how it was counted. If something isn't in the data, Atlas says so. Atlas uses AI and can make mistakes, so check a number before you use it formally."
+        },
+        {
+          "title": "Careful with personal data",
+          "body": "Ask for a list of names and it appears straight on your screen. The AI model doesn't see the rows, only the column names and the number of rows. Atlas can look data up, but can't change anything."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who can use Atlas?",
+          "a": "Only employees with a role you have given access to Atlas. Atlas answers for the whole organisation, so grant that access with care."
+        },
+        {
+          "q": "Can Atlas change my data?",
+          "a": "No. Atlas can only read."
+        },
+        {
+          "q": "Can I download an answer?",
+          "a": "Yes. You can sort and download the table that comes with an answer."
+        },
+        {
+          "q": "Which language does Atlas answer in?",
+          "a": "Atlas currently answers in Dutch."
         }
       ]
     }
