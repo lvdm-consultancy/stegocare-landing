@@ -137,8 +137,8 @@ export function MoreFeatures() {
   const locale = useLocale() as Locale;
 
   return (
-    <section className="border-t border-ink/5">
-      <div className="mx-auto w-full max-w-[1800px] px-4 py-20 sm:px-6 lg:px-12 lg:py-28 2xl:px-20">
+    <section>
+      <div className="mx-auto w-full max-w-[1800px] px-4 sm:px-6 lg:px-12 2xl:px-20">
         <div className="space-y-6">
           {/* Clients — full-width, complete screenshot beside the story */}
           <Reveal className="rounded-3xl bg-mist p-8 ring-1 ring-ink/5 sm:p-10">

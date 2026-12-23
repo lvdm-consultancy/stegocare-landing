@@ -141,7 +141,7 @@ export default function Integrations() {
 
   return (
     <section>
-      <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
+      <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
         <div className="grid items-center gap-14 lg:grid-cols-2 lg:gap-20">
           {/* Text */}
           <Reveal className="max-w-2xl">
