@@ -56,11 +56,11 @@ export default function Hero() {
         />
       )}
 
-      <div className="mx-auto flex w-full max-w-4xl flex-col items-center px-4 pt-24 text-center sm:px-6">
+      <div className="mx-auto flex w-full max-w-4xl flex-col items-center px-4 pt-32 text-center sm:px-6 sm:pt-40">
         {JOB_OPENINGS.length > 0 && (
           <a
             href={`/${locale}${CAREERS_PATH}`}
-            className={`rise group mb-5 inline-flex items-center gap-2.5 rounded-full py-1.5 pl-1.5 pr-4 text-sm font-medium backdrop-blur-md transition-colors ${
+            className={`rise group mb-8 inline-flex items-center gap-2.5 rounded-full py-1.5 pl-1.5 pr-4 text-sm font-medium backdrop-blur-md transition-colors ${
               onImage
                 ? "bg-white/15 text-white ring-1 ring-white/40 hover:bg-white/25"
                 : "bg-brand-tint text-ink ring-1 ring-brand/20 hover:bg-brand-tint/70"
@@ -91,7 +91,7 @@ export default function Hero() {
         </h1>
 
         <p
-          className={`rise mx-auto mt-6 max-w-2xl text-pretty text-base leading-relaxed sm:text-lg ${
+          className={`rise mx-auto mt-7 max-w-2xl text-balance text-base leading-relaxed sm:mt-8 sm:text-lg ${
             onImage
               ? "font-medium text-white [text-shadow:0_1px_4px_rgba(10,40,80,0.6),0_2px_20px_rgba(10,40,80,0.5)]"
               : "text-ink-soft"
@@ -102,7 +102,7 @@ export default function Hero() {
         </p>
 
         <div
-          className="rise mt-7 flex flex-wrap items-center justify-center gap-3"
+          className="rise mt-9 flex sm:mt-10 flex-wrap items-center justify-center gap-3"
           style={{ animationDelay: "0.3s" }}
         >
           <a
@@ -120,7 +120,7 @@ export default function Hero() {
       </div>
 
       {/* No "rise" here: the poster should paint right away */}
-      <div className="mx-auto mt-10 w-full max-w-5xl px-4 pb-12 sm:px-6">
+      <div className="mx-auto mt-16 w-full max-w-5xl px-4 pb-16 sm:mt-20 sm:px-6 sm:pb-20">
         <ProductVideo />
       </div>
 
