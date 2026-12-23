@@ -120,7 +120,7 @@ export default function Hero() {
       </div>
 
       {/* No "rise" here: the poster should paint right away */}
-      <div className="mx-auto mt-16 w-full max-w-5xl px-4 pb-16 sm:mt-20 sm:px-6 sm:pb-20">
+      <div className="mx-auto mt-16 w-full max-w-6xl px-4 pb-16 sm:mt-20 sm:px-6 sm:pb-20">
         <ProductVideo />
       </div>
 

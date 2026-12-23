@@ -31,7 +31,10 @@
       "play": "Voir la vidéo",
       "duration": "2 min",
       "label": "Vidéo de présentation de Stegocare (en néerlandais, sous-titrée)",
-      "demoLink": "Demander une démo"
+      "demoLink": "Demander une démo",
+      "sound": "Regarder avec le son",
+      "pausePreview": "Mettre la vidéo en pause",
+      "resumePreview": "Reprendre la vidéo"
     }
   },
   "socialProof": {

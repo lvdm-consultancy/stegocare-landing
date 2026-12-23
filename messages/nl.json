@@ -31,7 +31,10 @@
       "play": "Bekijk de video",
       "duration": "2 min",
       "label": "Productvideo van Stegocare",
-      "demoLink": "Vraag een demo aan"
+      "demoLink": "Vraag een demo aan",
+      "sound": "Bekijk met geluid",
+      "pausePreview": "Pauzeer de video",
+      "resumePreview": "Speel de video verder af"
     }
   },
   "socialProof": {

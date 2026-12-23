@@ -31,7 +31,10 @@
       "play": "Watch the video",
       "duration": "2 min",
       "label": "Stegocare product video (in Dutch, with subtitles)",
-      "demoLink": "Request a demo"
+      "demoLink": "Request a demo",
+      "sound": "Watch with sound",
+      "pausePreview": "Pause the video",
+      "resumePreview": "Resume the video"
     }
   },
   "socialProof": {
