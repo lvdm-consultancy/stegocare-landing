@@ -140,7 +140,7 @@ export default function Integrations() {
   const allAngles = [...partners.map((p) => p.angle), PLUS_ANGLE];
 
   return (
-    <section className="bg-mist">
+    <section>
       <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
         <div className="grid items-center gap-14 lg:grid-cols-2 lg:gap-20">
           {/* Text */}

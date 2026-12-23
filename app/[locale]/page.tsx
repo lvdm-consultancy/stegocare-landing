@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
-import Features from "@/components/Features";
+import { FlagshipFeatures, MoreFeatures } from "@/components/Features";
 import Integrations from "@/components/Integrations";
 import Security from "@/components/Security";
 import Builders from "@/components/Builders";
@@ -38,8 +38,9 @@ export default function Home() {
       <Navbar light />
       <main>
         <Hero />
-        <Features />
+        <FlagshipFeatures />
         <Integrations />
+        <MoreFeatures />
         <Security />
         <Builders />
         <ClosingCta />

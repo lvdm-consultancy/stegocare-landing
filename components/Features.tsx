@@ -21,7 +21,7 @@ import { useLocale, useTranslations } from "next-intl";
 import Reveal from "./Reveal";
 import { featurePath, type Locale } from "./feature-pages";
 import planningShot from "@/public/screenshots/planning-week.webp";
-import mobileShot from "@/public/screenshots/phone-calendar.webp";
+import mobileShot from "@/public/screenshots/phone-home.webp";
 import atlasShot from "@/public/screenshots/atlas-chat.webp";
 import clientFileShot from "@/public/screenshots/client-file.webp";
 import invoiceShot from "@/public/screenshots/invoicing-run.webp";
@@ -66,7 +66,8 @@ function Chip({ icon: Icon, children }: { icon: LucideIcon; children: React.Reac
   );
 }
 
-export default function Features() {
+/** The two features that lead the homepage: planning and the mobile app. */
+export function FlagshipFeatures() {
   const t = useTranslations("features");
   const locale = useLocale() as Locale;
 
@@ -126,7 +127,17 @@ export default function Features() {
         </div>
       </div>
 
-      {/* The rest of the platform — card grid */}
+    </section>
+  );
+}
+
+/** The rest of the platform as a card grid. */
+export function MoreFeatures() {
+  const t = useTranslations("features");
+  const locale = useLocale() as Locale;
+
+  return (
+    <section className="border-t border-ink/5">
       <div className="mx-auto w-full max-w-[1800px] px-4 py-20 sm:px-6 lg:px-12 lg:py-28 2xl:px-20">
         <div className="space-y-6">
           {/* Clients — full-width, complete screenshot beside the story */}

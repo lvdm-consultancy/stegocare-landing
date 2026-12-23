@@ -24,8 +24,9 @@ import employeeTraitsShot from "@/public/screenshots/employee-traits.webp";
 import invoicingListShot from "@/public/screenshots/invoicing-list.webp";
 import invoicingRunShot from "@/public/screenshots/invoicing-run.webp";
 import phoneCalendarShot from "@/public/screenshots/phone-calendar.webp";
+import phoneHomeShot from "@/public/screenshots/phone-home.webp";
 import phoneLeaveShot from "@/public/screenshots/phone-leave.webp";
-import phoneMenuShot from "@/public/screenshots/phone-menu.webp";
+import phoneWeekShot from "@/public/screenshots/phone-week.webp";
 import planningVisitShot from "@/public/screenshots/planning-visit.webp";
 import reportingDashboardShot from "@/public/screenshots/reporting-dashboard.webp";
 
@@ -67,9 +68,9 @@ export const FEATURE_PAGES: FeaturePage[] = [
     key: "mobile",
     icon: Smartphone,
     shots: [
+      { image: phoneHomeShot, phone: true },
       { image: phoneCalendarShot, phone: true },
       { image: phoneLeaveShot, phone: true },
-      { image: phoneMenuShot, phone: true },
     ],
     slugs: {
       nl: "mobiele-app",
@@ -100,7 +101,7 @@ export const FEATURE_PAGES: FeaturePage[] = [
   {
     key: "timeAndTravel",
     icon: Route,
-    shots: [{ image: phoneCalendarShot, phone: true }],
+    shots: [{ image: phoneWeekShot, phone: true }],
     slugs: {
       nl: "tijdsregistratie-en-verplaatsingen",
       en: "time-and-travel-registration",
