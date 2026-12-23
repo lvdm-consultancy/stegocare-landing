@@ -573,7 +573,7 @@
     "metaTitle": "Careers | Stegocare",
     "metaDescription": "Help build Stegocare, the software for family and home care. See our open positions in Antwerp.",
     "heading": "Build Stegocare with us",
-    "intro": "Stegocare is built by a small team at LVDM Consultancy in Antwerp, side by side with Gezinszorg Villers. Want to make software that caregivers use every day? Take a look at our open positions.",
+    "intro": "Stegocare is built by the team at LVDM Consultancy in Antwerp, side by side with Gezinszorg Villers. Want to make software that caregivers use every day? Take a look at our open positions.",
     "openingsTitle": "Open positions",
     "applyOnLinkedIn": "View and apply on LinkedIn",
     "noOpenings": "There are no open positions right now.",
@@ -725,27 +725,40 @@
   },
   "aboutPage": {
     "metaTitle": "About us | Stegocare",
-    "metaDescription": "Stegocare is built by LVDM Consultancy in Antwerp, together with Gezinszorg Villers.",
-    "heading": "Built together with home care",
-    "intro": "Stegocare is a collaboration between software developers and an organisation that provides home care every day.",
+    "metaDescription": "Stegocare is the platform an Antwerp home care organisation runs on every day, from scheduling to invoicing, with clear agreements on availability and support.",
+    "heading": "One platform for your whole care organisation",
+    "intro": "Scheduling, client files, registration and invoicing have to work every day, for everyone. That is what Stegocare is built for.",
     "photoAlt": "The team behind Stegocare at work",
     "sections": [
       {
-        "title": "How Stegocare takes shape",
-        "body": "LVDM Consultancy builds the software, Gezinszorg Villers works with it every day. Planners, district managers and caregivers tell us what could be better. That way Stegocare grows out of questions from the work floor."
+        "title": "In use every day",
+        "body": "Gezinszorg Villers schedules, registers and invoices with Stegocare every day. From the district manager in the office to the caregiver on the road."
       },
       {
-        "title": "A small team, close to you",
-        "body": "You talk directly to the people who build the software. They give the demo and answer your questions."
+        "title": "Ready for multiple districts",
+        "body": "Each district works with its own clients, employees and targets. You keep the overview of the whole organisation and decide per role who sees what."
       },
       {
-        "title": "Flemish family care as the starting point",
-        "body": "Intake and revision, the F51, Vesta and the care hours quota are part of Stegocare because family care works with them every day."
+        "title": "Built to stay available",
+        "body": "Stegocare runs on multiple servers at AWS in the EU. If the database fails, a second data centre takes over. A copy of the daily backup is kept in a separate environment."
       },
       {
-        "title": "Drop by",
-        "body": "Our office is at Brain Embassy in the heart of Antwerp. The coffee is ready."
+        "title": "Support with fixed agreements",
+        "body": "An SLA sets out, per priority, how fast we respond and resolve. You know up front what you can count on."
+      },
+      {
+        "title": "A planned switch",
+        "body": "Together we look at which data comes along from your current system, what your roles look like and which integrations you need. Only then do you go live."
+      },
+      {
+        "title": "Flemish rules built in",
+        "body": "Intake and revision, the F51, Vesta and the care hours quota are part of the platform. No separate lists to keep."
       }
-    ]
+    ],
+    "screenshotAlt": "The weekly schedule of a district in Stegocare",
+    "partners": {
+      "title": "Technology and care at the same table",
+      "body": "LVDM Consultancy develops and runs Stegocare. Gezinszorg Villers brings in everyday practice. That way new features are first tested against real care work."
+    }
   }
 }

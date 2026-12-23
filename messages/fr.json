@@ -573,7 +573,7 @@
     "metaTitle": "Emplois | Stegocare",
     "metaDescription": "Contribuez à Stegocare, le logiciel pour l'aide familiale et l'aide à domicile. Découvrez nos postes ouverts à Anvers.",
     "heading": "Construisez Stegocare avec nous",
-    "intro": "Stegocare est développé par une petite équipe de LVDM Consultancy à Anvers, aux côtés de Gezinszorg Villers. Vous voulez créer un logiciel que les intervenants utilisent chaque jour ? Découvrez nos postes ouverts.",
+    "intro": "Stegocare est développé par l'équipe de LVDM Consultancy à Anvers, aux côtés de Gezinszorg Villers. Vous voulez créer un logiciel que les intervenants utilisent chaque jour ? Découvrez nos postes ouverts.",
     "openingsTitle": "Postes ouverts",
     "applyOnLinkedIn": "Voir l'offre et postuler sur LinkedIn",
     "noOpenings": "Aucun poste n'est ouvert pour le moment.",
@@ -725,27 +725,40 @@
   },
   "aboutPage": {
     "metaTitle": "À propos | Stegocare",
-    "metaDescription": "Stegocare est développé par LVDM Consultancy à Anvers, avec Gezinszorg Villers.",
-    "heading": "Construit avec le secteur des soins à domicile",
-    "intro": "Stegocare est une collaboration entre des développeurs et une organisation qui fournit chaque jour des soins à domicile.",
+    "metaDescription": "Stegocare est la plateforme qu'une organisation anversoise d'aide à domicile utilise chaque jour, du planning à la facturation, avec des engagements clairs sur la disponibilité et le support.",
+    "heading": "Une seule plateforme pour toute votre organisation",
+    "intro": "Planning, dossiers, enregistrement et facturation doivent fonctionner chaque jour, pour tout le monde. Stegocare est conçu pour cela.",
     "photoAlt": "L'équipe de Stegocare au travail",
     "sections": [
       {
-        "title": "Comment Stegocare prend forme",
-        "body": "LVDM Consultancy développe le logiciel, Gezinszorg Villers l'utilise chaque jour. Planificateurs, responsables de quartier et intervenants disent ce qui peut être amélioré. Stegocare grandit ainsi à partir des questions du terrain."
+        "title": "Utilisé chaque jour",
+        "body": "Gezinszorg Villers planifie, enregistre et facture chaque jour avec Stegocare. Du responsable de quartier au bureau à l'intervenant sur la route."
       },
       {
-        "title": "Une petite équipe, proche de vous",
-        "body": "Vous parlez directement avec les personnes qui développent le logiciel. Ce sont elles qui donnent la démo et répondent à vos questions."
+        "title": "Prêt pour plusieurs quartiers",
+        "body": "Chaque quartier travaille avec ses propres clients, collaborateurs et objectifs. Vous gardez la vue d'ensemble et décidez par rôle qui voit quoi."
       },
       {
-        "title": "L'aide aux familles flamande comme point de départ",
-        "body": "L'admission et la révision, le F51, Vesta et le contingent font partie de Stegocare, car l'aide aux familles les utilise chaque jour."
+        "title": "Conçu pour rester disponible",
+        "body": "Stegocare tourne sur plusieurs serveurs chez AWS dans l'UE. Si la base de données tombe en panne, un second centre de données prend le relais. Une copie de la sauvegarde quotidienne est conservée dans un environnement séparé."
       },
       {
-        "title": "Passez nous voir",
-        "body": "Notre bureau se trouve chez Brain Embassy, au cœur d'Anvers. Le café est prêt."
+        "title": "Un support avec des engagements fixes",
+        "body": "Un SLA fixe, par priorité, nos délais de réaction et de résolution. Vous savez d'avance sur quoi compter."
+      },
+      {
+        "title": "Une transition planifiée",
+        "body": "Nous examinons ensemble quelles données reprendre de votre système actuel, comment organiser vos rôles et quelles intégrations il vous faut. Ce n'est qu'ensuite que vous démarrez."
+      },
+      {
+        "title": "Les règles flamandes intégrées",
+        "body": "L'admission et la révision, le F51, Vesta et le contingent font partie de la plateforme. Plus besoin de tenir des listes séparées."
       }
-    ]
+    ],
+    "screenshotAlt": "Le planning hebdomadaire d'un quartier dans Stegocare",
+    "partners": {
+      "title": "La technologie et les soins à la même table",
+      "body": "LVDM Consultancy développe et gère Stegocare. Gezinszorg Villers apporte la pratique de tous les jours. Les nouvelles fonctionnalités sont ainsi d'abord confrontées au vrai travail de soins."
+    }
   }
 }

@@ -12,7 +12,7 @@ import { ABOUT_PATH } from "@/components/links";
 import { pageMetadata } from "@/components/page-metadata";
 import { routing } from "@/i18n/routing";
 import teamShot from "@/public/lvdm-collegues-pictures/siemen-and-simon.jpg";
-import workingShot from "@/public/lvdm-collegues-pictures/working.jpg";
+import planningShot from "@/public/screenshots/planning-week.webp";
 
 interface AboutSection {
   title: string;
@@ -53,37 +53,37 @@ export default async function AboutPage({ params }: PageProps) {
         <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
           <Reveal>
             <Image
-              src={teamShot}
-              alt={t("photoAlt")}
-              className="aspect-[4/3] w-full rounded-3xl object-cover sm:aspect-[2/1]"
+              src={planningShot}
+              alt={t("screenshotAlt")}
+              className="w-full drop-shadow-2xl"
               sizes="(min-width: 1152px) 1088px, 100vw"
-              placeholder="blur"
               priority
             />
           </Reveal>
 
-          <div className="mt-16 grid gap-14 lg:grid-cols-[6fr_5fr] lg:gap-20">
-            <div className="space-y-12">
-              {sections.map((section) => (
-                <Reveal key={section.title}>
-                  <h2 className="text-2xl font-semibold tracking-tight text-ink">
-                    {section.title}
-                  </h2>
-                  <p className="mt-3 leading-relaxed text-ink-soft">
-                    {section.body}
-                  </p>
-                </Reveal>
-              ))}
-            </div>
+          <div className="mt-20 grid gap-x-12 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+            {sections.map((section) => (
+              <Reveal key={section.title}>
+                <h2 className="text-xl font-semibold tracking-tight text-ink">
+                  {section.title}
+                </h2>
+                <p className="mt-3 leading-relaxed text-ink-soft">
+                  {section.body}
+                </p>
+              </Reveal>
+            ))}
+          </div>
+        </div>
 
-            <Reveal delay={0.1}>
-              <Image
-                src={workingShot}
-                alt=""
-                className="aspect-[4/5] w-full rounded-3xl object-cover object-[60%_50%]"
-                sizes="(min-width: 1024px) 40vw, 100vw"
-                placeholder="blur"
-              />
+        <div className="border-t border-ink/5 bg-mist">
+          <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:gap-20 lg:px-8 lg:py-24">
+            <Reveal>
+              <h2 className="text-balance text-3xl font-semibold tracking-tight text-ink">
+                {t("partners.title")}
+              </h2>
+              <p className="mt-4 leading-relaxed text-ink-soft">
+                {t("partners.body")}
+              </p>
               <div className="mt-6 flex flex-wrap gap-x-8 gap-y-2 text-[15px] font-semibold text-brand-deep">
                 <a
                   href="https://lvdmconsultancy.com"
@@ -102,6 +102,15 @@ export default async function AboutPage({ params }: PageProps) {
                   Gezinszorg Villers
                 </a>
               </div>
+            </Reveal>
+            <Reveal delay={0.1}>
+              <Image
+                src={teamShot}
+                alt={t("photoAlt")}
+                className="w-full rounded-3xl object-cover"
+                sizes="(min-width: 1024px) 50vw, 100vw"
+                placeholder="blur"
+              />
             </Reveal>
           </div>
         </div>

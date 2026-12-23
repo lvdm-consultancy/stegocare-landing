@@ -569,7 +569,7 @@
     "metaTitle": "Vacatures | Stegocare",
     "metaDescription": "Werk mee aan Stegocare, de software voor gezinszorg en thuiszorg. Bekijk onze openstaande vacatures in Antwerpen.",
     "heading": "Bouw mee aan Stegocare",
-    "intro": "Stegocare wordt gebouwd door een klein team bij LVDM Consultancy in Antwerpen, zij aan zij met Gezinszorg Villers. Wil je software maken die zorgverleners elke dag gebruiken? Bekijk onze openstaande vacatures.",
+    "intro": "Stegocare wordt gebouwd door het team van LVDM Consultancy in Antwerpen, zij aan zij met Gezinszorg Villers. Wil je software maken die zorgverleners elke dag gebruiken? Bekijk onze openstaande vacatures.",
     "openingsTitle": "Openstaande vacatures",
     "applyOnLinkedIn": "Bekijk en solliciteer op LinkedIn",
     "noOpenings": "Er staan momenteel geen vacatures open.",
@@ -721,27 +721,40 @@
   },
   "aboutPage": {
     "metaTitle": "Over ons | Stegocare",
-    "metaDescription": "Stegocare wordt gebouwd door LVDM Consultancy in Antwerpen, samen met Gezinszorg Villers.",
-    "heading": "Gebouwd samen met de thuiszorg",
-    "intro": "Stegocare is een samenwerking tussen software-ontwikkelaars en een organisatie die elke dag thuiszorg verleent.",
+    "metaDescription": "Stegocare is het platform waarop een Antwerpse thuiszorgorganisatie elke dag draait: van planning tot facturatie, met duidelijke afspraken over beschikbaarheid en support.",
+    "heading": "Eén platform voor je hele zorgorganisatie",
+    "intro": "Planning, dossiers, registratie en facturatie moeten elke dag werken, voor iedereen. Daar is Stegocare op gebouwd.",
     "photoAlt": "Het team achter Stegocare aan het werk",
     "sections": [
       {
-        "title": "Hoe Stegocare ontstaat",
-        "body": "LVDM Consultancy bouwt de software, Gezinszorg Villers werkt er elke dag mee. Planners, wijkverantwoordelijken en zorgverleners zeggen wat beter kan. Zo groeit Stegocare uit vragen van de werkvloer."
+        "title": "Elke dag in gebruik",
+        "body": "Gezinszorg Villers plant, registreert en factureert elke dag met Stegocare. Van de wijkverantwoordelijke op kantoor tot de zorgverlener onderweg."
       },
       {
-        "title": "Een klein team, dicht bij jou",
-        "body": "Je praat rechtstreeks met de mensen die de software bouwen. Zij geven de demo en beantwoorden je vragen."
+        "title": "Klaar voor meerdere wijken",
+        "body": "Elke wijk werkt met eigen cliënten, medewerkers en doelstellingen. Jij houdt het overzicht over de hele organisatie en bepaalt per rol wie wat ziet."
       },
       {
-        "title": "Vlaamse gezinszorg als vertrekpunt",
-        "body": "Intake en herziening, de F51, Vesta en het contingent zitten in Stegocare omdat gezinszorg er elke dag mee werkt."
+        "title": "Gebouwd om beschikbaar te blijven",
+        "body": "Stegocare draait op meerdere servers bij AWS in de EU. Valt de database uit, dan neemt een tweede datacenter het over. Een kopie van de dagelijkse back-up staat in een aparte omgeving."
       },
       {
-        "title": "Kom eens langs",
-        "body": "Ons kantoor is bij Brain Embassy in hartje Antwerpen. De koffie staat klaar."
+        "title": "Support met vaste afspraken",
+        "body": "In een SLA leggen we per prioriteit vast hoe snel we reageren en oplossen. Zo weet je vooraf waar je op kan rekenen."
+      },
+      {
+        "title": "Overstappen met een plan",
+        "body": "We bekijken samen welke gegevens meekomen uit je huidige systeem, hoe je rollen eruitzien en welke koppelingen je nodig hebt. Pas daarna ga je live."
+      },
+      {
+        "title": "Vlaamse regels ingebouwd",
+        "body": "Intake en herziening, de F51, Vesta en het contingent zitten in het platform. Je hoeft er geen aparte lijsten voor bij te houden."
       }
-    ]
+    ],
+    "screenshotAlt": "De weekplanning van een wijk in Stegocare",
+    "partners": {
+      "title": "Technologie en zorg aan dezelfde tafel",
+      "body": "LVDM Consultancy ontwikkelt en beheert Stegocare. Gezinszorg Villers brengt de praktijk van elke dag binnen. Nieuwe functies worden zo eerst getoetst aan echt zorgwerk."
+    }
   }
 }
