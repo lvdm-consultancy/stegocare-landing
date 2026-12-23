@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Stegocare | Home and family care software",
-    "description": "Software for family and home care organisations: Stegocare bundles scheduling, client files, time registration, Vesta reporting and invoicing in one platform, with a mobile app for caregivers."
+    "description": "Software for family and home care: scheduling, client files, hours, Vesta reporting and invoicing in one platform, with a mobile app for caregivers."
   },
   "navbar": {
     "features": "Features",
@@ -798,6 +798,16 @@
     "partners": {
       "title": "Technology and care at the same table",
       "body": "LVDM Consultancy develops and runs Stegocare. Gezinszorg Villers brings in everyday practice. That way new features are first tested against real care work."
+    }
+  },
+  "legalPages": {
+    "privacy": {
+      "metaTitle": "Privacy Policy | Stegocare",
+      "metaDescription": "Privacy policy and data protection information for Stegocare, compliant with GDPR and Belgian data protection laws."
+    },
+    "terms": {
+      "metaTitle": "Terms & Conditions | Stegocare",
+      "metaDescription": "Terms and conditions for using Stegocare, the software platform for family care and home care organisations."
     }
   }
 }

@@ -8,7 +8,8 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import ContactForm from "@/components/ContactForm";
 import Reveal from "@/components/Reveal";
-import { CONTACT_URL, DEMO_PATH } from "@/components/links";
+import { CONTACT_PATH, CONTACT_URL, DEMO_PATH } from "@/components/links";
+import { pageMetadata } from "@/components/page-metadata";
 import { routing } from "@/i18n/routing";
 import teamShot from "@/public/lvdm-collegues-pictures/siemen-and-simon.jpg";
 
@@ -26,19 +27,12 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "contactPage" });
 
-  return {
+  return pageMetadata({
+    locale,
+    path: CONTACT_PATH,
     title: t("metaTitle"),
     description: t("metaDescription"),
-    alternates: {
-      canonical: `/${locale}/contact`,
-      languages: {
-        "nl-BE": "/nl/contact",
-        "fr-BE": "/fr/contact",
-        "en-BE": "/en/contact",
-        "x-default": "/nl/contact",
-      },
-    },
-  };
+  });
 }
 
 export default async function ContactPage({

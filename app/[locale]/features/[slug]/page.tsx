@@ -14,6 +14,7 @@ import {
   findFeatureBySlug,
   type Locale,
 } from "@/components/feature-pages";
+import { pageMetadata } from "@/components/page-metadata";
 import { routing } from "@/i18n/routing";
 
 interface FeaturePageParams {
@@ -52,28 +53,17 @@ export async function generateMetadata({
   if (!feature) return {};
 
   const t = await getTranslations({ locale, namespace: "featurePages" });
-  const title = t(`${feature.key}.metaTitle`);
-  const description = t(`${feature.key}.metaDescription`);
 
-  return {
-    title,
-    description,
-    alternates: {
-      canonical: featurePath(locale, feature.key),
-      languages: {
-        "nl-BE": featurePath("nl", feature.key),
-        "fr-BE": featurePath("fr", feature.key),
-        "en-BE": featurePath("en", feature.key),
-      },
+  return pageMetadata({
+    locale,
+    path: {
+      nl: featurePath("nl", feature.key),
+      fr: featurePath("fr", feature.key),
+      en: featurePath("en", feature.key),
     },
-    openGraph: {
-      title,
-      description,
-      type: "website",
-      siteName: "Stegocare",
-      url: featurePath(locale, feature.key),
-    },
-  };
+    title: t(`${feature.key}.metaTitle`),
+    description: t(`${feature.key}.metaDescription`),
+  });
 }
 
 export default async function FeatureDetailPage({

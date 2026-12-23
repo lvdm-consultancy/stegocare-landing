@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Stegocare | Logiciel pour l'aide aux familles et les soins à domicile",
-    "description": "Logiciel pour les services d'aide aux familles et de soins à domicile : Stegocare réunit planification, dossiers clients, enregistrement du temps, rapports Vesta et facturation dans une seule plateforme, avec une app mobile pour les intervenants."
+    "title": "Stegocare | Logiciel d'aide aux familles et soins à domicile",
+    "description": "Logiciel pour l'aide aux familles et les soins à domicile : planning, dossiers clients, heures, Vesta et facturation réunis, avec une app mobile."
   },
   "navbar": {
     "features": "Fonctionnalités",
@@ -178,7 +178,7 @@
       "cta": "Demander une démo"
     },
     "planning": {
-      "metaTitle": "Logiciel de planification pour l'aide et les soins à domicile | Stegocare",
+      "metaTitle": "Logiciel de planification pour l'aide à domicile | Stegocare",
       "metaDescription": "Plannings de soins récurrents avec exceptions, détection automatique des conflits et modifications visibles immédiatement dans l'app de chaque intervenant.",
       "intro": "Le planning est le cœur battant de toute organisation d'aide et de soins à domicile. Stegocare offre à vos planificateurs un seul plan de travail où rendez-vous récurrents, remplacements et changements de dernière minute restent maîtrisables, sans tableurs à côté.",
       "sections": [
@@ -764,7 +764,7 @@
   },
   "aboutPage": {
     "metaTitle": "À propos | Stegocare",
-    "metaDescription": "Stegocare est la plateforme qu'une organisation anversoise d'aide à domicile utilise chaque jour, du planning à la facturation, avec des engagements clairs sur la disponibilité et le support.",
+    "metaDescription": "Une organisation anversoise d'aide à domicile travaille chaque jour avec Stegocare, du planning à la facturation, avec des engagements clairs sur le support.",
     "heading": "Une seule plateforme pour toute votre organisation",
     "intro": "Planning, dossiers, enregistrement et facturation doivent fonctionner chaque jour, pour tout le monde. Stegocare est conçu pour cela.",
     "photoAlt": "L'équipe de Stegocare au travail",
@@ -798,6 +798,16 @@
     "partners": {
       "title": "La technologie et les soins à la même table",
       "body": "LVDM Consultancy développe et gère Stegocare. Gezinszorg Villers apporte la pratique de tous les jours. Les nouvelles fonctionnalités sont ainsi d'abord confrontées au vrai travail de soins."
+    }
+  },
+  "legalPages": {
+    "privacy": {
+      "metaTitle": "Politique de confidentialité | Stegocare",
+      "metaDescription": "Découvrez comment Stegocare traite et protège les données personnelles selon le RGPD et le droit belge. Ce texte est en anglais."
+    },
+    "terms": {
+      "metaTitle": "Conditions d'utilisation | Stegocare",
+      "metaDescription": "Les conditions d'utilisation de Stegocare, le logiciel pour l'aide aux familles et les soins à domicile. Ce texte est en anglais."
     }
   }
 }

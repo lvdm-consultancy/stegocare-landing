@@ -4,11 +4,12 @@ import {
   featurePath,
   type Locale,
 } from "@/components/feature-pages";
+import { SITE_URL } from "@/components/page-metadata";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://www.stego.care";
+  const baseUrl = SITE_URL;
   const locales: Locale[] = ["en", "nl", "fr"];
-  const routes = ["", "/demo", "/integrations", "/security", "/about", "/contact", "/careers", "/terms", "/privacy"];
+  const routes = ["", "/demo", "/integrations", "/security", "/about", "/contact", "/careers"];
 
   const sitemap: MetadataRoute.Sitemap = [];
 
@@ -16,7 +17,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     locales.forEach((locale) => {
       sitemap.push({
         url: `${baseUrl}/${locale}${route}`,
-        lastModified: new Date(),
         changeFrequency: route === "" ? "weekly" : "monthly",
         priority: route === "" ? 1.0 : 0.5,
       });
@@ -27,10 +27,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     locales.forEach((locale) => {
       sitemap.push({
         url: `${baseUrl}${featurePath(locale, feature.key)}`,
-        lastModified: new Date(),
         changeFrequency: "monthly",
         priority: 0.8,
       });
+    });
+  });
+
+  // These exist in English only.
+  ["/terms", "/privacy"].forEach((route) => {
+    sitemap.push({
+      url: `${baseUrl}/en${route}`,
+      changeFrequency: "yearly",
+      priority: 0.2,
     });
   });
 

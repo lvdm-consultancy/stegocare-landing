@@ -6,6 +6,8 @@ import { CalendarCheck, Clock, MessageCircle } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import DemoForm from "@/components/DemoForm";
+import { DEMO_PATH } from "@/components/links";
+import { pageMetadata } from "@/components/page-metadata";
 import { routing } from "@/i18n/routing";
 
 export async function generateMetadata({
@@ -16,19 +18,12 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "demoPage" });
 
-  return {
+  return pageMetadata({
+    locale,
+    path: DEMO_PATH,
     title: t("metaTitle"),
     description: t("metaDescription"),
-    alternates: {
-      canonical: `/${locale}/demo`,
-      languages: {
-        "nl-BE": "/nl/demo",
-        "fr-BE": "/fr/demo",
-        "en-BE": "/en/demo",
-        "x-default": "/nl/demo",
-      },
-    },
-  };
+  });
 }
 
 const highlightIcons = [Clock, CalendarCheck, MessageCircle];

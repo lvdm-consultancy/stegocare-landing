@@ -5,7 +5,8 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: ["/api/", "/_next/"],
+      // Leave /_next/ open: it serves the CSS, scripts and images Google needs.
+      disallow: "/api/",
     },
     sitemap: "https://www.stego.care/sitemap.xml",
   };

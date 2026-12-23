@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Stegocare | Software voor gezins- en thuiszorg",
-    "description": "Software voor gezinszorg en thuiszorg: Stegocare bundelt planning, cliëntdossiers, tijdsregistratie, Vesta-rapportering en facturatie in één platform, met een mobiele app voor zorgverleners."
+    "description": "Software voor gezinszorg en thuiszorg: planning, cliëntdossiers, uren, Vesta en facturatie in één platform, met een mobiele app voor zorgverleners."
   },
   "navbar": {
     "features": "Functies",
@@ -760,7 +760,7 @@
   },
   "aboutPage": {
     "metaTitle": "Over ons | Stegocare",
-    "metaDescription": "Stegocare is het platform waarop een Antwerpse thuiszorgorganisatie elke dag draait: van planning tot facturatie, met duidelijke afspraken over beschikbaarheid en support.",
+    "metaDescription": "Een Antwerpse thuiszorgorganisatie draait elke dag op Stegocare, van planning tot facturatie, met duidelijke afspraken over beschikbaarheid en support.",
     "heading": "Eén platform voor je hele zorgorganisatie",
     "intro": "Planning, dossiers, registratie en facturatie moeten elke dag werken, voor iedereen. Daar is Stegocare op gebouwd.",
     "photoAlt": "Het team achter Stegocare aan het werk",
@@ -794,6 +794,16 @@
     "partners": {
       "title": "Technologie en zorg aan dezelfde tafel",
       "body": "LVDM Consultancy ontwikkelt en beheert Stegocare. Gezinszorg Villers brengt de praktijk van elke dag binnen. Nieuwe functies worden zo eerst getoetst aan echt zorgwerk."
+    }
+  },
+  "legalPages": {
+    "privacy": {
+      "metaTitle": "Privacybeleid | Stegocare",
+      "metaDescription": "Lees hoe Stegocare persoonsgegevens verwerkt en beschermt volgens de GDPR en de Belgische privacywetgeving. Deze tekst is in het Engels."
+    },
+    "terms": {
+      "metaTitle": "Gebruiksvoorwaarden | Stegocare",
+      "metaDescription": "De voorwaarden voor het gebruik van Stegocare, de software voor gezinszorg en thuiszorg. Deze tekst is in het Engels."
     }
   }
 }
