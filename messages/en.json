@@ -10,7 +10,15 @@
     "login": "Log in",
     "requestDemo": "Request a demo",
     "openMenu": "Open menu",
-    "closeMenu": "Close menu"
+    "closeMenu": "Close menu",
+    "label": "Main menu",
+    "integrations": "Integrations",
+    "about": "About us",
+    "groups": {
+      "care": "Organising care",
+      "staff": "For your staff",
+      "admin": "Administration and insight"
+    }
   },
   "hero": {
     "headline": "Care planning that finally keeps up with <em>care</em>.",
@@ -590,6 +598,103 @@
     "privacyPolicy": "Privacy Policy",
     "termsOfService": "Terms of Service",
     "status": "Status",
-    "careers": "Careers"
+    "careers": "Careers",
+    "company": "Company"
+  },
+  "integrationsPage": {
+    "metaTitle": "Integrations | Stegocare",
+    "metaDescription": "Stegocare works with Vesta, Liantis, Yuki and BelRAI, so you don't have to enter your data twice.",
+    "heading": "Enter it once, right everywhere",
+    "intro": "You already work with government systems, your payroll provider and your accounting. Stegocare passes the data on, so your team doesn't have to retype it.",
+    "items": {
+      "vesta": {
+        "name": "Vesta",
+        "purpose": "Registration with the Flemish government",
+        "body": "Files and hours worked go from Stegocare to Vesta. In the client file you see what was submitted and what still needs fixing."
+      },
+      "liantis": {
+        "name": "Liantis",
+        "purpose": "Payroll",
+        "body": "You link employees to their records at Liantis. Once timesheets are checked, you send hours and absences on for payroll."
+      },
+      "yuki": {
+        "name": "Yuki",
+        "purpose": "Accounting",
+        "body": "Invoices go straight to your accounting. Payments come back, so Stegocare shows which invoices are still open."
+      },
+      "belrai": {
+        "name": "BelRAI",
+        "purpose": "Assessing care needs",
+        "body": "BelRAI Screener scores sit in the client file and count towards intake and revision. A direct connection with BelRAI is in preparation."
+      },
+      "signIn": {
+        "name": "Microsoft and Google",
+        "purpose": "Sign-in",
+        "body": "Your staff sign in with the account they already have, so they don't need a separate password for Stegocare."
+      }
+    }
+  },
+  "securityPage": {
+    "metaTitle": "Security | Stegocare",
+    "metaDescription": "How Stegocare protects your clients' and employees' data: hosting in the EU, access per role, audit logs and daily backups.",
+    "heading": "Care data deserves good protection",
+    "intro": "You trust us with data about people who need care. Here is how we protect it.",
+    "topics": {
+      "hosting": {
+        "title": "Hosted in the EU",
+        "body": "Stegocare runs on Amazon Web Services in the European Union. Backups stay in the EU too."
+      },
+      "signIn": {
+        "title": "Secure sign-in",
+        "body": "Staff sign in with your organisation's account, at Microsoft or Google. Accounts we manage ourselves always ask for an extra code."
+      },
+      "access": {
+        "title": "Access per role",
+        "body": "You decide per role who can see and change what. A caregiver has different rights from a planner or an accountant."
+      },
+      "audit": {
+        "title": "Everything can be traced",
+        "body": "Audit logs record who views or changes data. Personal data is masked in technical logs."
+      },
+      "encryption": {
+        "title": "Encrypted",
+        "body": "Data is encrypted in transit and in storage."
+      },
+      "backups": {
+        "title": "Daily backups",
+        "body": "We make a backup every day and keep a copy in a separate, protected environment. We also test that we can restore it."
+      }
+    },
+    "questions": {
+      "title": "Questions from your DPO or IT partner?",
+      "body": "We're happy to go through how Stegocare handles data and to send you the information you need.",
+      "contact": "Get in touch",
+      "status": "View system status"
+    }
+  },
+  "aboutPage": {
+    "metaTitle": "About us | Stegocare",
+    "metaDescription": "Stegocare is built by LVDM Consultancy in Antwerp, together with Gezinszorg Villers.",
+    "heading": "Built together with home care",
+    "intro": "Stegocare is a collaboration between software developers and an organisation that provides home care every day.",
+    "photoAlt": "The team behind Stegocare at work",
+    "sections": [
+      {
+        "title": "How Stegocare takes shape",
+        "body": "LVDM Consultancy builds the software, Gezinszorg Villers works with it every day. Planners, district managers and caregivers tell us what could be better. That way Stegocare grows out of questions from the work floor."
+      },
+      {
+        "title": "A small team, close to you",
+        "body": "You talk directly to the people who build the software. They give the demo and answer your questions."
+      },
+      {
+        "title": "Flemish family care as the starting point",
+        "body": "Intake and revision, the F51, Vesta and the care hours quota are part of Stegocare because family care works with them every day."
+      },
+      {
+        "title": "Drop by",
+        "body": "Our office is at Brain Embassy in the heart of Antwerp. The coffee is ready."
+      }
+    ]
   }
 }

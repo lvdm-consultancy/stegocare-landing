@@ -75,17 +75,14 @@ export default function ProductVideo() {
         <button
           type="button"
           onClick={start}
-          className="absolute inset-0 flex cursor-pointer items-center justify-center bg-[#090d2b]/25 transition-colors hover:bg-[#090d2b]/10 focus-visible:outline-4 focus-visible:-outline-offset-4 focus-visible:outline-white"
+          aria-label={`${t("play")} (${t("duration")})`}
+          className="absolute inset-0 flex cursor-pointer items-center justify-center focus-visible:outline-4 focus-visible:-outline-offset-4 focus-visible:outline-white"
         >
-          <span className="flex items-center gap-3 rounded-full bg-white py-2 pl-2 pr-5 text-sm font-semibold text-ink shadow-xl shadow-black/40 transition-transform group-hover:scale-[1.03] motion-reduce:transform-none sm:gap-4 sm:py-2.5 sm:pl-2.5 sm:pr-7 sm:text-lg">
-            <span className="flex h-10 w-10 items-center justify-center rounded-full bg-brand text-white sm:h-14 sm:w-14">
-              <Play
-                aria-hidden
-                className="ml-0.5 h-5 w-5 fill-current sm:h-6 sm:w-6"
-              />
-            </span>
-            {t("play")}
-            <span className="font-normal text-ink-soft">{t("duration")}</span>
+          <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#090d2b]/45 text-white ring-1 ring-white/50 backdrop-blur-md transition duration-300 group-hover:scale-105 group-hover:bg-[#090d2b]/65 motion-reduce:transform-none sm:h-16 sm:w-16">
+            <Play
+              aria-hidden
+              className="ml-0.5 h-5 w-5 fill-current sm:h-6 sm:w-6"
+            />
           </span>
         </button>
       )}

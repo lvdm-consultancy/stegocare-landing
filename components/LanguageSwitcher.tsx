@@ -4,6 +4,12 @@ import { useLocale } from "next-intl";
 import { usePathname, useRouter } from "next/navigation";
 import { useState, useRef, useEffect } from "react";
 import { routing } from "@/i18n/routing";
+import {
+  FEATURE_SEGMENT,
+  featurePath,
+  findFeatureBySlug,
+  type Locale,
+} from "./feature-pages";
 
 interface LocaleOption {
   flag: string;
@@ -55,8 +61,18 @@ export default function LanguageSwitcher({ light = false }: LanguageSwitcherProp
 
   function switchLocale(newLocale: string) {
     const segments = pathname.split("/");
+    const currentLocale = locale as Locale;
+    // Feature pages have a translated path, so swapping the locale is not enough.
+    const feature =
+      segments[2] === FEATURE_SEGMENT[currentLocale]
+        ? findFeatureBySlug(currentLocale, segments[3] ?? "")
+        : undefined;
     segments[1] = newLocale;
-    router.push(segments.join("/"));
+    router.push(
+      feature
+        ? featurePath(newLocale as Locale, feature.key)
+        : segments.join("/")
+    );
     setIsOpen(false);
   }
 

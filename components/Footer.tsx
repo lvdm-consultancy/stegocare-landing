@@ -2,17 +2,54 @@
 
 import { useTranslations, useLocale } from "next-intl";
 import { CAREERS_PATH } from "./careers";
+import { FEATURE_PAGES, featurePath, type Locale } from "./feature-pages";
+import {
+  ABOUT_PATH,
+  CONTACT_PATH,
+  DEMO_PATH,
+  INTEGRATIONS_PATH,
+  SECURITY_PATH,
+  STATUS_URL,
+} from "./links";
+
+interface FooterLink {
+  label: string;
+  href: string;
+}
+
+interface FooterColumn {
+  title: string;
+  links: FooterLink[];
+  /** Spread the links over two columns. */
+  wide?: boolean;
+}
 
 export default function Footer() {
   const t = useTranslations("footer");
   const tNav = useTranslations("navbar");
-  const locale = useLocale();
+  const tFeatures = useTranslations("features");
+  const locale = useLocale() as Locale;
 
-  const navLinks = [
-    { label: tNav("features"), href: `/${locale}#features` },
-    { label: tNav("security"), href: `/${locale}#security` },
-    { label: tNav("contact"), href: `/${locale}/contact` },
-    { label: t("careers"), href: `/${locale}${CAREERS_PATH}` },
+  const columns: FooterColumn[] = [
+    {
+      title: tNav("features"),
+      wide: true,
+      links: FEATURE_PAGES.map((feature) => ({
+        label: tFeatures(`${feature.key}.title`),
+        href: featurePath(locale, feature.key),
+      })),
+    },
+    {
+      title: t("company"),
+      links: [
+        { label: tNav("about"), href: `/${locale}${ABOUT_PATH}` },
+        { label: tNav("integrations"), href: `/${locale}${INTEGRATIONS_PATH}` },
+        { label: tNav("security"), href: `/${locale}${SECURITY_PATH}` },
+        { label: t("careers"), href: `/${locale}${CAREERS_PATH}` },
+        { label: tNav("contact"), href: `/${locale}${CONTACT_PATH}` },
+        { label: tNav("requestDemo"), href: `/${locale}${DEMO_PATH}` },
+      ],
+    },
   ];
 
   return (
@@ -52,19 +89,33 @@ export default function Footer() {
             </p>
           </div>
 
-          <nav aria-label={t("navigation")}>
-            <ul className="flex flex-wrap gap-x-8 gap-y-3">
-              {navLinks.map((link) => (
-                <li key={link.label}>
-                  <a
-                    href={link.href}
-                    className="text-sm font-medium text-white/85 transition-colors hover:text-white"
-                  >
-                    {link.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
+          <nav
+            aria-label={t("navigation")}
+            className="grid gap-10 sm:grid-cols-[2fr_1fr] sm:gap-16"
+          >
+            {columns.map((column) => (
+              <div key={column.title}>
+                <h2 className="text-sm font-semibold text-white">
+                  {column.title}
+                </h2>
+                <ul
+                  className={`mt-4 gap-x-10 gap-y-3 ${
+                    column.wide ? "grid grid-cols-2" : "grid"
+                  }`}
+                >
+                  {column.links.map((link) => (
+                    <li key={link.href}>
+                      <a
+                        href={link.href}
+                        className="text-sm text-white/85 transition-colors hover:text-white"
+                      >
+                        {link.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
           </nav>
         </div>
 
@@ -86,7 +137,7 @@ export default function Footer() {
               {t("termsOfService")}
             </a>
             <a
-              href="https://status.stego.care"
+              href={STATUS_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm text-white/75 transition-colors hover:text-white"

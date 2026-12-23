@@ -10,7 +10,15 @@
     "login": "Aanmelden",
     "requestDemo": "Vraag een demo aan",
     "openMenu": "Menu openen",
-    "closeMenu": "Menu sluiten"
+    "closeMenu": "Menu sluiten",
+    "label": "Hoofdmenu",
+    "integrations": "Integraties",
+    "about": "Over ons",
+    "groups": {
+      "care": "Zorg organiseren",
+      "staff": "Voor je medewerkers",
+      "admin": "Administratie en inzicht"
+    }
   },
   "hero": {
     "headline": "Zorgplanning die eindelijk het tempo van <em>de zorg</em> volgt.",
@@ -590,6 +598,103 @@
     "privacyPolicy": "Privacybeleid",
     "termsOfService": "Gebruiksvoorwaarden",
     "status": "Status",
-    "careers": "Vacatures"
+    "careers": "Vacatures",
+    "company": "Bedrijf"
+  },
+  "integrationsPage": {
+    "metaTitle": "Integraties | Stegocare",
+    "metaDescription": "Stegocare werkt samen met Vesta, Liantis, Yuki en BelRAI, zodat je gegevens niet twee keer hoeft in te geven.",
+    "heading": "Eén keer ingeven, overal juist",
+    "intro": "Je werkt al met de systemen van de overheid, je sociaal secretariaat en je boekhouding. Stegocare geeft de gegevens door, zodat je team ze niet hoeft over te typen.",
+    "items": {
+      "vesta": {
+        "name": "Vesta",
+        "purpose": "Registratie bij de Vlaamse overheid",
+        "body": "Dossiers en gepresteerde uren gaan vanuit Stegocare naar Vesta. In het cliëntdossier zie je wat er ingediend is en waar nog iets niet klopt."
+      },
+      "liantis": {
+        "name": "Liantis",
+        "purpose": "Loonverwerking",
+        "body": "Je koppelt medewerkers aan hun gegevens bij Liantis. Na controle van de prestaties stuur je de uren en afwezigheden door voor de loonverwerking."
+      },
+      "yuki": {
+        "name": "Yuki",
+        "purpose": "Boekhouding",
+        "body": "Facturen gaan rechtstreeks naar je boekhouding. Betalingen komen terug, zodat je in Stegocare ziet welke facturen nog openstaan."
+      },
+      "belrai": {
+        "name": "BelRAI",
+        "purpose": "Zorgbehoefte inschalen",
+        "body": "De scores van de BelRAI Screener staan in het cliëntdossier en tellen mee bij intake en herziening. Een rechtstreekse koppeling met BelRAI is in voorbereiding."
+      },
+      "signIn": {
+        "name": "Microsoft en Google",
+        "purpose": "Aanmelden",
+        "body": "Je medewerkers melden zich aan met het account dat ze al hebben. Een apart wachtwoord voor Stegocare is dan niet nodig."
+      }
+    }
+  },
+  "securityPage": {
+    "metaTitle": "Beveiliging | Stegocare",
+    "metaDescription": "Hoe Stegocare de gegevens van je cliënten en medewerkers beschermt: hosting in de EU, toegang per rol, auditlogs en dagelijkse back-ups.",
+    "heading": "Zorggegevens verdienen goede bescherming",
+    "intro": "Je vertrouwt ons gegevens toe van mensen die zorg nodig hebben. Hier lees je hoe we die beschermen.",
+    "topics": {
+      "hosting": {
+        "title": "Gehost in de EU",
+        "body": "Stegocare draait bij Amazon Web Services in de Europese Unie. Ook de back-ups blijven in de EU."
+      },
+      "signIn": {
+        "title": "Veilig aanmelden",
+        "body": "Medewerkers melden zich aan met het account van je organisatie, bij Microsoft of Google. Accounts die we zelf beheren, vragen altijd een extra code bij het aanmelden."
+      },
+      "access": {
+        "title": "Toegang per rol",
+        "body": "Je bepaalt per rol wie wat mag zien en aanpassen. Een zorgverlener heeft andere rechten dan een planner of een boekhouder."
+      },
+      "audit": {
+        "title": "Alles is na te gaan",
+        "body": "Auditlogs houden bij wie gegevens raadpleegt of wijzigt. Persoonsgegevens in technische logs worden gemaskeerd."
+      },
+      "encryption": {
+        "title": "Versleuteld",
+        "body": "Gegevens zijn versleuteld tijdens het verzenden en in de opslag."
+      },
+      "backups": {
+        "title": "Dagelijkse back-ups",
+        "body": "Elke dag maken we een back-up en bewaren we een kopie in een aparte, afgeschermde omgeving. We testen ook of we die kunnen terugzetten."
+      }
+    },
+    "questions": {
+      "title": "Vragen van je DPO of IT-partner?",
+      "body": "We overlopen graag samen hoe Stegocare met gegevens omgaat en bezorgen je de informatie die je nodig hebt.",
+      "contact": "Neem contact op",
+      "status": "Bekijk de systeemstatus"
+    }
+  },
+  "aboutPage": {
+    "metaTitle": "Over ons | Stegocare",
+    "metaDescription": "Stegocare wordt gebouwd door LVDM Consultancy in Antwerpen, samen met Gezinszorg Villers.",
+    "heading": "Gebouwd samen met de thuiszorg",
+    "intro": "Stegocare is een samenwerking tussen software-ontwikkelaars en een organisatie die elke dag thuiszorg verleent.",
+    "photoAlt": "Het team achter Stegocare aan het werk",
+    "sections": [
+      {
+        "title": "Hoe Stegocare ontstaat",
+        "body": "LVDM Consultancy bouwt de software, Gezinszorg Villers werkt er elke dag mee. Planners, wijkverantwoordelijken en zorgverleners zeggen wat beter kan. Zo groeit Stegocare uit vragen van de werkvloer."
+      },
+      {
+        "title": "Een klein team, dicht bij jou",
+        "body": "Je praat rechtstreeks met de mensen die de software bouwen. Zij geven de demo en beantwoorden je vragen."
+      },
+      {
+        "title": "Vlaamse gezinszorg als vertrekpunt",
+        "body": "Intake en herziening, de F51, Vesta en het contingent zitten in Stegocare omdat gezinszorg er elke dag mee werkt."
+      },
+      {
+        "title": "Kom eens langs",
+        "body": "Ons kantoor is bij Brain Embassy in hartje Antwerpen. De koffie staat klaar."
+      }
+    ]
   }
 }

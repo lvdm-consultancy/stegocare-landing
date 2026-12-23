@@ -159,6 +159,26 @@ export const FEATURE_PAGES: FeaturePage[] = [
   },
 ];
 
+export interface FeatureGroup {
+  /** Key into `navbar.groups`. */
+  labelKey: string;
+  features: string[];
+}
+
+/** How the feature pages are grouped in the header menu. */
+export const FEATURE_GROUPS: FeatureGroup[] = [
+  { labelKey: "care", features: ["planning", "clients", "documents"] },
+  {
+    labelKey: "staff",
+    features: ["mobile", "timeAndTravel", "employees", "academy"],
+  },
+  { labelKey: "admin", features: ["invoicing", "vesta", "reporting"] },
+];
+
+export function findFeatureByKey(key: string): FeaturePage | undefined {
+  return FEATURE_PAGES.find((f) => f.key === key);
+}
+
 export function findFeatureBySlug(
   locale: Locale,
   slug: string
@@ -168,7 +188,7 @@ export function findFeatureBySlug(
 
 /** Public, localized path of a feature page, e.g. /nl/functies/zorgplanning */
 export function featurePath(locale: Locale, key: string): string {
-  const feature = FEATURE_PAGES.find((f) => f.key === key);
+  const feature = findFeatureByKey(key);
   if (!feature) return `/${locale}`;
   return `/${locale}/${FEATURE_SEGMENT[locale]}/${feature.slugs[locale]}`;
 }

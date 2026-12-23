@@ -10,7 +10,15 @@
     "login": "Se connecter",
     "requestDemo": "Demander une démo",
     "openMenu": "Ouvrir le menu",
-    "closeMenu": "Fermer le menu"
+    "closeMenu": "Fermer le menu",
+    "label": "Menu principal",
+    "integrations": "Intégrations",
+    "about": "À propos",
+    "groups": {
+      "care": "Organiser les soins",
+      "staff": "Pour vos collaborateurs",
+      "admin": "Administration et suivi"
+    }
   },
   "hero": {
     "headline": "La planification qui suit enfin le rythme <em>du soin</em>.",
@@ -590,6 +598,103 @@
     "privacyPolicy": "Politique de Confidentialité",
     "termsOfService": "Conditions d'Utilisation",
     "status": "Statut",
-    "careers": "Emplois"
+    "careers": "Emplois",
+    "company": "Entreprise"
+  },
+  "integrationsPage": {
+    "metaTitle": "Intégrations | Stegocare",
+    "metaDescription": "Stegocare fonctionne avec Vesta, Liantis, Yuki et BelRAI, pour ne pas devoir saisir vos données deux fois.",
+    "heading": "Saisi une fois, correct partout",
+    "intro": "Vous travaillez déjà avec les systèmes des autorités, de votre secrétariat social et de votre comptabilité. Stegocare transmet les données, sans ressaisie pour votre équipe.",
+    "items": {
+      "vesta": {
+        "name": "Vesta",
+        "purpose": "Enregistrement auprès des autorités flamandes",
+        "body": "Les dossiers et les heures prestées passent de Stegocare à Vesta. Dans le dossier client, vous voyez ce qui a été soumis et ce qui doit encore être corrigé."
+      },
+      "liantis": {
+        "name": "Liantis",
+        "purpose": "Traitement des salaires",
+        "body": "Vous liez vos collaborateurs à leurs données chez Liantis. Après contrôle des prestations, vous transmettez les heures et les absences pour le calcul des salaires."
+      },
+      "yuki": {
+        "name": "Yuki",
+        "purpose": "Comptabilité",
+        "body": "Les factures partent directement vers votre comptabilité. Les paiements reviennent, et Stegocare montre quelles factures restent ouvertes."
+      },
+      "belrai": {
+        "name": "BelRAI",
+        "purpose": "Évaluation des besoins en soins",
+        "body": "Les scores du BelRAI Screener figurent dans le dossier client et comptent lors de l'admission et de la révision. Une connexion directe avec BelRAI est en préparation."
+      },
+      "signIn": {
+        "name": "Microsoft et Google",
+        "purpose": "Connexion",
+        "body": "Vos collaborateurs se connectent avec le compte qu'ils ont déjà. Un mot de passe distinct pour Stegocare n'est alors pas nécessaire."
+      }
+    }
+  },
+  "securityPage": {
+    "metaTitle": "Sécurité | Stegocare",
+    "metaDescription": "Comment Stegocare protège les données de vos clients et collaborateurs : hébergement dans l'UE, accès par rôle, journaux d'audit et sauvegardes quotidiennes.",
+    "heading": "Les données de soins méritent une bonne protection",
+    "intro": "Vous nous confiez les données de personnes qui ont besoin de soins. Voici comment nous les protégeons.",
+    "topics": {
+      "hosting": {
+        "title": "Hébergé dans l'UE",
+        "body": "Stegocare fonctionne chez Amazon Web Services dans l'Union européenne. Les sauvegardes restent également dans l'UE."
+      },
+      "signIn": {
+        "title": "Connexion sécurisée",
+        "body": "Les collaborateurs se connectent avec le compte de votre organisation, chez Microsoft ou Google. Les comptes que nous gérons nous-mêmes demandent toujours un code supplémentaire."
+      },
+      "access": {
+        "title": "Accès par rôle",
+        "body": "Vous décidez par rôle qui peut consulter et modifier quoi. Un intervenant n'a pas les mêmes droits qu'un planificateur ou un comptable."
+      },
+      "audit": {
+        "title": "Tout est traçable",
+        "body": "Les journaux d'audit indiquent qui consulte ou modifie des données. Les données personnelles sont masquées dans les journaux techniques."
+      },
+      "encryption": {
+        "title": "Chiffré",
+        "body": "Les données sont chiffrées pendant l'envoi et dans le stockage."
+      },
+      "backups": {
+        "title": "Sauvegardes quotidiennes",
+        "body": "Chaque jour, nous faisons une sauvegarde et en conservons une copie dans un environnement séparé et protégé. Nous testons aussi la restauration."
+      }
+    },
+    "questions": {
+      "title": "Des questions de votre DPO ou partenaire informatique ?",
+      "body": "Nous parcourons volontiers avec vous la manière dont Stegocare traite les données et vous fournissons les informations nécessaires.",
+      "contact": "Contactez-nous",
+      "status": "Voir l'état du système"
+    }
+  },
+  "aboutPage": {
+    "metaTitle": "À propos | Stegocare",
+    "metaDescription": "Stegocare est développé par LVDM Consultancy à Anvers, avec Gezinszorg Villers.",
+    "heading": "Construit avec le secteur des soins à domicile",
+    "intro": "Stegocare est une collaboration entre des développeurs et une organisation qui fournit chaque jour des soins à domicile.",
+    "photoAlt": "L'équipe de Stegocare au travail",
+    "sections": [
+      {
+        "title": "Comment Stegocare prend forme",
+        "body": "LVDM Consultancy développe le logiciel, Gezinszorg Villers l'utilise chaque jour. Planificateurs, responsables de quartier et intervenants disent ce qui peut être amélioré. Stegocare grandit ainsi à partir des questions du terrain."
+      },
+      {
+        "title": "Une petite équipe, proche de vous",
+        "body": "Vous parlez directement avec les personnes qui développent le logiciel. Ce sont elles qui donnent la démo et répondent à vos questions."
+      },
+      {
+        "title": "L'aide aux familles flamande comme point de départ",
+        "body": "L'admission et la révision, le F51, Vesta et le contingent font partie de Stegocare, car l'aide aux familles les utilise chaque jour."
+      },
+      {
+        "title": "Passez nous voir",
+        "body": "Notre bureau se trouve chez Brain Embassy, au cœur d'Anvers. Le café est prêt."
+      }
+    ]
   }
 }
