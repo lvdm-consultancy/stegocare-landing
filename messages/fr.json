@@ -27,6 +27,8 @@
     "ctaSecondary": "Se connecter",
     "hiring": "Nous grandissons",
     "hiringCta": "Voir l'offre",
+    "newFeature": "Nouveau",
+    "newFeatureCta": "Découvrez Atlas",
     "video": {
       "play": "Voir la vidéo",
       "duration": "2 min",
@@ -537,9 +539,9 @@
   },
   "contactPage": {
     "metaTitle": "Contact | Stegocare",
-    "metaDescription": "Contactez l'équipe Stegocare : écrivez-nous, passez nous voir au Brain Embassy à Anvers ou demandez directement une démo.",
+    "metaDescription": "Contactez l'équipe Stegocare : envoyez un message via le formulaire, passez chez Brain Embassy à Anvers ou demandez directement une démo.",
     "heading": "Contact",
-    "intro": "Des questions sur Stegocare ? Écrivez-nous, passez au bureau ou demandez directement une démo.",
+    "intro": "Des questions sur Stegocare ? Envoyez-nous un message, passez à notre bureau ou demandez directement une démo.",
     "photoAlt": "L'équipe derrière Stegocare au travail",
     "visit": {
       "title": "Passez nous voir",
@@ -560,6 +562,21 @@
       "seat": "Lange Dijkstraat 38/101, 2060 Anvers",
       "note": "Le siège social n'est pas une adresse de visite : vous nous trouverez au Brain Embassy.",
       "websiteLabel": "Site web"
+    },
+    "form": {
+      "title": "Envoyez-nous un message",
+      "name": "Nom",
+      "email": "Adresse e-mail",
+      "organisation": "Organisation (facultatif)",
+      "subject": "Objet",
+      "message": "Message",
+      "messagePlaceholder": "Comment pouvons-nous vous aider ?",
+      "submit": "Envoyer le message",
+      "sending": "Envoi en cours...",
+      "successTitle": "Merci pour votre message !",
+      "successBody": "Nous vous répondons dans un délai d'un jour ouvrable.",
+      "error": "Une erreur s'est produite lors de l'envoi. Réessayez ou envoyez-nous un e-mail directement.",
+      "privacy": "Nous utilisons vos données uniquement pour répondre à votre question. Elles ne sont jamais partagées avec des tiers."
     }
   },
   "careersPage": {
@@ -698,7 +715,7 @@
       "signIn": {
         "name": "Microsoft et Google",
         "purpose": "Connexion",
-        "body": "Vos collaborateurs se connectent avec le compte qu'ils ont déjà. Un mot de passe distinct pour Stegocare n'est alors pas nécessaire."
+        "body": "Vos collaborateurs peuvent se connecter avec le compte qu'ils ont déjà. Vous préférez une adresse e-mail et un mot de passe distincts pour Stegocare ? C'est possible aussi."
       },
       "aws": {
         "name": "Amazon Web Services",

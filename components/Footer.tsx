@@ -2,7 +2,7 @@
 
 import { useTranslations, useLocale } from "next-intl";
 import { CAREERS_PATH } from "./careers";
-import { FEATURE_PAGES, featurePath, type Locale } from "./feature-pages";
+import { FEATURE_GROUPS, featurePath, type Locale } from "./feature-pages";
 import {
   ABOUT_PATH,
   CONTACT_PATH,
@@ -20,8 +20,6 @@ interface FooterLink {
 interface FooterColumn {
   title: string;
   links: FooterLink[];
-  /** Spread the links over two columns. */
-  wide?: boolean;
 }
 
 export default function Footer() {
@@ -31,14 +29,14 @@ export default function Footer() {
   const locale = useLocale() as Locale;
 
   const columns: FooterColumn[] = [
-    {
-      title: tNav("features"),
-      wide: true,
-      links: FEATURE_PAGES.map((feature) => ({
-        label: tFeatures(`${feature.key}.title`),
-        href: featurePath(locale, feature.key),
+    // Same groups as the features menu in the header.
+    ...FEATURE_GROUPS.map((group) => ({
+      title: tNav(`groups.${group.labelKey}`),
+      links: group.features.map((key) => ({
+        label: tFeatures(`${key}.title`),
+        href: featurePath(locale, key),
       })),
-    },
+    })),
     {
       title: t("company"),
       links: [
@@ -67,7 +65,7 @@ export default function Footer() {
       </div>
 
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
-        <div className="flex flex-col justify-between gap-10 md:flex-row md:items-start">
+        <div className="grid gap-12 lg:grid-cols-[1fr_3fr] lg:gap-14">
           <div>
             <a
               href={`/${locale}`}
@@ -91,18 +89,14 @@ export default function Footer() {
 
           <nav
             aria-label={t("navigation")}
-            className="grid gap-10 sm:grid-cols-[2fr_1fr] sm:gap-16"
+            className="grid grid-cols-2 gap-x-8 gap-y-10 md:grid-cols-4"
           >
             {columns.map((column) => (
               <div key={column.title}>
                 <h2 className="text-sm font-semibold text-white">
                   {column.title}
                 </h2>
-                <ul
-                  className={`mt-4 gap-x-10 gap-y-3 ${
-                    column.wide ? "grid grid-cols-2" : "grid"
-                  }`}
-                >
+                <ul className="mt-4 grid gap-y-3">
                   {column.links.map((link) => (
                     <li key={link.href}>
                       <a

@@ -27,6 +27,8 @@
     "ctaSecondary": "Log in",
     "hiring": "We're growing",
     "hiringCta": "View vacancy",
+    "newFeature": "New",
+    "newFeatureCta": "Discover Atlas",
     "video": {
       "play": "Watch the video",
       "duration": "2 min",
@@ -537,9 +539,9 @@
   },
   "contactPage": {
     "metaTitle": "Contact | Stegocare",
-    "metaDescription": "Get in touch with the Stegocare team: email us, visit us at Brain Embassy in Antwerp or request a demo right away.",
+    "metaDescription": "Contact the Stegocare team: send a message through the form, visit us at Brain Embassy in Antwerp or request a demo right away.",
     "heading": "Contact",
-    "intro": "Questions about Stegocare? Email us, drop by the office or request a demo right away.",
+    "intro": "Questions about Stegocare? Send us a message, drop by the office or request a demo right away.",
     "photoAlt": "The team behind Stegocare at work",
     "visit": {
       "title": "Visit us",
@@ -560,6 +562,21 @@
       "seat": "Lange Dijkstraat 38/101, 2060 Antwerp",
       "note": "The registered office is not a visiting address: you'll find us at Brain Embassy.",
       "websiteLabel": "Website"
+    },
+    "form": {
+      "title": "Send us a message",
+      "name": "Name",
+      "email": "Email address",
+      "organisation": "Organisation (optional)",
+      "subject": "Subject",
+      "message": "Message",
+      "messagePlaceholder": "How can we help?",
+      "submit": "Send message",
+      "sending": "Sending...",
+      "successTitle": "Thanks for your message!",
+      "successBody": "We reply within one working day.",
+      "error": "Something went wrong while sending. Try again or email us directly.",
+      "privacy": "We only use your details to answer your question. They are never shared with third parties."
     }
   },
   "careersPage": {
@@ -698,7 +715,7 @@
       "signIn": {
         "name": "Microsoft and Google",
         "purpose": "Sign-in",
-        "body": "Your staff sign in with the account they already have, so they don't need a separate password for Stegocare."
+        "body": "Your staff can sign in with the account they already have. Prefer a separate email address and password for Stegocare? That works too."
       },
       "aws": {
         "name": "Amazon Web Services",

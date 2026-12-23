@@ -27,6 +27,8 @@
     "ctaSecondary": "Aanmelden",
     "hiring": "We groeien",
     "hiringCta": "Bekijk vacature",
+    "newFeature": "Nieuw",
+    "newFeatureCta": "Ontdek nu Atlas",
     "video": {
       "play": "Bekijk de video",
       "duration": "2 min",
@@ -533,9 +535,9 @@
   },
   "contactPage": {
     "metaTitle": "Contact | Stegocare",
-    "metaDescription": "Contacteer het Stegocare-team: mail ons, kom langs bij Brain Embassy in Antwerpen of vraag meteen een demo aan.",
+    "metaDescription": "Contacteer het Stegocare-team: stuur een bericht via het formulier, kom langs bij Brain Embassy in Antwerpen of vraag meteen een demo aan.",
     "heading": "Contact",
-    "intro": "Vragen over Stegocare? Mail ons, spring binnen op kantoor of vraag meteen een demo aan.",
+    "intro": "Vragen over Stegocare? Stuur ons een bericht, spring binnen op kantoor of vraag meteen een demo aan.",
     "photoAlt": "Het team achter Stegocare aan het werk",
     "visit": {
       "title": "Kom langs",
@@ -556,6 +558,21 @@
       "seat": "Lange Dijkstraat 38/101, 2060 Antwerpen",
       "note": "De maatschappelijke zetel is geen bezoekadres: je vindt ons bij Brain Embassy.",
       "websiteLabel": "Website"
+    },
+    "form": {
+      "title": "Stuur ons een bericht",
+      "name": "Naam",
+      "email": "E-mailadres",
+      "organisation": "Organisatie (optioneel)",
+      "subject": "Onderwerp",
+      "message": "Bericht",
+      "messagePlaceholder": "Waarmee kunnen we je helpen?",
+      "submit": "Verstuur bericht",
+      "sending": "Versturen...",
+      "successTitle": "Bedankt voor je bericht!",
+      "successBody": "We antwoorden binnen één werkdag.",
+      "error": "Er ging iets mis bij het versturen. Probeer het opnieuw of mail ons rechtstreeks.",
+      "privacy": "We gebruiken je gegevens enkel om je vraag te beantwoorden. Ze worden nooit gedeeld met derden."
     }
   },
   "careersPage": {
@@ -694,7 +711,7 @@
       "signIn": {
         "name": "Microsoft en Google",
         "purpose": "Aanmelden",
-        "body": "Je medewerkers melden zich aan met het account dat ze al hebben. Een apart wachtwoord voor Stegocare is dan niet nodig."
+        "body": "Je medewerkers kunnen zich aanmelden met het account dat ze al hebben. Liever een apart e-mailadres en wachtwoord voor Stegocare? Dat kan ook."
       },
       "aws": {
         "name": "Amazon Web Services",
