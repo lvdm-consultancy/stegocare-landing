@@ -163,7 +163,9 @@
     "title": "Intégrations de confiance",
     "heading": "Connecté en toute transparence aux plateformes auxquelles vous vous fiez",
     "description": "Des soumissions Vesta à la paie et à la comptabilité : Stegocare échange les données directement avec les services que vous utilisez déjà, pour que rien ne soit retapé deux fois.",
-    "addMore": "Et plus"
+    "addMore": "Votre logiciel",
+    "otherSoftware": "Vous utilisez un autre logiciel comptable, un autre secrétariat social comme SD Worx, ou votre propre système de connexion ? Stegocare est conçu selon une approche API-first : nous développons la connexion avec le logiciel que vous utilisez.",
+    "link": "Voir toutes les intégrations"
   },
   "featurePages": {
     "common": {
@@ -645,9 +647,28 @@
   },
   "integrationsPage": {
     "metaTitle": "Intégrations | Stegocare",
-    "metaDescription": "Stegocare fonctionne avec Vesta, Liantis, Yuki et BelRAI, pour ne pas devoir saisir vos données deux fois.",
+    "metaDescription": "Stegocare fonctionne avec Vesta, Liantis, Yuki et BelRAI. Vous utilisez un autre logiciel ? Nous développons la connexion via notre API.",
     "heading": "Saisi une fois, correct partout",
     "intro": "Vous travaillez déjà avec les systèmes des autorités, de votre secrétariat social et de votre comptabilité. Stegocare transmet les données, sans ressaisie pour votre équipe.",
+    "custom": {
+      "heading": "Vous utilisez un autre logiciel ? Nous le connectons.",
+      "body": "Stegocare est conçu selon une approche API-first : les données entrent et sortent de la plateforme de manière standardisée et sécurisée. Vous ne devez donc pas changer de logiciel pour travailler avec Stegocare. Nous examinons ensemble ce que vous utilisez et développons la connexion pour vous.",
+      "items": {
+        "accounting": {
+          "name": "Comptabilité",
+          "body": "Nous échangeons les factures et les paiements avec le logiciel comptable que vous ou votre comptable utilisez déjà."
+        },
+        "payroll": {
+          "name": "Secrétariat social",
+          "body": "Les heures et les absences partent vers votre propre secrétariat social, par exemple SD Worx."
+        },
+        "signIn": {
+          "name": "Connexion",
+          "body": "Votre équipe se connecte via le fournisseur d'identité de votre organisation, comme Microsoft Entra ID ou un autre fournisseur compatible avec SAML ou OpenID Connect."
+        }
+      }
+    },
+    "existingHeading": "Ce avec quoi Stegocare travaille déjà",
     "items": {
       "vesta": {
         "name": "Vesta",

@@ -163,7 +163,9 @@
     "title": "Trusted integrations",
     "heading": "Seamlessly connected to the platforms you rely on",
     "description": "From Vesta submissions to your payroll and accounting: Stegocare exchanges data directly with the services you already work with, so nothing gets retyped twice.",
-    "addMore": "And more"
+    "addMore": "Your software",
+    "otherSoftware": "Using a different accounting package, another payroll provider such as SD Worx, or your own sign-in system? Stegocare is built API-first, so we build the connection to the software you use.",
+    "link": "See all integrations"
   },
   "featurePages": {
     "common": {
@@ -645,9 +647,28 @@
   },
   "integrationsPage": {
     "metaTitle": "Integrations | Stegocare",
-    "metaDescription": "Stegocare works with Vesta, Liantis, Yuki and BelRAI, so you don't have to enter your data twice.",
+    "metaDescription": "Stegocare works with Vesta, Liantis, Yuki and BelRAI. Using other software? We build the connection through our API.",
     "heading": "Enter it once, right everywhere",
     "intro": "You already work with government systems, your payroll provider and your accounting. Stegocare passes the data on, so your team doesn't have to retype it.",
+    "custom": {
+      "heading": "Using other software? We connect it.",
+      "body": "Stegocare is built API-first: data moves in and out of the platform in a standard, secure way. You don't have to switch packages to work with Stegocare. We look at what you use together and build the connection for you.",
+      "items": {
+        "accounting": {
+          "name": "Accounting",
+          "body": "We exchange invoices and payments with the accounting package you or your accountant already use."
+        },
+        "payroll": {
+          "name": "Payroll provider",
+          "body": "Hours and absences go to your own payroll provider (sociaal secretariaat), for example SD Worx."
+        },
+        "signIn": {
+          "name": "Sign-in",
+          "body": "Your team signs in through your organisation's identity provider, such as Microsoft Entra ID or any other provider that supports SAML or OpenID Connect."
+        }
+      }
+    },
+    "existingHeading": "What Stegocare already works with",
     "items": {
       "vesta": {
         "name": "Vesta",

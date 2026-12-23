@@ -163,7 +163,9 @@
     "title": "Vertrouwde integraties",
     "heading": "Naadloos verbonden met de platformen waarop je vertrouwt",
     "description": "Van Vesta-indieningen tot loonverwerking en boekhouding: Stegocare wisselt gegevens rechtstreeks uit met de diensten waar je al mee werkt, zodat niets twee keer wordt overgetypt.",
-    "addMore": "En meer"
+    "addMore": "Jouw software",
+    "otherSoftware": "Werk je met een ander boekhoudpakket, een ander sociaal secretariaat zoals SD Worx, of een eigen aanmeldsysteem? Stegocare is API-first opgebouwd, dus we bouwen de koppeling met de software die jij gebruikt.",
+    "link": "Bekijk alle integraties"
   },
   "featurePages": {
     "common": {
@@ -641,9 +643,28 @@
   },
   "integrationsPage": {
     "metaTitle": "Integraties | Stegocare",
-    "metaDescription": "Stegocare werkt samen met Vesta, Liantis, Yuki en BelRAI, zodat je gegevens niet twee keer hoeft in te geven.",
+    "metaDescription": "Stegocare werkt samen met Vesta, Liantis, Yuki en BelRAI. Gebruik je andere software? Dan bouwen we de koppeling via onze API.",
     "heading": "Eén keer ingeven, overal juist",
     "intro": "Je werkt al met de systemen van de overheid, je sociaal secretariaat en je boekhouding. Stegocare geeft de gegevens door, zodat je team ze niet hoeft over te typen.",
+    "custom": {
+      "heading": "Werk je met andere software? Dan koppelen we die.",
+      "body": "Stegocare is API-first opgebouwd: gegevens kunnen op een vaste, beveiligde manier in en uit het platform. Je hoeft dus niet van pakket te veranderen om met Stegocare te werken. We bekijken samen wat je gebruikt en bouwen de koppeling voor je.",
+      "items": {
+        "accounting": {
+          "name": "Boekhouding",
+          "body": "Facturen en betalingen wisselen we uit met het boekhoudpakket dat jij of je boekhouder al gebruikt."
+        },
+        "payroll": {
+          "name": "Sociaal secretariaat",
+          "body": "Uren en afwezigheden gaan naar je eigen sociaal secretariaat, bijvoorbeeld SD Worx."
+        },
+        "signIn": {
+          "name": "Aanmelden",
+          "body": "Je team meldt zich aan via de identity provider van je organisatie, zoals Microsoft Entra ID of een andere aanbieder die SAML of OpenID Connect ondersteunt."
+        }
+      }
+    },
+    "existingHeading": "Waar Stegocare al mee werkt",
     "items": {
       "vesta": {
         "name": "Vesta",
