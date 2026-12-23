@@ -20,7 +20,7 @@ interface LocaleOption {
 const localeOptions: Record<string, LocaleOption> = {
   en: { flag: "/flags/gb.png", flagAlt: "United Kingdom flag", label: "EN" },
   fr: { flag: "/flags/fr.png", flagAlt: "France flag", label: "FR" },
-  nl: { flag: "/flags/nl.png", flagAlt: "Netherlands flag", label: "NL" },
+  nl: { flag: "/flags/be.svg", flagAlt: "Belgian flag", label: "NL" },
 };
 
 function Flag({ option }: { option: LocaleOption }) {
