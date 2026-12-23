@@ -53,7 +53,12 @@ export function SpamProtection() {
         <input id="website" name="website" type="text" tabIndex={-1} autoComplete="off" />
       </div>
       <div className="mt-6">
-        <div className="cf-turnstile" data-sitekey={TURNSTILE_SITE_KEY} />
+        {/* The site has no dark mode; without this it follows the visitor's system */}
+        <div
+          className="cf-turnstile"
+          data-sitekey={TURNSTILE_SITE_KEY}
+          data-theme="light"
+        />
       </div>
     </>
   );
