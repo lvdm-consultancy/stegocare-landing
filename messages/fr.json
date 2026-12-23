@@ -690,10 +690,20 @@
         "purpose": "Évaluation des besoins en soins",
         "body": "Les scores du BelRAI Screener figurent dans le dossier client et comptent lors de l'admission et de la révision. Une connexion directe avec BelRAI est en préparation."
       },
+      "ehealth": {
+        "name": "eHealth",
+        "purpose": "Accès sécurisé aux services publics",
+        "body": "Stegocare utilise le certificat eHealth de votre organisation pour échanger des données en toute sécurité avec des services publics comme Vesta."
+      },
       "signIn": {
         "name": "Microsoft et Google",
         "purpose": "Connexion",
         "body": "Vos collaborateurs se connectent avec le compte qu'ils ont déjà. Un mot de passe distinct pour Stegocare n'est alors pas nécessaire."
+      },
+      "aws": {
+        "name": "Amazon Web Services",
+        "purpose": "Hébergement",
+        "body": "Stegocare fonctionne chez AWS dans l'Union européenne, et les sauvegardes y restent également. Vous ne devez gérer aucun serveur vous-même."
       }
     }
   },

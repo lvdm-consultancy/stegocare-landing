@@ -17,6 +17,8 @@ import vestaLogo from "@/public/logos/vlaamse_overheid.jpg";
 import liantisLogo from "@/public/logos/liantis.webp";
 import yukiLogo from "@/public/logos/yuki.svg";
 import belraiLogo from "@/public/logos/belrai.png";
+import ehealthLogo from "@/public/logos/ehealth.png";
+import awsLogo from "@/public/logos/aws.svg";
 
 interface Integration {
   /** Key into `integrationsPage.items`. */
@@ -30,7 +32,9 @@ const INTEGRATIONS: Integration[] = [
   { key: "liantis", logo: liantisLogo },
   { key: "yuki", logo: yukiLogo },
   { key: "belrai", logo: belraiLogo },
+  { key: "ehealth", logo: ehealthLogo },
   { key: "signIn" },
+  { key: "aws", logo: awsLogo },
 ];
 
 interface CustomConnection {

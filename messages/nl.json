@@ -686,10 +686,20 @@
         "purpose": "Zorgbehoefte inschalen",
         "body": "De scores van de BelRAI Screener staan in het cliëntdossier en tellen mee bij intake en herziening. Een rechtstreekse koppeling met BelRAI is in voorbereiding."
       },
+      "ehealth": {
+        "name": "eHealth",
+        "purpose": "Beveiligde toegang tot overheidsdiensten",
+        "body": "Stegocare gebruikt het eHealth-certificaat van je organisatie om veilig gegevens uit te wisselen met overheidsdiensten zoals Vesta."
+      },
       "signIn": {
         "name": "Microsoft en Google",
         "purpose": "Aanmelden",
         "body": "Je medewerkers melden zich aan met het account dat ze al hebben. Een apart wachtwoord voor Stegocare is dan niet nodig."
+      },
+      "aws": {
+        "name": "Amazon Web Services",
+        "purpose": "Hosting",
+        "body": "Stegocare draait bij AWS in de Europese Unie, en ook de back-ups blijven daar. Je hoeft zelf geen servers te beheren."
       }
     }
   },
