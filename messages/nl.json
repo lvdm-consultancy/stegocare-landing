@@ -133,8 +133,7 @@
       "bullets": [
         "Gepresteerde uren ten opzichte van je contingent, met prognose voor het jaareinde",
         "Doelstellingen en resultaten per wijk",
-        "Rapporten downloaden voor je bestuur of team",
-        "Atlas: stel vragen over je gegevens in gewone taal"
+        "Rapporten downloaden voor je bestuur of team"
       ]
     },
     "academy": {
@@ -440,7 +439,7 @@
     },
     "reporting": {
       "metaTitle": "Rapportering en dashboards voor gezinszorg | Stegocare",
-      "metaDescription": "Volg uren, contingent en doelstellingen per wijk op één dashboard en stel vragen over je gegevens in gewone taal met Atlas.",
+      "metaDescription": "Volg uren, contingent en doelstellingen per wijk op één dashboard, met prognose voor het jaareinde.",
       "intro": "Cijfers helpen pas als je ze op tijd ziet. Stegocare toont hoe je organisatie ervoor staat, per periode en per wijk, op basis van de gegevens die je team elke dag registreert.",
       "sections": [
         {
@@ -450,10 +449,6 @@
         {
           "title": "Van overzicht naar detail",
           "body": "Kies een periode en een wijk, en klik door naar de details achter een cijfer. Rapporten download je rechtstreeks vanuit het dashboard."
-        },
-        {
-          "title": "Vraag het aan Atlas",
-          "body": "Hoeveel medewerkers komen met de fiets? Hoeveel ziektedagen waren er? Stel je vraag in gewone taal. Atlas antwoordt met cijfers en een tabel, en legt uit welke gegevens gebruikt zijn. Atlas werkt met AI: controleer een cijfer voor je het formeel gebruikt."
         }
       ],
       "faq": [
@@ -462,12 +457,8 @@
           "a": "Ja. Het dashboard toont per wijk of je achterloopt, op koers zit of boven het doel uitkomt."
         },
         {
-          "q": "Wat is Atlas?",
-          "a": "Atlas is de AI-assistent in Stegocare. Je stelt een vraag over cliënten, dossiers, medewerkers of uren in gewone taal en krijgt een antwoord op basis van je eigen gegevens."
-        },
-        {
-          "q": "Hoe weet ik waar een antwoord van Atlas vandaan komt?",
-          "a": "Bij elk antwoord staat welke gegevens gebruikt zijn en hoe er geteld werd. Antwoorden van AI kunnen fouten bevatten, dus controleer belangrijke cijfers altijd."
+          "q": "Kan ik rapporten downloaden?",
+          "a": "Ja. Je downloadt ze rechtstreeks vanuit het dashboard."
         }
       ]
     },

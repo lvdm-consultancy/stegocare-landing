@@ -133,8 +133,7 @@
       "bullets": [
         "Heures prestées par rapport à votre contingent, avec prévision de fin d'année",
         "Objectifs et résultats par quartier",
-        "Rapports à télécharger pour votre direction ou votre équipe",
-        "Atlas : posez des questions sur vos données en langage courant"
+        "Rapports à télécharger pour votre direction ou votre équipe"
       ]
     },
     "academy": {
@@ -440,7 +439,7 @@
     },
     "reporting": {
       "metaTitle": "Rapports et tableaux de bord pour l'aide aux familles | Stegocare",
-      "metaDescription": "Suivez heures, contingent et objectifs par quartier sur un seul tableau de bord et interrogez vos données en langage courant avec Atlas.",
+      "metaDescription": "Suivez heures, contingent et objectifs par quartier sur un seul tableau de bord, avec une prévision de fin d'année.",
       "intro": "Les chiffres ne sont utiles que si vous les voyez à temps. Stegocare montre où en est votre organisation, par période et par quartier, à partir des données que votre équipe enregistre chaque jour.",
       "sections": [
         {
@@ -450,10 +449,6 @@
         {
           "title": "De la vue d'ensemble au détail",
           "body": "Choisissez une période et un quartier, puis ouvrez les détails derrière un chiffre. Les rapports se téléchargent directement depuis le tableau de bord."
-        },
-        {
-          "title": "Demandez à Atlas",
-          "body": "Combien de collaborateurs viennent à vélo ? Combien de jours de maladie y a-t-il eu ? Posez votre question en langage courant. Atlas répond avec des chiffres et un tableau, et explique quelles données ont été utilisées. Atlas utilise l'IA : vérifiez un chiffre avant de l'utiliser officiellement."
         }
       ],
       "faq": [
@@ -462,12 +457,8 @@
           "a": "Oui. Le tableau de bord indique par quartier si vous êtes en retard, sur la bonne voie ou au-dessus de l'objectif."
         },
         {
-          "q": "Qu'est-ce qu'Atlas ?",
-          "a": "Atlas est l'assistant IA de Stegocare. Vous posez une question sur les clients, dossiers, collaborateurs ou heures en langage courant et recevez une réponse basée sur vos propres données."
-        },
-        {
-          "q": "Comment savoir d'où vient une réponse d'Atlas ?",
-          "a": "Chaque réponse indique les données utilisées et la méthode de comptage. Les réponses de l'IA peuvent contenir des erreurs : vérifiez toujours les chiffres importants."
+          "q": "Puis-je télécharger des rapports ?",
+          "a": "Oui. Vous les téléchargez directement depuis le tableau de bord."
         }
       ]
     },
