@@ -18,7 +18,13 @@
     "ctaPrimary": "Demander une démo",
     "ctaSecondary": "Se connecter",
     "hiring": "Nous recrutons",
-    "hiringCta": "Voir l'offre"
+    "hiringCta": "Voir l'offre",
+    "video": {
+      "play": "Voir la vidéo",
+      "duration": "2 min",
+      "label": "Vidéo de présentation de Stegocare (en néerlandais, sous-titrée)",
+      "demoLink": "Demander une démo"
+    }
   },
   "socialProof": {
     "tagline": "Conçu pour l'aide familiale et les soins à domicile flamands."
@@ -97,6 +103,39 @@
       "title": "Facturation",
       "tagline": "Du soin presté à la facture envoyée",
       "description": "Les soins délivrés deviennent une facture correcte, générée automatiquement à partir des prestations enregistrées et de la situation tarifaire du client. Génération PDF incluse."
+    },
+    "employees": {
+      "title": "Collaborateurs",
+      "tagline": "Chaque collaborateur, chaque contrat, une vue claire",
+      "description": "Contrats, horaires et caractéristiques personnelles sont réunis dans un seul dossier collaborateur. Vous voyez qui travaille quand, ce qui a changé et ce dont vos planificateurs doivent tenir compte, y compris lors d'une reprise progressive du travail.",
+      "bullets": [
+        "Les contrats sur une ligne du temps, du premier à l'actuel",
+        "Horaire par jour, avec horaires temporaires et reprise progressive",
+        "Caractéristiques et restrictions affichées comme avertissements dans le planning",
+        "Notes, documents et suspensions conservés dans le dossier du collaborateur"
+      ]
+    },
+    "reporting": {
+      "title": "Rapports",
+      "tagline": "Savoir où vous en êtes, sans attendre la fin de l'année",
+      "description": "Suivez vos heures, dossiers et objectifs par quartier sur un seul tableau de bord. Vous voyez immédiatement qui est sur la bonne voie et où il faut ajuster. Une autre question ? Posez-la à Atlas en langage courant.",
+      "bullets": [
+        "Heures prestées par rapport à votre contingent, avec prévision de fin d'année",
+        "Objectifs et résultats par quartier",
+        "Rapports à télécharger pour votre direction ou votre équipe",
+        "Atlas : posez des questions sur vos données en langage courant"
+      ]
+    },
+    "academy": {
+      "title": "Academy",
+      "tagline": "Des formations qui trouvent leur place dans la journée",
+      "description": "Des premiers secours à la vulnérabilité psychique : avec Academy, vous préparez des formations pour vos intervenants. Ils les suivent dans l'application mobile, au moment qui leur convient.",
+      "bullets": [
+        "Gérer et publier les formations depuis le back-office",
+        "Les suivre dans l'application mobile que les intervenants utilisent déjà",
+        "Durée et validité par formation",
+        "Recherche rapide par titre ou mot-clé"
+      ]
     }
   },
   "integrations": {
@@ -341,6 +380,105 @@
         {
           "q": "La facturation est-elle liée à Vesta ?",
           "a": "Oui, les rapports de réconciliation montrent exactement ce qui a été soumis et facturé, les deux concordent donc toujours."
+        }
+      ]
+    },
+    "employees": {
+      "metaTitle": "Gestion des collaborateurs pour l'aide à domicile | Stegocare",
+      "metaDescription": "Contrats, horaires, restrictions et documents de vos collaborateurs dans un seul dossier, directement relié au planning.",
+      "intro": "Un bon planning commence par des données correctes sur vos collaborateurs. Stegocare conserve contrats, horaires et restrictions au même endroit, et le planning en tient compte.",
+      "sections": [
+        {
+          "title": "Tout le parcours sur une ligne du temps",
+          "body": "Chaque contrat figure sur une ligne du temps, avec la fonction, le quartier, les heures par semaine et l'horaire. En cas de changement, vous révisez le contrat et l'historique est conservé."
+        },
+        {
+          "title": "Travailler autrement, temporairement",
+          "body": "Enregistrez un horaire temporaire ou suivez une reprise progressive du travail. L'horaire montre immédiatement les moments où la personne ne travaille pas."
+        },
+        {
+          "title": "Des restrictions visibles pour le planificateur",
+          "body": "Quelqu'un ne peut pas soulever de charges, ou un collaborateur et un client ne doivent pas être planifiés ensemble ? Enregistrez-le une fois et le planning affiche un avertissement."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Puis-je consulter l'historique des contrats ?",
+          "a": "Oui. Tous les contrats passés et actuels figurent sur une ligne du temps dans le dossier du collaborateur."
+        },
+        {
+          "q": "Stegocare prend-il en charge la reprise progressive du travail ?",
+          "a": "Oui. Les heures temporairement non prestées sont visibles dans l'horaire du collaborateur."
+        },
+        {
+          "q": "Le planning tient-il compte des restrictions ?",
+          "a": "Oui. Les restrictions et les relations à ne pas planifier ensemble apparaissent comme avertissements dans le planning."
+        }
+      ]
+    },
+    "reporting": {
+      "metaTitle": "Rapports et tableaux de bord pour l'aide aux familles | Stegocare",
+      "metaDescription": "Suivez heures, contingent et objectifs par quartier sur un seul tableau de bord et interrogez vos données en langage courant avec Atlas.",
+      "intro": "Les chiffres ne sont utiles que si vous les voyez à temps. Stegocare montre où en est votre organisation, par période et par quartier, à partir des données que votre équipe enregistre chaque jour.",
+      "sections": [
+        {
+          "title": "Votre contingent sous contrôle",
+          "body": "Le tableau de bord compare les heures prestées à votre objectif et donne une prévision de fin d'année. Vous voyez à temps quels quartiers sont en retard ou dépassent l'objectif."
+        },
+        {
+          "title": "De la vue d'ensemble au détail",
+          "body": "Choisissez une période et un quartier, puis ouvrez les détails derrière un chiffre. Les rapports se téléchargent directement depuis le tableau de bord."
+        },
+        {
+          "title": "Demandez à Atlas",
+          "body": "Combien de collaborateurs viennent à vélo ? Combien de jours de maladie y a-t-il eu ? Posez votre question en langage courant. Atlas répond avec des chiffres et un tableau, et explique quelles données ont été utilisées. Atlas utilise l'IA : vérifiez un chiffre avant de l'utiliser officiellement."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Puis-je suivre des objectifs par quartier ?",
+          "a": "Oui. Le tableau de bord indique par quartier si vous êtes en retard, sur la bonne voie ou au-dessus de l'objectif."
+        },
+        {
+          "q": "Qu'est-ce qu'Atlas ?",
+          "a": "Atlas est l'assistant IA de Stegocare. Vous posez une question sur les clients, dossiers, collaborateurs ou heures en langage courant et recevez une réponse basée sur vos propres données."
+        },
+        {
+          "q": "Comment savoir d'où vient une réponse d'Atlas ?",
+          "a": "Chaque réponse indique les données utilisées et la méthode de comptage. Les réponses de l'IA peuvent contenir des erreurs : vérifiez toujours les chiffres importants."
+        }
+      ]
+    },
+    "academy": {
+      "metaTitle": "E-learning pour intervenants à domicile | Stegocare Academy",
+      "metaDescription": "Préparez des formations dans le back-office et laissez vos intervenants les suivre dans l'application mobile qu'ils utilisent chaque jour.",
+      "intro": "Se former fait partie de soins de qualité, une plateforme de plus n'est pas nécessaire. Avec Academy, les formations se trouvent dans la même application que le planning.",
+      "sections": [
+        {
+          "title": "Préparées depuis le back-office",
+          "body": "Ajoutez une formation, attribuez-lui des mots-clés et décidez quand elle devient visible dans l'application. Une seule liste montre le statut, la version et la durée de toutes vos formations."
+        },
+        {
+          "title": "Apprendre dans l'application",
+          "body": "Les intervenants trouvent leurs formations dans l'application mobile et voient lesquelles sont nouvelles et lesquelles ils ont déjà commencées."
+        },
+        {
+          "title": "Une validité par formation",
+          "body": "Une formation doit être suivie à nouveau après un certain temps ? Définissez une validité par formation, ou laissez-la sans date d'expiration."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Où les intervenants suivent-ils les formations ?",
+          "a": "Dans l'application mobile de Stegocare, à côté de leur planning et de leurs enregistrements."
+        },
+        {
+          "q": "Puis-je ajouter mes propres formations ?",
+          "a": "Oui. Vous ajoutez les formations dans le back-office et choisissez quand elles deviennent visibles dans l'application."
+        },
+        {
+          "q": "Une formation peut-elle expirer ?",
+          "a": "Oui. Vous pouvez définir une validité par formation."
         }
       ]
     }

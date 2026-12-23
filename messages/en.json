@@ -18,7 +18,13 @@
     "ctaPrimary": "Request a demo",
     "ctaSecondary": "Log in",
     "hiring": "We're hiring",
-    "hiringCta": "View vacancy"
+    "hiringCta": "View vacancy",
+    "video": {
+      "play": "Watch the video",
+      "duration": "2 min",
+      "label": "Stegocare product video (in Dutch, with subtitles)",
+      "demoLink": "Request a demo"
+    }
   },
   "socialProof": {
     "tagline": "Built for Flemish home and family care."
@@ -97,6 +103,39 @@
       "title": "Invoicing",
       "tagline": "From performed care to sent invoice",
       "description": "Delivered care becomes a correct invoice, automatically built from the registered performances and the client's tariff situation. PDF generation included."
+    },
+    "employees": {
+      "title": "Employees",
+      "tagline": "Every employee, every contract, one clear overview",
+      "description": "Employment records, schedules and personal traits sit together in one employee file. You see who works when, what changed and what your planners need to take into account, including during a gradual return to work.",
+      "bullets": [
+        "Employment records on a timeline, from the first to the current one",
+        "Schedule per day, with temporary schedules and gradual return to work",
+        "Traits and restrictions that show up as warnings in the planning",
+        "Notes, documents and suspensions kept with the employee"
+      ]
+    },
+    "reporting": {
+      "title": "Reporting",
+      "tagline": "Know where you stand, before the year is over",
+      "description": "Follow your hours, files and targets per district on one dashboard. You see straight away who is on track and where to adjust. Have another question? Ask Atlas in plain language.",
+      "bullets": [
+        "Hours worked against your quota, with a year-end forecast",
+        "Targets and results per district",
+        "Reports to download for your board or team",
+        "Atlas: ask questions about your data in plain language"
+      ]
+    },
+    "academy": {
+      "title": "Academy",
+      "tagline": "Training that fits into the workday",
+      "description": "From first aid to mental health: with Academy you prepare courses for your caregivers. They follow them in the mobile app, whenever it suits them.",
+      "bullets": [
+        "Manage and publish courses from the back office",
+        "Followed in the mobile app caregivers already use",
+        "Duration and validity per course",
+        "Quick search by title or keyword"
+      ]
     }
   },
   "integrations": {
@@ -341,6 +380,105 @@
         {
           "q": "Does invoicing tie into Vesta?",
           "a": "Yes, reconciliation reports show exactly what was submitted and billed, so the two always match."
+        }
+      ]
+    },
+    "employees": {
+      "metaTitle": "Employee management for home care | Stegocare",
+      "metaDescription": "Employment records, schedules, restrictions and documents for your staff in one file that works directly with the planning.",
+      "intro": "Good planning starts with correct information about your staff. Stegocare keeps contracts, schedules and restrictions in one place, and the planning takes them into account.",
+      "sections": [
+        {
+          "title": "The full history on one timeline",
+          "body": "Every employment record sits on a timeline, with role, district, weekly hours and schedule. When something changes, you revise the record and the history is kept."
+        },
+        {
+          "title": "Working differently for a while",
+          "body": "Record a temporary schedule or follow a gradual return to work. The schedule shows straight away when someone is not working."
+        },
+        {
+          "title": "Restrictions your planner can see",
+          "body": "Is someone not allowed to lift, or should an employee and a client not be planned together? Record it once and the planning shows a warning."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I see the history of an employment record?",
+          "a": "Yes. All past and current records are on a timeline in the employee file."
+        },
+        {
+          "q": "Does Stegocare support a gradual return to work?",
+          "a": "Yes. The hours someone temporarily does not work are visible in the employee's schedule."
+        },
+        {
+          "q": "Does the planning take restrictions into account?",
+          "a": "Yes. Restrictions and relations marked as not to be planned together show up as warnings in the planning."
+        }
+      ]
+    },
+    "reporting": {
+      "metaTitle": "Reporting and dashboards for home care | Stegocare",
+      "metaDescription": "Follow hours, quota and targets per district on one dashboard, and ask questions about your data in plain language with Atlas.",
+      "intro": "Numbers only help when you see them in time. Stegocare shows how your organisation is doing, per period and per district, based on what your team registers every day.",
+      "sections": [
+        {
+          "title": "Your quota under control",
+          "body": "The dashboard compares hours worked with your target and gives a year-end forecast. You see in time which districts are behind or above target."
+        },
+        {
+          "title": "From overview to detail",
+          "body": "Choose a period and a district, and click through to the details behind a number. Reports can be downloaded straight from the dashboard."
+        },
+        {
+          "title": "Ask Atlas",
+          "body": "How many employees travel by bike? How many sick days were there? Ask your question in plain language. Atlas answers with numbers and a table, and explains which data was used. Atlas uses AI: check a number before you use it formally."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I follow targets per district?",
+          "a": "Yes. The dashboard shows per district whether you are behind, on track or above target."
+        },
+        {
+          "q": "What is Atlas?",
+          "a": "Atlas is the AI assistant in Stegocare. You ask a question about clients, files, employees or hours in plain language and get an answer based on your own data."
+        },
+        {
+          "q": "How do I know where an Atlas answer comes from?",
+          "a": "Every answer states which data was used and how it was counted. AI answers can contain mistakes, so always check important numbers."
+        }
+      ]
+    },
+    "academy": {
+      "metaTitle": "E-learning for caregivers | Stegocare Academy",
+      "metaDescription": "Prepare courses in the back office and let caregivers follow them in the mobile app they use every day.",
+      "intro": "Learning is part of good care, but yet another platform is not. With Academy, courses live in the same app as the planning.",
+      "sections": [
+        {
+          "title": "Prepared in the back office",
+          "body": "Add a course, give it keywords and decide when it becomes visible in the app. One list shows the status, version and duration of all your courses."
+        },
+        {
+          "title": "Learning in the app",
+          "body": "Caregivers find their courses in the mobile app and see which are new and which they have already started."
+        },
+        {
+          "title": "Validity per course",
+          "body": "Does a course need to be repeated after a while? Set a validity per course, or let it never expire."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where do caregivers follow the courses?",
+          "a": "In the Stegocare mobile app, next to their planning and registrations."
+        },
+        {
+          "q": "Can I add my own courses?",
+          "a": "Yes. You add courses in the back office and choose when they become visible in the app."
+        },
+        {
+          "q": "Can a course expire?",
+          "a": "Yes. You can set a validity per course."
         }
       ]
     }

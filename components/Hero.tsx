@@ -1,5 +1,6 @@
 import { ArrowUpRight } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
+import ProductVideo from "./ProductVideo";
 import SkyBackdrop from "./SkyBackdrop";
 import { findHeroImage } from "./hero-image";
 import { DEMO_PATH } from "./links";
@@ -55,12 +56,11 @@ export default function Hero() {
         />
       )}
 
-      {/* pb > pt biases the text block up into the clean sky */}
-      <div className="mx-auto flex w-full max-w-4xl flex-1 flex-col items-center justify-center px-4 pb-28 pt-32 text-center sm:px-6 lg:pb-36">
+      <div className="mx-auto flex w-full max-w-4xl flex-col items-center px-4 pt-24 text-center sm:px-6">
         {JOB_OPENINGS.length > 0 && (
           <a
             href={`/${locale}${CAREERS_PATH}`}
-            className={`rise group mb-7 inline-flex items-center gap-2.5 rounded-full py-1.5 pl-1.5 pr-4 text-sm font-medium backdrop-blur-md transition-colors ${
+            className={`rise group mb-5 inline-flex items-center gap-2.5 rounded-full py-1.5 pl-1.5 pr-4 text-sm font-medium backdrop-blur-md transition-colors ${
               onImage
                 ? "bg-white/15 text-white ring-1 ring-white/40 hover:bg-white/25"
                 : "bg-brand-tint text-ink ring-1 ring-brand/20 hover:bg-brand-tint/70"
@@ -102,7 +102,7 @@ export default function Hero() {
         </p>
 
         <div
-          className="rise mt-9 flex flex-wrap items-center justify-center gap-3"
+          className="rise mt-7 flex flex-wrap items-center justify-center gap-3"
           style={{ animationDelay: "0.3s" }}
         >
           <a
@@ -119,9 +119,14 @@ export default function Hero() {
         </div>
       </div>
 
+      {/* No "rise" here: the poster should paint right away */}
+      <div className="mx-auto mt-10 w-full max-w-5xl px-4 pb-12 sm:px-6">
+        <ProductVideo />
+      </div>
+
       {/* Social proof anchored at the base of the hero */}
       <div
-        className="rise mx-auto w-full max-w-5xl px-4 pb-10 sm:px-6"
+        className="rise mx-auto mt-auto w-full max-w-5xl px-4 pb-10 sm:px-6"
         style={{ animationDelay: "0.45s" }}
       >
         <p

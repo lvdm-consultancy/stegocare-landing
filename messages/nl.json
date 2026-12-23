@@ -18,7 +18,13 @@
     "ctaPrimary": "Vraag een demo aan",
     "ctaSecondary": "Aanmelden",
     "hiring": "We zoeken versterking",
-    "hiringCta": "Bekijk vacature"
+    "hiringCta": "Bekijk vacature",
+    "video": {
+      "play": "Bekijk de video",
+      "duration": "2 min",
+      "label": "Productvideo van Stegocare",
+      "demoLink": "Vraag een demo aan"
+    }
   },
   "socialProof": {
     "tagline": "Gebouwd voor de Vlaamse gezins- en thuiszorg."
@@ -97,6 +103,39 @@
       "title": "Facturatie",
       "tagline": "Van geleverde zorg tot verzonden factuur",
       "description": "Geleverde zorg wordt een correcte factuur, automatisch opgebouwd uit de geregistreerde prestaties en de tariefsituatie van de cliënt. Pdf-generatie inbegrepen."
+    },
+    "employees": {
+      "title": "Medewerkers",
+      "tagline": "Elke medewerker, elk contract, één duidelijk overzicht",
+      "description": "Tewerkstellingen, uurroosters en persoonlijke kenmerken staan samen in één medewerkersdossier. Je ziet wie wanneer werkt, wat er veranderde en waar je planners rekening mee moeten houden, ook bij een progressieve werkhervatting.",
+      "bullets": [
+        "Tewerkstellingen op een tijdlijn, van de eerste tot de huidige",
+        "Uurrooster per dag, met tijdelijke roosters en progressieve werkhervatting",
+        "Kenmerken en restricties die als waarschuwing in de planning verschijnen",
+        "Notities, documenten en schorsingen bij de medewerker bewaard"
+      ]
+    },
+    "reporting": {
+      "title": "Rapportering",
+      "tagline": "Weten waar je staat, niet pas op het einde van het jaar",
+      "description": "Volg je uren, dossiers en doelstellingen per wijk op één dashboard. Je ziet meteen wie op koers zit en waar je moet bijsturen. Heb je een andere vraag, dan stel je ze in gewone taal aan Atlas.",
+      "bullets": [
+        "Gepresteerde uren ten opzichte van je contingent, met prognose voor het jaareinde",
+        "Doelstellingen en resultaten per wijk",
+        "Rapporten downloaden voor je bestuur of team",
+        "Atlas: stel vragen over je gegevens in gewone taal"
+      ]
+    },
+    "academy": {
+      "title": "Academy",
+      "tagline": "Opleidingen die in de werkdag passen",
+      "description": "Van EHBO tot omgaan met psychische kwetsbaarheid: in Academy zet je opleidingen klaar voor je zorgverleners. Zij volgen ze in de mobiele app, op het moment dat het hen past.",
+      "bullets": [
+        "Opleidingen beheren en publiceren vanuit de backoffice",
+        "Volgen in de mobiele app die zorgverleners al gebruiken",
+        "Duur en geldigheid per opleiding",
+        "Snel terugvinden op titel of trefwoord"
+      ]
     }
   },
   "integrations": {
@@ -341,6 +380,105 @@
         {
           "q": "Sluit de facturatie aan op Vesta?",
           "a": "Ja, reconciliatierapporten tonen exact wat werd ingediend en gefactureerd, zodat beide altijd overeenstemmen."
+        }
+      ]
+    },
+    "employees": {
+      "metaTitle": "Medewerkersbeheer voor gezinszorg en thuiszorg | Stegocare",
+      "metaDescription": "Tewerkstellingen, uurroosters, restricties en documenten van je medewerkers in één dossier dat rechtstreeks met de planning samenwerkt.",
+      "intro": "Een goede planning begint bij correcte gegevens over je medewerkers. Stegocare houdt contracten, uurroosters en restricties bij op één plek, en de planning houdt er rekening mee.",
+      "sections": [
+        {
+          "title": "De volledige loopbaan op één tijdlijn",
+          "body": "Elke tewerkstelling staat op een tijdlijn, met functie, wijk, uren per week en uurrooster. Verandert er iets, dan herzie je de tewerkstelling en blijft de historiek bewaard."
+        },
+        {
+          "title": "Tijdelijk anders werken",
+          "body": "Leg een tijdelijk rooster vast of volg een progressieve werkhervatting op. In het uurrooster zie je meteen welke momenten iemand niet werkt."
+        },
+        {
+          "title": "Restricties die de planner ziet",
+          "body": "Mag iemand niet tillen, of werken een medewerker en een cliënt beter niet samen? Leg het één keer vast en de planning toont een waarschuwing."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Kan ik de historiek van een tewerkstelling bekijken?",
+          "a": "Ja. Alle vorige en huidige tewerkstellingen staan op een tijdlijn in het medewerkersdossier."
+        },
+        {
+          "q": "Ondersteunt Stegocare progressieve werkhervatting?",
+          "a": "Ja. De uren waarop iemand tijdelijk niet werkt, zijn zichtbaar in het uurrooster van de medewerker."
+        },
+        {
+          "q": "Houdt de planning rekening met restricties?",
+          "a": "Ja. Restricties en relaties met 'Niet samen inplannen' verschijnen als waarschuwing in de planning."
+        }
+      ]
+    },
+    "reporting": {
+      "metaTitle": "Rapportering en dashboards voor gezinszorg | Stegocare",
+      "metaDescription": "Volg uren, contingent en doelstellingen per wijk op één dashboard en stel vragen over je gegevens in gewone taal met Atlas.",
+      "intro": "Cijfers helpen pas als je ze op tijd ziet. Stegocare toont hoe je organisatie ervoor staat, per periode en per wijk, op basis van de gegevens die je team elke dag registreert.",
+      "sections": [
+        {
+          "title": "Je contingent onder controle",
+          "body": "Het dashboard vergelijkt gepresteerde uren met je doel en geeft een prognose voor het jaareinde. Zo zie je op tijd welke wijken achterlopen of boven het doel uitkomen."
+        },
+        {
+          "title": "Van overzicht naar detail",
+          "body": "Kies een periode en een wijk, en klik door naar de details achter een cijfer. Rapporten download je rechtstreeks vanuit het dashboard."
+        },
+        {
+          "title": "Vraag het aan Atlas",
+          "body": "Hoeveel medewerkers komen met de fiets? Hoeveel ziektedagen waren er? Stel je vraag in gewone taal. Atlas antwoordt met cijfers en een tabel, en legt uit welke gegevens gebruikt zijn. Atlas werkt met AI: controleer een cijfer voor je het formeel gebruikt."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Kan ik doelstellingen per wijk opvolgen?",
+          "a": "Ja. Het dashboard toont per wijk of je achterloopt, op koers zit of boven het doel uitkomt."
+        },
+        {
+          "q": "Wat is Atlas?",
+          "a": "Atlas is de AI-assistent in Stegocare. Je stelt een vraag over cliënten, dossiers, medewerkers of uren in gewone taal en krijgt een antwoord op basis van je eigen gegevens."
+        },
+        {
+          "q": "Hoe weet ik waar een antwoord van Atlas vandaan komt?",
+          "a": "Bij elk antwoord staat welke gegevens gebruikt zijn en hoe er geteld werd. Antwoorden van AI kunnen fouten bevatten, dus controleer belangrijke cijfers altijd."
+        }
+      ]
+    },
+    "academy": {
+      "metaTitle": "E-learning voor zorgverleners | Stegocare Academy",
+      "metaDescription": "Zet opleidingen klaar in de backoffice en laat zorgverleners ze volgen in de mobiele app die ze elke dag gebruiken.",
+      "intro": "Bijleren hoort bij goede zorg, maar een extra platform hoort daar niet bij. Met Academy staan opleidingen in dezelfde app als de planning.",
+      "sections": [
+        {
+          "title": "Klaarzetten vanuit de backoffice",
+          "body": "Voeg een opleiding toe, geef ze trefwoorden en bepaal wanneer ze zichtbaar is in de app. In één lijst zie je de status, versie en duur van al je opleidingen."
+        },
+        {
+          "title": "Leren in de app",
+          "body": "Zorgverleners vinden hun opleidingen in de mobiele app en zien welke nieuw zijn en waar ze al aan begonnen."
+        },
+        {
+          "title": "Geldigheid per opleiding",
+          "body": "Moet een opleiding na een tijd opnieuw gevolgd worden? Stel per opleiding een geldigheid in, of laat ze niet vervallen."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Waar volgen zorgverleners de opleidingen?",
+          "a": "In de mobiele app van Stegocare, naast hun planning en registraties."
+        },
+        {
+          "q": "Kan ik zelf opleidingen toevoegen?",
+          "a": "Ja. Je voegt opleidingen toe in de backoffice en kiest zelf wanneer ze zichtbaar worden in de app."
+        },
+        {
+          "q": "Kan een opleiding vervallen?",
+          "a": "Ja. Je kan per opleiding een geldigheid instellen."
         }
       ]
     }

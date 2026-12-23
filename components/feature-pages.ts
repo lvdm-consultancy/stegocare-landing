@@ -1,24 +1,33 @@
 import type { LucideIcon } from "lucide-react";
 import {
   CalendarRange,
+  ChartColumn,
   FileText,
   FolderOpen,
+  GraduationCap,
   Landmark,
   Receipt,
   Route,
   Smartphone,
+  Users,
 } from "lucide-react";
 import type { StaticImageData } from "next/image";
-import planningDetailShot from "@/public/screenshots/planning-detail.png";
-import clientsDetailShot from "@/public/screenshots/clients-detail.png";
-import clientsTimelineShot from "@/public/screenshots/clients-timeline.png";
-import documentsViewerShot from "@/public/screenshots/documents-viewer.png";
-import invoicingBatchShot from "@/public/screenshots/invoicing-batch.png";
-import vestaDossierShot from "@/public/screenshots/vesta-dossier.png";
-import phoneHomeShot from "@/public/screenshots/phone-home.png";
-import phoneAgendaShot from "@/public/screenshots/phone-agenda.png";
+import academyCoursesShot from "@/public/screenshots/academy-courses.webp";
+import atlasChatShot from "@/public/screenshots/atlas-chat.webp";
+import clientDocumentsShot from "@/public/screenshots/client-documents.webp";
+import clientFileShot from "@/public/screenshots/client-file.webp";
+import clientTimelineShot from "@/public/screenshots/client-timeline.webp";
+import clientTraitsShot from "@/public/screenshots/client-traits.webp";
+import employeeContractShot from "@/public/screenshots/employee-contract.webp";
+import employeeTraitsShot from "@/public/screenshots/employee-traits.webp";
+import invoicingListShot from "@/public/screenshots/invoicing-list.webp";
+import invoicingRunShot from "@/public/screenshots/invoicing-run.webp";
 import phoneAfrondenShot from "@/public/screenshots/phone-afronden.png";
-import phoneVerlofShot from "@/public/screenshots/phone-verlof.png";
+import phoneCalendarShot from "@/public/screenshots/phone-calendar.webp";
+import phoneHomeShot from "@/public/screenshots/phone-home.png";
+import phoneLeaveShot from "@/public/screenshots/phone-leave.webp";
+import planningVisitShot from "@/public/screenshots/planning-visit.webp";
+import reportingDashboardShot from "@/public/screenshots/reporting-dashboard.webp";
 
 export type Locale = "en" | "fr" | "nl";
 
@@ -47,7 +56,7 @@ export const FEATURE_PAGES: FeaturePage[] = [
   {
     key: "planning",
     icon: CalendarRange,
-    shots: [{ image: planningDetailShot }],
+    shots: [{ image: planningVisitShot }, { image: clientTraitsShot }],
     slugs: {
       nl: "zorgplanning",
       en: "care-planning",
@@ -59,8 +68,8 @@ export const FEATURE_PAGES: FeaturePage[] = [
     icon: Smartphone,
     shots: [
       { image: phoneHomeShot, phone: true },
-      { image: phoneAgendaShot, phone: true },
-      { image: phoneVerlofShot, phone: true },
+      { image: phoneCalendarShot, phone: true },
+      { image: phoneLeaveShot, phone: true },
     ],
     slugs: {
       nl: "mobiele-app",
@@ -71,7 +80,7 @@ export const FEATURE_PAGES: FeaturePage[] = [
   {
     key: "clients",
     icon: FolderOpen,
-    shots: [{ image: clientsDetailShot }, { image: clientsTimelineShot }],
+    shots: [{ image: clientFileShot }, { image: clientTimelineShot }],
     slugs: {
       nl: "clientbeheer",
       en: "client-management",
@@ -81,7 +90,7 @@ export const FEATURE_PAGES: FeaturePage[] = [
   {
     key: "documents",
     icon: FileText,
-    shots: [{ image: documentsViewerShot }],
+    shots: [{ image: clientDocumentsShot }],
     slugs: {
       nl: "documenten-en-formulieren",
       en: "documents-and-forms",
@@ -101,7 +110,7 @@ export const FEATURE_PAGES: FeaturePage[] = [
   {
     key: "vesta",
     icon: Landmark,
-    shots: [{ image: vestaDossierShot }],
+    shots: [],
     slugs: {
       nl: "vesta-rapportering",
       en: "vesta-reporting",
@@ -111,11 +120,41 @@ export const FEATURE_PAGES: FeaturePage[] = [
   {
     key: "invoicing",
     icon: Receipt,
-    shots: [{ image: invoicingBatchShot }],
+    shots: [{ image: invoicingRunShot }, { image: invoicingListShot }],
     slugs: {
       nl: "facturatie",
       en: "invoicing",
       fr: "facturation",
+    },
+  },
+  {
+    key: "employees",
+    icon: Users,
+    shots: [{ image: employeeContractShot }, { image: employeeTraitsShot }],
+    slugs: {
+      nl: "medewerkers",
+      en: "employees",
+      fr: "collaborateurs",
+    },
+  },
+  {
+    key: "reporting",
+    icon: ChartColumn,
+    shots: [{ image: reportingDashboardShot }, { image: atlasChatShot }],
+    slugs: {
+      nl: "rapportering",
+      en: "reporting",
+      fr: "rapports",
+    },
+  },
+  {
+    key: "academy",
+    icon: GraduationCap,
+    shots: [{ image: academyCoursesShot }],
+    slugs: {
+      nl: "academy",
+      en: "academy",
+      fr: "academy",
     },
   },
 ];
